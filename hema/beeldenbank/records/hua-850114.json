@@ -1,0 +1,151 @@
+{
+  "id": "a8073955-5a9b-d16f-e053-4701000aee3e",
+  "entity_uuid": "mediabank",
+  "title": "",
+  "description": "850114, Gezicht op de vanwege de coronacrisis afgesloten ingang van warenhuis de HEMA aan de Oudegracht te Utrecht. Klanten kunnen de winkel betreden via de ingang aan de Steenweg., Goosen, D.C., fotograaf",
+  "asset": [
+    {
+      "uuid": "a7c43480-f1c7-f120-bf96-1b6fb55105e8",
+      "name": "{A8073955-5A9B-D16F-E053-4701000AEE3E}_0",
+      "mimetype": "image/jp2",
+      "fullname": "a7c43480-f1c7-f120-bf96-1b6fb55105e8.jpg",
+      "available_mimetypes": [
+        "image/jp2"
+      ],
+      "dc_title": "",
+      "default_thumb": true,
+      "filename": "6afbcb64-86c8-9e0b-3660-711dd5d8a512.jp2",
+      "width": 4134,
+      "height": 3101,
+      "rank": 1,
+      "mediatype": "image",
+      "topview": "https://images.memorix.nl/utr/topviewjson/memorix/a7c43480-f1c7-f120-bf96-1b6fb55105e8",
+      "deepzoom": "https://images.memorix.nl/utr/deepzoom/a7c43480-f1c7-f120-bf96-1b6fb55105e8.dzi",
+      "thumb": {
+        "small": "https://images.memorix.nl/utr/thumb/350x350crop/a7c43480-f1c7-f120-bf96-1b6fb55105e8.jpg",
+        "medium": "https://images.memorix.nl/utr/thumb/350x350/a7c43480-f1c7-f120-bf96-1b6fb55105e8.jpg",
+        "fluid": "https://images.memorix.nl/utr/thumb/mediabank-horizontal/a7c43480-f1c7-f120-bf96-1b6fb55105e8.jpg",
+        "large": "https://images.memorix.nl/utr/thumb/640x480/a7c43480-f1c7-f120-bf96-1b6fb55105e8.jpg",
+        "vertical": "https://images.memorix.nl/utr/thumb/mediabank-vertical/a7c43480-f1c7-f120-bf96-1b6fb55105e8.jpg"
+      },
+      "download": "https://proxy.archieven.nl/download/39/A80739555A9BD16FE0534701000AEE3E",
+      "downloadList": false
+    }
+  ],
+  "pdf": [],
+  "metadata": [
+    {
+      "field": "catalogusnummer",
+      "label": "Catalogusnummer",
+      "value": "850114"
+    },
+    {
+      "field": "beschrijving",
+      "label": "Beschrijving",
+      "value": "Gezicht op de vanwege de coronacrisis afgesloten ingang van warenhuis de HEMA aan de Oudegracht te Utrecht. Klanten kunnen de winkel betreden via de ingang aan de Steenweg."
+    },
+    {
+      "field": "vervaardiger",
+      "label": "Vervaardiger",
+      "value": "Goosen, D.C., fotograaf"
+    },
+    {
+      "field": "datering_vroegst",
+      "label": "Datering vroegst",
+      "value": "27-05-2020"
+    },
+    {
+      "field": "datering_laatst",
+      "label": "Datering laatst",
+      "value": "27-05-2020"
+    },
+    {
+      "field": "auteursrecht",
+      "label": "Auteursrechtlicentie",
+      "value": "CC BY 4.0"
+    },
+    {
+      "field": "uitleg_auteursrechten",
+      "label": "Uitleg auteursrechten",
+      "value": "U mag: downloaden, delen, kopiëren, publiceren en bewerken, ook met een commercieel doel. Voorwaarde: naamsvermelding van de vervaardiger. Zie ook: <a href=\"https://creativecommons.org/licenses/by/4.0/deed.nl\">CC-BY-4.0 licentie</a>"
+    },
+    {
+      "field": "auteursrechthouder",
+      "label": "Auteursrechthouder",
+      "value": "Goosen, D.C."
+    },
+    {
+      "field": "soort_beeldmateriaal",
+      "label": "Soort beeldmateriaal",
+      "value": "Fotografische documenten"
+    },
+    {
+      "field": "materiaalsoort",
+      "label": "Materiaalsoort",
+      "value": "Digitale opname"
+    },
+    {
+      "field": "trefwoorden",
+      "label": "Trefwoorden",
+      "value": [
+        "Epidemieën",
+        "Warenhuizen"
+      ]
+    },
+    {
+      "field": "soort_negatief",
+      "label": "Soort negatief",
+      "value": [
+        "digitale opname X 170756"
+      ]
+    },
+    {
+      "field": "download_original",
+      "label": "Downloadlink",
+      "value": [
+        "https://proxy.archieven.nl/download/39/A80739555A9BD16FE0534701000AEE3E"
+      ]
+    },
+    {
+      "field": "termen",
+      "label": "Termen",
+      "value": [
+        "<a href=\"http://vocab.getty.edu/aat/300215302\" target=\"_blank\">digitale afbeeldingen</a>"
+      ]
+    },
+    {
+      "field": "acs_keyword_help",
+      "label": "",
+      "value": "<a href=\"/over-automatische-trefwoorden\" class=\"icon-info-1\" target=\"_blank\"></a>"
+    },
+    {
+      "field": "acs_keyword_styled",
+      "label": "Automatische trefwoorden",
+      "value": [
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Gebouw&quot;'})\">Gebouw</a>: 91%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Onroerend goed&quot;'})\">Onroerend goed</a>: 78%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Facade&quot;'})\">Facade</a>: 78%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Kleinhandel&quot;'})\">Kleinhandel</a>: 76%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Commercieel gebouw&quot;'})\">Commercieel gebouw</a>: 75%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Gas&quot;'})\">Gas</a>: 74%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Doopvont&quot;'})\">Doopvont</a>: 72%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Venster&quot;'})\">Venster</a>: 71%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Gemengd gebruik&quot;'})\">Gemengd gebruik</a>: 69%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Bewegwijzering&quot;'})\">Bewegwijzering</a>: 68%"
+      ]
+    },
+    {
+      "field": "is_downloadable",
+      "label": "Downloadbaar",
+      "value": "ja"
+    }
+  ],
+  "geodata": [],
+  "webexpositions": null,
+  "links": {
+    "media": "https://webservices.memorix.nl/mediabank/media/a8073955-5a9b-d16f-e053-4701000aee3e"
+  },
+  "watermark": false,
+  "iprestricted": false,
+  "handle": "https://hetutrechtsarchief.nl/beeld/A80739555A9BD16FE0534701000AEE3E"
+}

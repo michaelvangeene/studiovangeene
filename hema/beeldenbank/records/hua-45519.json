@@ -1,0 +1,130 @@
+{
+  "id": "fe750c23-7b00-567e-a187-dd52858823f0",
+  "entity_uuid": "mediabank",
+  "title": "",
+  "description": "45519, Gezicht op het Winkelcentrum Overvecht te Utrecht met op de achtergrond het warenhuis HEMA (Seinedreef)., Gemeentearchief Utrecht, fotograaf",
+  "asset": [
+    {
+      "uuid": "37175ce8-d19f-5bfc-2b44-d432f286cae5",
+      "name": "{FE750C23-7B00-567E-A187-DD52858823F0}_0",
+      "mimetype": "image/jp2",
+      "fullname": "37175ce8-d19f-5bfc-2b44-d432f286cae5.jpg",
+      "available_mimetypes": [
+        "image/jp2"
+      ],
+      "dc_title": "",
+      "default_thumb": true,
+      "filename": "35608ef4-e0c0-72be-43a7-dae1133174af.jp2",
+      "width": 5805,
+      "height": 4428,
+      "rank": 1,
+      "mediatype": "image",
+      "topview": "https://images.memorix.nl/utr/topviewjson/memorix/37175ce8-d19f-5bfc-2b44-d432f286cae5",
+      "deepzoom": "https://images.memorix.nl/utr/deepzoom/37175ce8-d19f-5bfc-2b44-d432f286cae5.dzi",
+      "thumb": {
+        "small": "https://images.memorix.nl/utr/thumb/350x350crop/37175ce8-d19f-5bfc-2b44-d432f286cae5.jpg",
+        "medium": "https://images.memorix.nl/utr/thumb/350x350/37175ce8-d19f-5bfc-2b44-d432f286cae5.jpg",
+        "fluid": "https://images.memorix.nl/utr/thumb/mediabank-horizontal/37175ce8-d19f-5bfc-2b44-d432f286cae5.jpg",
+        "large": "https://images.memorix.nl/utr/thumb/640x480/37175ce8-d19f-5bfc-2b44-d432f286cae5.jpg",
+        "vertical": "https://images.memorix.nl/utr/thumb/mediabank-vertical/37175ce8-d19f-5bfc-2b44-d432f286cae5.jpg"
+      },
+      "download": "https://proxy.archieven.nl/download/39/FE750C237B00567EA187DD52858823F0",
+      "downloadList": false
+    }
+  ],
+  "pdf": [],
+  "metadata": [
+    {
+      "field": "catalogusnummer",
+      "label": "Catalogusnummer",
+      "value": "45519"
+    },
+    {
+      "field": "beschrijving",
+      "label": "Beschrijving",
+      "value": "Gezicht op het Winkelcentrum Overvecht te Utrecht met op de achtergrond het warenhuis HEMA (Seinedreef)."
+    },
+    {
+      "field": "vervaardiger",
+      "label": "Vervaardiger",
+      "value": "Gemeentearchief Utrecht, fotograaf"
+    },
+    {
+      "field": "datering_vroegst",
+      "label": "Datering vroegst",
+      "value": "01-10-1969"
+    },
+    {
+      "field": "datering_laatst",
+      "label": "Datering laatst",
+      "value": "31-10-1969"
+    },
+    {
+      "field": "auteursrecht",
+      "label": "Auteursrechtlicentie",
+      "value": "CC BY 4.0"
+    },
+    {
+      "field": "uitleg_auteursrechten",
+      "label": "Uitleg auteursrechten",
+      "value": "U mag: downloaden, delen, kopiëren, publiceren en bewerken, ook met een commercieel doel. Voorwaarde: naamsvermelding van de vervaardiger. Zie ook: <a href=\"https://creativecommons.org/licenses/by/4.0/deed.nl\">CC-BY-4.0 licentie</a>"
+    },
+    {
+      "field": "auteursrechthouder",
+      "label": "Auteursrechthouder",
+      "value": "Het Utrects Archief"
+    },
+    {
+      "field": "soort_beeldmateriaal",
+      "label": "Soort beeldmateriaal",
+      "value": "Fotografische documenten"
+    },
+    {
+      "field": "materiaalsoort",
+      "label": "Materiaalsoort",
+      "value": "Foto"
+    },
+    {
+      "field": "soort_negatief",
+      "label": "Soort negatief",
+      "value": [
+        "Digitale reproductie X 152567"
+      ]
+    },
+    {
+      "field": "afmeting",
+      "label": "Afmeting",
+      "value": [
+        "breedte 24 cm",
+        "hoogte 18 cm"
+      ]
+    },
+    {
+      "field": "download_original",
+      "label": "Downloadlink",
+      "value": [
+        "https://proxy.archieven.nl/download/39/FE750C237B00567EA187DD52858823F0"
+      ]
+    },
+    {
+      "field": "termen",
+      "label": "Termen",
+      "value": [
+        "<a href=\"http://vocab.getty.edu/aat/300046300\" target=\"_blank\">foto's</a>"
+      ]
+    },
+    {
+      "field": "is_downloadable",
+      "label": "Downloadbaar",
+      "value": "ja"
+    }
+  ],
+  "geodata": [],
+  "webexpositions": null,
+  "links": {
+    "media": "https://webservices.memorix.nl/mediabank/media/fe750c23-7b00-567e-a187-dd52858823f0"
+  },
+  "watermark": false,
+  "iprestricted": false,
+  "handle": "https://hetutrechtsarchief.nl/beeld/FE750C237B00567EA187DD52858823F0"
+}

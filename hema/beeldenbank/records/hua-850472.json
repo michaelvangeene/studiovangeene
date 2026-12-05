@@ -1,0 +1,124 @@
+{
+  "id": "acb4122c-5502-1ab8-e053-4701000af95f",
+  "entity_uuid": "mediabank",
+  "title": "",
+  "description": "850472, Gezicht in een  passage in het onlangs geopende Grootwinkelcentrum Overvecht (Roelantdreef) te Utrecht, met links een vestiging van warenhuis Hema., Gemeentearchief Utrecht, fotograaf",
+  "asset": [
+    {
+      "uuid": "a70793f4-6c01-412e-a904-85ce5b785ddc",
+      "name": "{ACB4122C-5502-1AB8-E053-4701000AF95F}_0",
+      "mimetype": "image/jp2",
+      "fullname": "a70793f4-6c01-412e-a904-85ce5b785ddc.jpg",
+      "available_mimetypes": [
+        "image/jp2"
+      ],
+      "dc_title": "",
+      "default_thumb": true,
+      "filename": "4cf96b7f-4940-a22b-5bef-4e73ec5561f3.jp2",
+      "width": 5579,
+      "height": 4490,
+      "rank": 1,
+      "mediatype": "image",
+      "topview": "https://images.memorix.nl/utr/topviewjson/memorix/a70793f4-6c01-412e-a904-85ce5b785ddc",
+      "deepzoom": "https://images.memorix.nl/utr/deepzoom/a70793f4-6c01-412e-a904-85ce5b785ddc.dzi",
+      "thumb": {
+        "small": "https://images.memorix.nl/utr/thumb/350x350crop/a70793f4-6c01-412e-a904-85ce5b785ddc.jpg",
+        "medium": "https://images.memorix.nl/utr/thumb/350x350/a70793f4-6c01-412e-a904-85ce5b785ddc.jpg",
+        "fluid": "https://images.memorix.nl/utr/thumb/mediabank-horizontal/a70793f4-6c01-412e-a904-85ce5b785ddc.jpg",
+        "large": "https://images.memorix.nl/utr/thumb/640x480/a70793f4-6c01-412e-a904-85ce5b785ddc.jpg",
+        "vertical": "https://images.memorix.nl/utr/thumb/mediabank-vertical/a70793f4-6c01-412e-a904-85ce5b785ddc.jpg"
+      },
+      "download": "https://proxy.archieven.nl/download/39/ACB4122C55021AB8E0534701000AF95F",
+      "downloadList": false
+    }
+  ],
+  "pdf": [],
+  "metadata": [
+    {
+      "field": "catalogusnummer",
+      "label": "Catalogusnummer",
+      "value": "850472"
+    },
+    {
+      "field": "beschrijving",
+      "label": "Beschrijving",
+      "value": "Gezicht in een  passage in het onlangs geopende Grootwinkelcentrum Overvecht (Roelantdreef) te Utrecht, met links een vestiging van warenhuis Hema."
+    },
+    {
+      "field": "vervaardiger",
+      "label": "Vervaardiger",
+      "value": "Gemeentearchief Utrecht, fotograaf"
+    },
+    {
+      "field": "datering_vroegst",
+      "label": "Datering vroegst",
+      "value": "01-01-1969"
+    },
+    {
+      "field": "datering_laatst",
+      "label": "Datering laatst",
+      "value": "31-12-1969"
+    },
+    {
+      "field": "auteursrecht",
+      "label": "Auteursrechtlicentie",
+      "value": "CC BY 4.0"
+    },
+    {
+      "field": "uitleg_auteursrechten",
+      "label": "Uitleg auteursrechten",
+      "value": "U mag: downloaden, delen, kopiëren, publiceren en bewerken, ook met een commercieel doel. Voorwaarde: naamsvermelding van de vervaardiger. Zie ook: <a href=\"https://creativecommons.org/licenses/by/4.0/deed.nl\">CC-BY-4.0 licentie</a>"
+    },
+    {
+      "field": "auteursrechthouder",
+      "label": "Auteursrechthouder",
+      "value": "Het Utrechts Archief"
+    },
+    {
+      "field": "soort_beeldmateriaal",
+      "label": "Soort beeldmateriaal",
+      "value": "Fotografische documenten"
+    },
+    {
+      "field": "materiaalsoort",
+      "label": "Materiaalsoort",
+      "value": "Digitale reproductie"
+    },
+    {
+      "field": "trefwoorden",
+      "label": "Trefwoorden",
+      "value": [
+        "Winkelcentra",
+        "Warenhuizen"
+      ]
+    },
+    {
+      "field": "soort_negatief",
+      "label": "Soort negatief",
+      "value": [
+        "opnamenegatief B 33 C",
+        "digitale reproductie X 171767"
+      ]
+    },
+    {
+      "field": "download_original",
+      "label": "Downloadlink",
+      "value": [
+        "https://proxy.archieven.nl/download/39/ACB4122C55021AB8E0534701000AF95F"
+      ]
+    },
+    {
+      "field": "is_downloadable",
+      "label": "Downloadbaar",
+      "value": "ja"
+    }
+  ],
+  "geodata": [],
+  "webexpositions": null,
+  "links": {
+    "media": "https://webservices.memorix.nl/mediabank/media/acb4122c-5502-1ab8-e053-4701000af95f"
+  },
+  "watermark": false,
+  "iprestricted": false,
+  "handle": "https://hetutrechtsarchief.nl/beeld/ACB4122C55021AB8E0534701000AF95F"
+}

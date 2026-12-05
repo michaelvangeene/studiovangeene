@@ -1,0 +1,44 @@
+/* Scoped to the image bank; typography and colour inherit from the dossier. */
+#beeldenbank .bank-tools { display: grid; grid-template-columns: minmax(200px, 2fr) repeat(4, minmax(110px, 1fr)) auto; gap: 16px; align-items: end; padding-block: 20px; border-block: 1px solid var(--line); }
+#beeldenbank .bank-tools label { display: grid; gap: 7px; color: var(--muted); font: .74rem/1.5 var(--mono); min-width: 0; }
+#beeldenbank .bank-tools input, #beeldenbank .bank-tools select { width: 100%; min-width: 0; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: var(--paper); padding: 10px 0; color: var(--ink); font: .9rem/1.5 var(--sans); }
+#beeldenbank .bank-tools button { border: 0; background: none; padding: 11px 0; text-decoration: underline; text-underline-offset: .23em; font-size: .85rem; }
+#beeldenbank .bank-status { margin-block: 20px 36px; font: .75rem/1.6 var(--mono); color: var(--red); }
+#beeldenbank .bank-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(42px, 7vw, 100px) clamp(22px, 4vw, 60px); align-items: start; }
+#beeldenbank .bank-item { min-width: 0; scroll-margin-top: 85px; }
+#beeldenbank .bank-item .media img { aspect-ratio: auto; height: auto; }
+#beeldenbank .bank-item .caption { padding-top: 14px; overflow-wrap: anywhere; }
+#beeldenbank .bank-item .caption strong { color: var(--ink); font: 500 1rem/1.4 var(--sans); }
+#beeldenbank .bank-details { margin-top: 12px; font-size: .86rem; }
+#beeldenbank .bank-details summary { color: var(--muted); cursor: pointer; font-size: .8rem; }
+#beeldenbank .bank-details dl { display: grid; grid-template-columns: 110px 1fr; gap: 6px 12px; }
+#beeldenbank .bank-details dt { color: var(--muted); }
+#beeldenbank .bank-details dd { margin: 0; overflow-wrap: anywhere; }
+#beeldenbank .bank-links { margin-top: clamp(55px, 8vw, 110px); padding-top: 28px; border-top: 1px solid var(--line); }
+#beeldenbank .bank-links h3 { font: 400 clamp(1.5rem, 2.4vw, 2.2rem)/1.2 Georgia, serif; }
+#beeldenbank .bank-links > .note { max-width: 70ch; }
+#beeldenbank .bank-source-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 36px; margin-top: 30px; }
+#beeldenbank .bank-source-grid .bank-item { padding-block: 24px; border-top: 1px solid var(--line); }
+#beeldenbank .bank-link-note { font-size: .8rem; color: var(--muted); }
+#beeldenbank .bank-coverage { margin-top: 55px; border-block: 1px solid var(--line); padding-block: 22px; max-width: 90ch; font-size: .9rem; }
+#beeldenbank .bank-coverage summary { cursor: pointer; font-weight: 500; }
+#beeldenbank .bank-coverage li { margin-block: 14px; }
+#beeldenbank .bank-empty { padding-block: 30px; }
+@media (min-width: 1000px) {
+  #beeldenbank .bank-grid .bank-item:nth-child(4n+2) { margin-top: 70px; }
+}
+@media (max-width: 1050px) {
+  #beeldenbank .bank-tools { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  #beeldenbank .bank-source-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 650px) {
+  #beeldenbank .bank-tools { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 20px; }
+  #beeldenbank .bank-tools label:first-child { grid-column: 1 / -1; }
+  #beeldenbank .bank-tools button { justify-self: start; }
+  #beeldenbank .bank-grid, #beeldenbank .bank-source-grid { grid-template-columns: minmax(0, 1fr); }
+  #beeldenbank .bank-grid { gap: 46px; }
+}
+@media print {
+  #beeldenbank .bank-tools { display: none; }
+  #beeldenbank .bank-item { break-inside: avoid; }
+}
