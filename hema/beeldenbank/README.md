@@ -7,11 +7,11 @@ Onderdeel van de bestaande pagina `/hema/`. Geen aparte website of nieuwe hostin
 1. Voeg een gecontroleerd record toe aan `collection.json`. Gebruik een unieke `id`.
 2. Bewaar de oorspronkelijke objectdata in `records/` en verwijs ernaar in `evidence`.
 3. Gebruik `mode: "link"` zolang een herpubliceerbaar beeld en expliciete rechten ontbreken. Vul ontbrekende gegevens als onbekend in; neem geen datum of plaats van een ander beeld over.
-4. Gebruik `mode: "image"` alleen bij vastgestelde reproductierechten. Voeg het echte beeld toe in `media/`, met de juiste breedte en hoogte. Bewaar de bron voor het oorspronkelijke beeld in `download` en vermeld wijzigingen. De eerste beelden zijn uitsluitend proportioneel verkleind tot maximaal 1600 pixels, zonder uitsnede of retouche.
+4. Gebruik `mode: "image"` alleen bij vastgestelde reproductierechten. Voeg het echte beeld toe in `media/`, met de juiste breedte en hoogte. Bewaar de bron voor het oorspronkelijke beeld in `download` en vermeld wijzigingen. Voorvertoningen zijn uitsluitend proportioneel verkleind tot maximaal 1600 pixels, zonder uitsnede of retouche. Optioneel wijst `fullImage` naar een plaatselijk beeldbestand op oorspronkelijke resolutie voor de vergroting; de drie schuine luchtfoto's gebruiken dit.
 5. Voer `python hema/beeldenbank/build.py` uit vanuit de repository. Dit vervangt uitsluitend het gemarkeerde beeldenbankgedeelte in `hema/index.html`.
 6. Controleer filters, sortering, vergroting, bronvermelding en mobiele weergave vóór publicatie via de bestaande websiteworkflow.
 
-De HTML bevat alle records ook zonder JavaScript. JavaScript voegt de filters toe; de bestaande `dossier.js` verzorgt de vergroting. CSS is beperkt tot `#beeldenbank`. Er worden geen externe archiefbeelden geladen in de nieuwe beeldenbank: alleen de 13 gecontroleerde lokale reproducties.
+De HTML bevat alle records ook zonder JavaScript. JavaScript voegt de filters toe; de bestaande `dossier.js` verzorgt de vergroting. CSS is beperkt tot `#beeldenbank`. Er worden geen externe archiefbeelden geladen in de beeldenbank: uitsluitend gecontroleerde lokale reproducties.
 
 ## Datums en indeling
 
@@ -30,6 +30,20 @@ De HTML bevat alle records ook zonder JavaScript. JavaScript voegt de filters to
 - ReclameArsenaal: de institutionele collectiepagina verwijst naar IADDB. Nog geen afzonderlijk geverifieerd HEMA-record/reproductierecht.
 
 Bekende bronafwijking: HUA 66965 noemt opgravingen in de winter 1977–1978; het bestaande bouwdossier noemt 1976–1977. Beide dateringen zijn zichtbaar gehouden in de recordnotitie, zonder het oorspronkelijke dossier te wijzigen.
+
+## Aanvullende locatieserie — 5 december 2026
+
+De collectie bevat na deze uitbreiding 68 records: 34 lokale foto's en 34 bronverwijzingen.
+
+Toegevoegd zijn 21 originele HUA-foto's: 15 gevel- en steegbeelden, 3 schuine luchtfoto's uit 1985 en 1997 en 3 overzichten vanaf de Domtoren uit 1929, september 1953 en 1982. De opnamen zijn visueel op locatie en beeldinhoud gecontroleerd. De luchtfoto's tonen het HEMA-bouwblok in de ruimere binnenstad; de Domtorenfoto's zijn als `overzicht` ingedeeld, niet als `luchtfoto`.
+
+De opname uit 1916–1917 toont manufacturenmagazijn Maseland, vóór HEMA, op het later naar Oudegracht 137 omgenummerde adres. De steegbeelden zijn opnamen van de directe omgeving; de recordnotities schrijven niet iedere zichtbare gevel automatisch aan HEMA toe.
+
+De 21 foto's hebben 17 CC BY 4.0-, 2 CC0 1.0- en 2 publiek-domeinlicenties. De oorspronkelijke objectdata met licentie, maker, rechtenhouder, beschrijving, datumbereik, bronlink en downloadlink staan per item in `records/`. Alleen de nieuwe beelden zijn proportioneel verkleind; de bestaande beeldbestanden zijn ongewijzigd.
+
+Zeven aanvullende gevelrecords uit 1980–1985 (402991 t/m 402997) staan als bronlink opgenomen. Het archief vermeldt `Licentie onbekend 1.0`; er zijn geen beeldbestanden of thumbnails van gedownload of gepubliceerd.
+
+De typefilters `luchtfoto` en `overzicht` en de periode vóór 1920 zijn toegevoegd. Het datumfilter gebruikt bij onvolledige datums uit het archief alleen de vroegst/laatst mogelijke grens; de getoonde datering suggereert geen precieze opnamedag.
 
 ## Bronnen
 

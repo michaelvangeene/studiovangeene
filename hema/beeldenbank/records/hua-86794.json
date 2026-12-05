@@ -1,0 +1,153 @@
+{
+  "id": "1ab65d62-744b-5c59-8911-48bfedb666b3",
+  "entity_uuid": "mediabank",
+  "title": "",
+  "description": "86794, Gezicht op de Bakkerbrug over de Oudegracht te Utrecht, met links de ingang van de Vinkenburgstraat en rechts de huizen Oudegracht Weerdzijde 42 (manufacturenmagazijn A. Maseland) -lager.<br/><br/>N.B. De adressen Oudegracht Weerdzijde 42-lager zijn in 1917 gewijzigd in Oudegracht 137 -hoger., Onbekend",
+  "asset": [
+    {
+      "uuid": "2dcac415-e537-6a24-ac36-5c2052c2e971",
+      "name": "{1AB65D62-744B-5C59-8911-48BFEDB666B3}_0",
+      "mimetype": "image/jp2",
+      "fullname": "2dcac415-e537-6a24-ac36-5c2052c2e971.jpg",
+      "available_mimetypes": [
+        "image/jp2"
+      ],
+      "dc_title": "",
+      "default_thumb": true,
+      "filename": "c59c9a28-5ba9-7a1d-0a3a-e16458901ce5.jp2",
+      "width": 1549,
+      "height": 1133,
+      "rank": 1,
+      "mediatype": "image",
+      "topview": "https://images.memorix.nl/utr/topviewjson/memorix/2dcac415-e537-6a24-ac36-5c2052c2e971",
+      "deepzoom": "https://images.memorix.nl/utr/deepzoom/2dcac415-e537-6a24-ac36-5c2052c2e971.dzi",
+      "thumb": {
+        "small": "https://images.memorix.nl/utr/thumb/350x350crop/2dcac415-e537-6a24-ac36-5c2052c2e971.jpg",
+        "medium": "https://images.memorix.nl/utr/thumb/350x350/2dcac415-e537-6a24-ac36-5c2052c2e971.jpg",
+        "fluid": "https://images.memorix.nl/utr/thumb/mediabank-horizontal/2dcac415-e537-6a24-ac36-5c2052c2e971.jpg",
+        "large": "https://images.memorix.nl/utr/thumb/640x480/2dcac415-e537-6a24-ac36-5c2052c2e971.jpg",
+        "vertical": "https://images.memorix.nl/utr/thumb/mediabank-vertical/2dcac415-e537-6a24-ac36-5c2052c2e971.jpg"
+      },
+      "download": "https://proxy.archieven.nl/download/39/1AB65D62744B5C59891148BFEDB666B3",
+      "downloadList": false
+    }
+  ],
+  "pdf": [],
+  "metadata": [
+    {
+      "field": "catalogusnummer",
+      "label": "Catalogusnummer",
+      "value": "86794"
+    },
+    {
+      "field": "beschrijving",
+      "label": "Beschrijving",
+      "value": "Gezicht op de Bakkerbrug over de Oudegracht te Utrecht, met links de ingang van de Vinkenburgstraat en rechts de huizen Oudegracht Weerdzijde 42 (manufacturenmagazijn A. Maseland) -lager.<br/><br/>N.B. De adressen Oudegracht Weerdzijde 42-lager zijn in 1917 gewijzigd in Oudegracht 137 -hoger."
+    },
+    {
+      "field": "vervaardiger",
+      "label": "Vervaardiger",
+      "value": "Onbekend"
+    },
+    {
+      "field": "datering_vroegst",
+      "label": "Datering vroegst",
+      "value": "01-01-1916"
+    },
+    {
+      "field": "datering_laatst",
+      "label": "Datering laatst",
+      "value": "31-12-1917"
+    },
+    {
+      "field": "auteursrecht",
+      "label": "Auteursrechtlicentie",
+      "value": "Publiek Domein 1.0"
+    },
+    {
+      "field": "uitleg_auteursrechten",
+      "label": "Uitleg auteursrechten",
+      "value": "U mag: downloaden, delen, kopiÃ«ren, publiceren en bewerken, ook met een commercieel doel. Voorwaarde: geen. Zie ook: <a href=\"https://creativecommons.org/publicdomain/mark/1.0/deed.nl\">Publiek Domein</a>"
+    },
+    {
+      "field": "soort_beeldmateriaal",
+      "label": "Soort beeldmateriaal",
+      "value": "Fotografische documenten"
+    },
+    {
+      "field": "materiaalsoort",
+      "label": "Materiaalsoort",
+      "value": "Foto"
+    },
+    {
+      "field": "trefwoorden",
+      "label": "Trefwoorden",
+      "value": [
+        "Oudegracht tussen de Bakkerbrug en de Bezembrug"
+      ]
+    },
+    {
+      "field": "soort_negatief",
+      "label": "Soort negatief",
+      "value": [
+        "Reproductienegatief C 40885"
+      ]
+    },
+    {
+      "field": "afmeting",
+      "label": "Afmeting",
+      "value": [
+        "breedte 11 cm",
+        "hoogte 8 cm"
+      ]
+    },
+    {
+      "field": "download_original",
+      "label": "Downloadlink",
+      "value": [
+        "https://proxy.archieven.nl/download/39/1AB65D62744B5C59891148BFEDB666B3"
+      ]
+    },
+    {
+      "field": "termen",
+      "label": "Termen",
+      "value": [
+        "<a href=\"http://vocab.getty.edu/aat/300046300\" target=\"_blank\">foto's</a>"
+      ]
+    },
+    {
+      "field": "acs_keyword_help",
+      "label": "",
+      "value": "<a href=\"/over-automatische-trefwoorden\" class=\"icon-info-1\" target=\"_blank\"></a>"
+    },
+    {
+      "field": "acs_keyword_styled",
+      "label": "Automatische trefwoorden",
+      "value": [
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Gebouw&quot;'})\">Gebouw</a>: 95%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Hemel&quot;'})\">Hemel</a>: 93%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Wolkenkrabber&quot;'})\">Wolkenkrabber</a>: 81%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Venster&quot;'})\">Venster</a>: 80%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Doorgang&quot;'})\">Doorgang</a>: 79%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Toren&quot;'})\">Toren</a>: 79%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Waterweg&quot;'})\">Waterweg</a>: 78%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Tinten en schakeringen&quot;'})\">Tinten en schakeringen</a>: 77%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Stad&quot;'})\">Stad</a>: 77%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Grootstedelijk gebied&quot;'})\">Grootstedelijk gebied</a>: 76%"
+      ]
+    },
+    {
+      "field": "is_downloadable",
+      "label": "Downloadbaar",
+      "value": "ja"
+    }
+  ],
+  "geodata": [],
+  "webexpositions": null,
+  "links": {
+    "media": "https://webservices.memorix.nl/mediabank/media/1ab65d62-744b-5c59-8911-48bfedb666b3"
+  },
+  "watermark": false,
+  "iprestricted": false,
+  "handle": "https://hetutrechtsarchief.nl/beeld/1AB65D62744B5C59891148BFEDB666B3"
+}

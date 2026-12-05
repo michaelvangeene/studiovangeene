@@ -1,0 +1,114 @@
+{
+  "id": "44ae0f2c-7349-5e81-93a9-c5547c495259",
+  "entity_uuid": "mediabank",
+  "title": "",
+  "description": "402994, Gezicht op de aan de Steenweg gelegen gevel van het warenhuis HEMA (Oudegracht 137) te Utrecht., Foto Smit (Almelo), fotograaf",
+  "asset": [
+    {
+      "thumb": {
+        "small": "//hetutrechtsarchief.nl/templates/cust-utr-website/resources/img/mediabank-restricted.png?v=2",
+        "medium": "//hetutrechtsarchief.nl/templates/cust-utr-website/resources/img/mediabank-restricted.png?v=2",
+        "fluid": "//hetutrechtsarchief.nl/templates/cust-utr-website/resources/img/mediabank-restricted.png?v=2",
+        "large": "//hetutrechtsarchief.nl/templates/cust-utr-website/resources/img/mediabank-restricted.png?v=2",
+        "vertical": "//hetutrechtsarchief.nl/templates/cust-utr-website/resources/img/mediabank-restricted.png?v=2"
+      }
+    }
+  ],
+  "pdf": [],
+  "metadata": [
+    {
+      "field": "catalogusnummer",
+      "label": "Catalogusnummer",
+      "value": "402994"
+    },
+    {
+      "field": "beschrijving",
+      "label": "Beschrijving",
+      "value": "Gezicht op de aan de Steenweg gelegen gevel van het warenhuis HEMA (Oudegracht 137) te Utrecht."
+    },
+    {
+      "field": "vervaardiger",
+      "label": "Vervaardiger",
+      "value": "Foto Smit (Almelo), fotograaf"
+    },
+    {
+      "field": "datering_vroegst",
+      "label": "Datering vroegst",
+      "value": "01-01-1980"
+    },
+    {
+      "field": "datering_laatst",
+      "label": "Datering laatst",
+      "value": "31-12-1985"
+    },
+    {
+      "field": "auteursrecht",
+      "label": "Auteursrechtlicentie",
+      "value": "Licentie onbekend 1.0"
+    },
+    {
+      "field": "uitleg_auteursrechten",
+      "label": "Uitleg auteursrechten",
+      "value": "U mag: bekijken in de <a href=\"https://hetutrechtsarchief.nl/onderzoek/studiezaal\">studiezaal</a> van Het Utrechts Archief. Wat niet mag: downloaden, delen, kopiëren, bewerken of publiceren zonder schriftelijke toestemming van de mogelijke auteursrechthebbende. Zie ook: <a href=\"http://hetutrechtsarchief.nl/disclaimer-colofon\">Licentie onbekend</a>"
+    },
+    {
+      "field": "soort_beeldmateriaal",
+      "label": "Soort beeldmateriaal",
+      "value": "Fotografische documenten"
+    },
+    {
+      "field": "materiaalsoort",
+      "label": "Materiaalsoort",
+      "value": "Kleurenfoto"
+    },
+    {
+      "field": "trefwoorden",
+      "label": "Trefwoorden",
+      "value": [
+        "Warenhuizen"
+      ]
+    },
+    {
+      "field": "soort_negatief",
+      "label": "Soort negatief",
+      "value": [
+        "digitale reproductie X 42158"
+      ]
+    },
+    {
+      "field": "afmeting",
+      "label": "Afmeting",
+      "value": [
+        "breedte 18 cm",
+        "hoogte 17 cm"
+      ]
+    },
+    {
+      "field": "download_original",
+      "label": "Downloadlink",
+      "value": [
+        "https://proxy.archieven.nl/download/39/44AE0F2C73495E8193A9C5547C495259"
+      ]
+    },
+    {
+      "field": "termen",
+      "label": "Termen",
+      "value": [
+        "<a href=\"https://data.cultureelerfgoed.nl/term/id/cht/9454c8a6-b6c1-4d4a-811a-b606fce453f6\" target=\"_blank\">kleurenfoto's</a>"
+      ]
+    },
+    {
+      "field": "is_downloadable",
+      "label": "Downloadbaar",
+      "value": "nee"
+    }
+  ],
+  "geodata": [],
+  "webexpositions": null,
+  "links": {
+    "media": "https://webservices.memorix.nl/mediabank/media/44ae0f2c-7349-5e81-93a9-c5547c495259"
+  },
+  "watermark": false,
+  "iprestricted": true,
+  "handle": "https://hetutrechtsarchief.nl/beeld/44AE0F2C73495E8193A9C5547C495259"
+}

@@ -1,0 +1,156 @@
+{
+  "id": "90a27f2a-dc8a-5ca5-8219-4601f50ca37b",
+  "entity_uuid": "mediabank",
+  "title": "",
+  "description": "118976, Afbeelding van een draaiorgel bij de ingang van het warenhuis HEMA aan de Steenweg te Utrecht., Fotodienst GAU, fotograaf",
+  "asset": [
+    {
+      "uuid": "3c7165fb-f0c2-3f0b-f7e9-e0cef1700d80",
+      "name": "{90A27F2A-DC8A-5CA5-8219-4601F50CA37B}_0",
+      "mimetype": "image/jp2",
+      "fullname": "3c7165fb-f0c2-3f0b-f7e9-e0cef1700d80.jpg",
+      "available_mimetypes": [
+        "image/jp2"
+      ],
+      "dc_title": "",
+      "default_thumb": true,
+      "filename": "4ed0ea32-0b06-8313-4609-303272974cd2.jp2",
+      "width": 3666,
+      "height": 2984,
+      "rank": 1,
+      "mediatype": "image",
+      "topview": "https://images.memorix.nl/utr/topviewjson/memorix/3c7165fb-f0c2-3f0b-f7e9-e0cef1700d80",
+      "deepzoom": "https://images.memorix.nl/utr/deepzoom/3c7165fb-f0c2-3f0b-f7e9-e0cef1700d80.dzi",
+      "thumb": {
+        "small": "https://images.memorix.nl/utr/thumb/350x350crop/3c7165fb-f0c2-3f0b-f7e9-e0cef1700d80.jpg",
+        "medium": "https://images.memorix.nl/utr/thumb/350x350/3c7165fb-f0c2-3f0b-f7e9-e0cef1700d80.jpg",
+        "fluid": "https://images.memorix.nl/utr/thumb/mediabank-horizontal/3c7165fb-f0c2-3f0b-f7e9-e0cef1700d80.jpg",
+        "large": "https://images.memorix.nl/utr/thumb/640x480/3c7165fb-f0c2-3f0b-f7e9-e0cef1700d80.jpg",
+        "vertical": "https://images.memorix.nl/utr/thumb/mediabank-vertical/3c7165fb-f0c2-3f0b-f7e9-e0cef1700d80.jpg"
+      },
+      "download": "https://proxy.archieven.nl/download/39/90A27F2ADC8A5CA582194601F50CA37B",
+      "downloadList": false
+    }
+  ],
+  "pdf": [],
+  "metadata": [
+    {
+      "field": "catalogusnummer",
+      "label": "Catalogusnummer",
+      "value": "118976"
+    },
+    {
+      "field": "beschrijving",
+      "label": "Beschrijving",
+      "value": "Afbeelding van een draaiorgel bij de ingang van het warenhuis HEMA aan de Steenweg te Utrecht."
+    },
+    {
+      "field": "vervaardiger",
+      "label": "Vervaardiger",
+      "value": "Fotodienst GAU, fotograaf"
+    },
+    {
+      "field": "datering_vroegst",
+      "label": "Datering vroegst",
+      "value": "01-01-1983"
+    },
+    {
+      "field": "datering_laatst",
+      "label": "Datering laatst",
+      "value": "31-12-1983"
+    },
+    {
+      "field": "auteursrecht",
+      "label": "Auteursrechtlicentie",
+      "value": "CC BY 4.0"
+    },
+    {
+      "field": "uitleg_auteursrechten",
+      "label": "Uitleg auteursrechten",
+      "value": "U mag: downloaden, delen, kopiÃ«ren, publiceren en bewerken, ook met een commercieel doel. Voorwaarde: naamsvermelding van de vervaardiger. Zie ook: <a href=\"https://creativecommons.org/licenses/by/4.0/deed.nl\">CC-BY-4.0 licentie</a>"
+    },
+    {
+      "field": "auteursrechthouder",
+      "label": "Auteursrechthouder",
+      "value": "Het Utrechts Archief"
+    },
+    {
+      "field": "soort_beeldmateriaal",
+      "label": "Soort beeldmateriaal",
+      "value": "Fotografische documenten"
+    },
+    {
+      "field": "materiaalsoort",
+      "label": "Materiaalsoort",
+      "value": "Kleurennegatief"
+    },
+    {
+      "field": "materiaal_formaat",
+      "label": "Materiaal formaat",
+      "value": "300 dpi"
+    },
+    {
+      "field": "trefwoorden",
+      "label": "Trefwoorden",
+      "value": [
+        "Draaiorgels"
+      ]
+    },
+    {
+      "field": "soort_negatief",
+      "label": "Soort negatief",
+      "value": [
+        "Opnamenegatief L 2442",
+        "Digitale reproductie X 11311"
+      ]
+    },
+    {
+      "field": "download_original",
+      "label": "Downloadlink",
+      "value": [
+        "https://proxy.archieven.nl/download/39/90A27F2ADC8A5CA582194601F50CA37B"
+      ]
+    },
+    {
+      "field": "termen",
+      "label": "Termen",
+      "value": [
+        "<a href=\"https://data.cultureelerfgoed.nl/term/id/cht/49386897-f6a3-4323-bf07-95806ee78dcc\" target=\"_blank\">kleurennegatieven</a>"
+      ]
+    },
+    {
+      "field": "acs_keyword_help",
+      "label": "",
+      "value": "<a href=\"/over-automatische-trefwoorden\" class=\"icon-info-1\" target=\"_blank\"></a>"
+    },
+    {
+      "field": "acs_keyword_styled",
+      "label": "Automatische trefwoorden",
+      "value": [
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Wiel&quot;'})\">Wiel</a>: 97%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Band&quot;'})\">Band</a>: 97%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Motorvoertuig&quot;'})\">Motorvoertuig</a>: 91%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Gebouw&quot;'})\">Gebouw</a>: 91%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Infrastructuur&quot;'})\">Infrastructuur</a>: 89%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Voertuig&quot;'})\">Voertuig</a>: 88%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Weg oppervlak&quot;'})\">Weg oppervlak</a>: 87%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Wijze van transport&quot;'})\">Wijze van transport</a>: 87%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Buurt&quot;'})\">Buurt</a>: 82%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Asfalt&quot;'})\">Asfalt</a>: 81%"
+      ]
+    },
+    {
+      "field": "is_downloadable",
+      "label": "Downloadbaar",
+      "value": "ja"
+    }
+  ],
+  "geodata": [],
+  "webexpositions": null,
+  "links": {
+    "media": "https://webservices.memorix.nl/mediabank/media/90a27f2a-dc8a-5ca5-8219-4601f50ca37b"
+  },
+  "watermark": false,
+  "iprestricted": false,
+  "handle": "https://hetutrechtsarchief.nl/beeld/90A27F2ADC8A5CA582194601F50CA37B"
+}

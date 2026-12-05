@@ -1,0 +1,123 @@
+{
+  "id": "28abf3f6-b4b3-281a-e063-8f04000ad1a3",
+  "entity_uuid": "mediabank",
+  "title": "",
+  "description": "883781, Gezicht in de Steenweg te Utrecht, met winkelend publiek in het voetgangersgebied. Links het warenhuis HEMA en rechts de hoek met de Mariastraat., Fotodienst GAU, fotograaf",
+  "asset": [
+    {
+      "uuid": "45bbb1ec-9e08-cdd1-b5e9-0428e8e7340b",
+      "name": "{28ABF3F6-B4B3-281A-E063-8F04000AD1A3}_0",
+      "mimetype": "image/jp2",
+      "fullname": "45bbb1ec-9e08-cdd1-b5e9-0428e8e7340b.jpg",
+      "available_mimetypes": [
+        "image/jp2"
+      ],
+      "dc_title": "",
+      "default_thumb": true,
+      "filename": "e6bb0705-f24f-038b-cef9-9766f877b77a.jp2",
+      "width": 5826,
+      "height": 4791,
+      "rank": 1,
+      "mediatype": "image",
+      "topview": "https://images.memorix.nl/utr/topviewjson/memorix/45bbb1ec-9e08-cdd1-b5e9-0428e8e7340b",
+      "deepzoom": "https://images.memorix.nl/utr/deepzoom/45bbb1ec-9e08-cdd1-b5e9-0428e8e7340b.dzi",
+      "thumb": {
+        "small": "https://images.memorix.nl/utr/thumb/350x350crop/45bbb1ec-9e08-cdd1-b5e9-0428e8e7340b.jpg",
+        "medium": "https://images.memorix.nl/utr/thumb/350x350/45bbb1ec-9e08-cdd1-b5e9-0428e8e7340b.jpg",
+        "fluid": "https://images.memorix.nl/utr/thumb/mediabank-horizontal/45bbb1ec-9e08-cdd1-b5e9-0428e8e7340b.jpg",
+        "large": "https://images.memorix.nl/utr/thumb/640x480/45bbb1ec-9e08-cdd1-b5e9-0428e8e7340b.jpg",
+        "vertical": "https://images.memorix.nl/utr/thumb/mediabank-vertical/45bbb1ec-9e08-cdd1-b5e9-0428e8e7340b.jpg"
+      },
+      "download": "https://proxy.archieven.nl/download/39/28ABF3F6B4B3281AE0638F04000AD1A3",
+      "downloadList": false
+    }
+  ],
+  "pdf": [],
+  "metadata": [
+    {
+      "field": "catalogusnummer",
+      "label": "Catalogusnummer",
+      "value": "883781"
+    },
+    {
+      "field": "beschrijving",
+      "label": "Beschrijving",
+      "value": "Gezicht in de Steenweg te Utrecht, met winkelend publiek in het voetgangersgebied. Links het warenhuis HEMA en rechts de hoek met de Mariastraat."
+    },
+    {
+      "field": "vervaardiger",
+      "label": "Vervaardiger",
+      "value": "Fotodienst GAU, fotograaf"
+    },
+    {
+      "field": "datering_vroegst",
+      "label": "Datering vroegst",
+      "value": "01-06-1981"
+    },
+    {
+      "field": "datering_laatst",
+      "label": "Datering laatst",
+      "value": "30-06-1981"
+    },
+    {
+      "field": "auteursrecht",
+      "label": "Auteursrechtlicentie",
+      "value": "CC BY 4.0"
+    },
+    {
+      "field": "uitleg_auteursrechten",
+      "label": "Uitleg auteursrechten",
+      "value": "U mag: downloaden, delen, kopiëren, publiceren en bewerken, ook met een commercieel doel. Voorwaarde: naamsvermelding van de vervaardiger. Zie ook: <a href=\"https://creativecommons.org/licenses/by/4.0/deed.nl\">CC-BY-4.0 licentie</a>"
+    },
+    {
+      "field": "auteursrechthouder",
+      "label": "Auteursrechthouder",
+      "value": "Het Utrechts Archief"
+    },
+    {
+      "field": "soort_beeldmateriaal",
+      "label": "Soort beeldmateriaal",
+      "value": "Fotografische documenten"
+    },
+    {
+      "field": "materiaalsoort",
+      "label": "Materiaalsoort",
+      "value": "Digitale reproductie"
+    },
+    {
+      "field": "trefwoorden",
+      "label": "Trefwoorden",
+      "value": [
+        "Interieurzaken"
+      ]
+    },
+    {
+      "field": "soort_negatief",
+      "label": "Soort negatief",
+      "value": [
+        "Opnamenegatief B 5284 G",
+        "digitale reproductie X 225155"
+      ]
+    },
+    {
+      "field": "download_original",
+      "label": "Downloadlink",
+      "value": [
+        "https://proxy.archieven.nl/download/39/28ABF3F6B4B3281AE0638F04000AD1A3"
+      ]
+    },
+    {
+      "field": "is_downloadable",
+      "label": "Downloadbaar",
+      "value": "ja"
+    }
+  ],
+  "geodata": [],
+  "webexpositions": null,
+  "links": {
+    "media": "https://webservices.memorix.nl/mediabank/media/28abf3f6-b4b3-281a-e063-8f04000ad1a3"
+  },
+  "watermark": false,
+  "iprestricted": false,
+  "handle": "https://hetutrechtsarchief.nl/beeld/28ABF3F6B4B3281AE0638F04000AD1A3"
+}

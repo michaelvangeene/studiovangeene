@@ -1,0 +1,122 @@
+{
+  "id": "3f185a0f-a961-1a92-e063-8f04000a24be",
+  "entity_uuid": "mediabank",
+  "title": "",
+  "description": "915339, Gezicht door de Lauwersteeg te Utrecht, vanuit de steeg naar het noorden, met op de achtergrond rechts de onderdoorgang naar de Oudegracht., Goosen, D.C., fotograaf",
+  "asset": [
+    {
+      "uuid": "b9759f28-9592-4574-7b1c-6c58a304f2ed",
+      "name": "{3F185A0F-A961-1A92-E063-8F04000A24BE}_0",
+      "mimetype": "image/jp2",
+      "fullname": "b9759f28-9592-4574-7b1c-6c58a304f2ed.jpg",
+      "available_mimetypes": [
+        "image/jp2"
+      ],
+      "dc_title": "",
+      "default_thumb": true,
+      "filename": "acd7795a-9253-fed4-d710-5ba83d567b88.jp2",
+      "width": 2658,
+      "height": 3543,
+      "rank": 1,
+      "mediatype": "image",
+      "topview": "https://images.memorix.nl/utr/topviewjson/memorix/b9759f28-9592-4574-7b1c-6c58a304f2ed",
+      "deepzoom": "https://images.memorix.nl/utr/deepzoom/b9759f28-9592-4574-7b1c-6c58a304f2ed.dzi",
+      "thumb": {
+        "small": "https://images.memorix.nl/utr/thumb/350x350crop/b9759f28-9592-4574-7b1c-6c58a304f2ed.jpg",
+        "medium": "https://images.memorix.nl/utr/thumb/350x350/b9759f28-9592-4574-7b1c-6c58a304f2ed.jpg",
+        "fluid": "https://images.memorix.nl/utr/thumb/mediabank-horizontal/b9759f28-9592-4574-7b1c-6c58a304f2ed.jpg",
+        "large": "https://images.memorix.nl/utr/thumb/640x480/b9759f28-9592-4574-7b1c-6c58a304f2ed.jpg",
+        "vertical": "https://images.memorix.nl/utr/thumb/mediabank-vertical/b9759f28-9592-4574-7b1c-6c58a304f2ed.jpg"
+      },
+      "download": "https://proxy.archieven.nl/download/39/3F185A0FA9611A92E0638F04000A24BE",
+      "downloadList": false
+    }
+  ],
+  "pdf": [],
+  "metadata": [
+    {
+      "field": "catalogusnummer",
+      "label": "Catalogusnummer",
+      "value": "915339"
+    },
+    {
+      "field": "beschrijving",
+      "label": "Beschrijving",
+      "value": "Gezicht door de Lauwersteeg te Utrecht, vanuit de steeg naar het noorden, met op de achtergrond rechts de onderdoorgang naar de Oudegracht."
+    },
+    {
+      "field": "vervaardiger",
+      "label": "Vervaardiger",
+      "value": "Goosen, D.C., fotograaf"
+    },
+    {
+      "field": "datering_vroegst",
+      "label": "Datering vroegst",
+      "value": "07-09-2025"
+    },
+    {
+      "field": "datering_laatst",
+      "label": "Datering laatst",
+      "value": "07-09-2025"
+    },
+    {
+      "field": "auteursrecht",
+      "label": "Auteursrechtlicentie",
+      "value": "CC BY 4.0"
+    },
+    {
+      "field": "uitleg_auteursrechten",
+      "label": "Uitleg auteursrechten",
+      "value": "U mag: downloaden, delen, kopiÃ«ren, publiceren en bewerken, ook met een commercieel doel. Voorwaarde: naamsvermelding van de vervaardiger. Zie ook: <a href=\"https://creativecommons.org/licenses/by/4.0/deed.nl\">CC-BY-4.0 licentie</a>"
+    },
+    {
+      "field": "auteursrechthouder",
+      "label": "Auteursrechthouder",
+      "value": "Goosen, D.C."
+    },
+    {
+      "field": "soort_beeldmateriaal",
+      "label": "Soort beeldmateriaal",
+      "value": "Fotografische documenten"
+    },
+    {
+      "field": "materiaalsoort",
+      "label": "Materiaalsoort",
+      "value": "Digitale opname"
+    },
+    {
+      "field": "soort_negatief",
+      "label": "Soort negatief",
+      "value": [
+        "digitale opnames X 243981"
+      ]
+    },
+    {
+      "field": "download_original",
+      "label": "Downloadlink",
+      "value": [
+        "https://proxy.archieven.nl/download/39/3F185A0FA9611A92E0638F04000A24BE"
+      ]
+    },
+    {
+      "field": "termen",
+      "label": "Termen",
+      "value": [
+        "<a href=\"http://vocab.getty.edu/aat/300215302\" target=\"_blank\">digitale afbeeldingen</a>"
+      ]
+    },
+    {
+      "field": "is_downloadable",
+      "label": "Downloadbaar",
+      "value": "ja"
+    }
+  ],
+  "geodata": [],
+  "webexpositions": null,
+  "links": {
+    "media": "https://webservices.memorix.nl/mediabank/media/3f185a0f-a961-1a92-e063-8f04000a24be"
+  },
+  "watermark": false,
+  "iprestricted": false,
+  "handle": "https://hetutrechtsarchief.nl/beeld/3F185A0FA9611A92E0638F04000A24BE"
+}

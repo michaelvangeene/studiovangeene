@@ -1,0 +1,131 @@
+{
+  "id": "189e6279-c214-55f7-bdcb-dd073bd7632d",
+  "entity_uuid": "mediabank",
+  "title": "",
+  "description": "84362, Overzicht van de stad Utrecht, vanaf de Domtoren, uit het oosten, met in het midden de Steenweg. Links de Buurkerk (Buurkerkhof).<br/><br/>N.B. De foto is vanaf hetzelfde standpunt genomen als cat. nr. 84351., Fotodienst GAU, fotograaf",
+  "asset": [
+    {
+      "uuid": "3a907d82-5fcc-d4c3-8eeb-587d39eb02a3",
+      "name": "{189E6279-C214-55F7-BDCB-DD073BD7632D}_0",
+      "mimetype": "image/jp2",
+      "fullname": "3a907d82-5fcc-d4c3-8eeb-587d39eb02a3.jpg",
+      "available_mimetypes": [
+        "image/jp2"
+      ],
+      "dc_title": "",
+      "default_thumb": true,
+      "filename": "81aaffe0-1014-4fd5-ca9c-1be088f53156.jp2",
+      "width": 3933,
+      "height": 3052,
+      "rank": 1,
+      "mediatype": "image",
+      "topview": "https://images.memorix.nl/utr/topviewjson/memorix/3a907d82-5fcc-d4c3-8eeb-587d39eb02a3",
+      "deepzoom": "https://images.memorix.nl/utr/deepzoom/3a907d82-5fcc-d4c3-8eeb-587d39eb02a3.dzi",
+      "thumb": {
+        "small": "https://images.memorix.nl/utr/thumb/350x350crop/3a907d82-5fcc-d4c3-8eeb-587d39eb02a3.jpg",
+        "medium": "https://images.memorix.nl/utr/thumb/350x350/3a907d82-5fcc-d4c3-8eeb-587d39eb02a3.jpg",
+        "fluid": "https://images.memorix.nl/utr/thumb/mediabank-horizontal/3a907d82-5fcc-d4c3-8eeb-587d39eb02a3.jpg",
+        "large": "https://images.memorix.nl/utr/thumb/640x480/3a907d82-5fcc-d4c3-8eeb-587d39eb02a3.jpg",
+        "vertical": "https://images.memorix.nl/utr/thumb/mediabank-vertical/3a907d82-5fcc-d4c3-8eeb-587d39eb02a3.jpg"
+      },
+      "download": "https://proxy.archieven.nl/download/39/189E6279C21455F7BDCBDD073BD7632D",
+      "downloadList": false
+    }
+  ],
+  "pdf": [],
+  "metadata": [
+    {
+      "field": "catalogusnummer",
+      "label": "Catalogusnummer",
+      "value": "84362"
+    },
+    {
+      "field": "beschrijving",
+      "label": "Beschrijving",
+      "value": "Overzicht van de stad Utrecht, vanaf de Domtoren, uit het oosten, met in het midden de Steenweg. Links de Buurkerk (Buurkerkhof).<br/><br/>N.B. De foto is vanaf hetzelfde standpunt genomen als cat. nr. 84351."
+    },
+    {
+      "field": "vervaardiger",
+      "label": "Vervaardiger",
+      "value": "Fotodienst GAU, fotograaf"
+    },
+    {
+      "field": "datering_vroegst",
+      "label": "Datering vroegst",
+      "value": "01-01-1982"
+    },
+    {
+      "field": "datering_laatst",
+      "label": "Datering laatst",
+      "value": "31-12-1982"
+    },
+    {
+      "field": "auteursrecht",
+      "label": "Auteursrechtlicentie",
+      "value": "CC BY 4.0"
+    },
+    {
+      "field": "uitleg_auteursrechten",
+      "label": "Uitleg auteursrechten",
+      "value": "U mag: downloaden, delen, kopiëren, publiceren en bewerken, ook met een commercieel doel. Voorwaarde: naamsvermelding van de vervaardiger. Zie ook: <a href=\"https://creativecommons.org/licenses/by/4.0/deed.nl\">CC-BY-4.0 licentie</a>"
+    },
+    {
+      "field": "auteursrechthouder",
+      "label": "Auteursrechthouder",
+      "value": "Het Utrechts Archief"
+    },
+    {
+      "field": "soort_beeldmateriaal",
+      "label": "Soort beeldmateriaal",
+      "value": "Fotografische documenten"
+    },
+    {
+      "field": "materiaalsoort",
+      "label": "Materiaalsoort",
+      "value": "Foto"
+    },
+    {
+      "field": "soort_negatief",
+      "label": "Soort negatief",
+      "value": [
+        "Opnamenegatief C 19255 L",
+        "Digitale reproductie X 48750"
+      ]
+    },
+    {
+      "field": "afmeting",
+      "label": "Afmeting",
+      "value": [
+        "breedte 24 cm",
+        "hoogte 19 cm"
+      ]
+    },
+    {
+      "field": "download_original",
+      "label": "Downloadlink",
+      "value": [
+        "https://proxy.archieven.nl/download/39/189E6279C21455F7BDCBDD073BD7632D"
+      ]
+    },
+    {
+      "field": "termen",
+      "label": "Termen",
+      "value": [
+        "<a href=\"http://vocab.getty.edu/aat/300046300\" target=\"_blank\">foto's</a>"
+      ]
+    },
+    {
+      "field": "is_downloadable",
+      "label": "Downloadbaar",
+      "value": "ja"
+    }
+  ],
+  "geodata": [],
+  "webexpositions": null,
+  "links": {
+    "media": "https://webservices.memorix.nl/mediabank/media/189e6279-c214-55f7-bdcb-dd073bd7632d"
+  },
+  "watermark": false,
+  "iprestricted": false,
+  "handle": "https://hetutrechtsarchief.nl/beeld/189E6279C21455F7BDCBDD073BD7632D"
+}

@@ -1,0 +1,123 @@
+{
+  "id": "bb9f874f-b46d-5198-b00e-4e2935e5bcc1",
+  "entity_uuid": "mediabank",
+  "title": "",
+  "description": "816413, Overzicht van de binnenstad van Utrecht, vanaf de Domtoren, uit het oosten, met links op de voorgrond de Buurkerk (Buurkerkhof), in het midden de Steenweg, rechts de Oudegracht en op de achtergrond de gebouwen van de Jaarbeurs op het Vredenburg, waarvan het 2e Jaarbeursgebouw nog in aanbouw is., Werf, F.F. van der, fotograaf",
+  "asset": [
+    {
+      "uuid": "2d0d77e1-3e8e-b81b-c474-6fad4d8d2d90",
+      "name": "{BB9F874F-B46D-5198-B00E-4E2935E5BCC1}_0",
+      "mimetype": "image/jp2",
+      "fullname": "2d0d77e1-3e8e-b81b-c474-6fad4d8d2d90.jpg",
+      "available_mimetypes": [
+        "image/jp2"
+      ],
+      "dc_title": "",
+      "default_thumb": true,
+      "filename": "f05dd65b-2032-d913-f16e-5d92df70791e.jp2",
+      "width": 3980,
+      "height": 2876,
+      "rank": 1,
+      "mediatype": "image",
+      "topview": "https://images.memorix.nl/utr/topviewjson/memorix/2d0d77e1-3e8e-b81b-c474-6fad4d8d2d90",
+      "deepzoom": "https://images.memorix.nl/utr/deepzoom/2d0d77e1-3e8e-b81b-c474-6fad4d8d2d90.dzi",
+      "thumb": {
+        "small": "https://images.memorix.nl/utr/thumb/350x350crop/2d0d77e1-3e8e-b81b-c474-6fad4d8d2d90.jpg",
+        "medium": "https://images.memorix.nl/utr/thumb/350x350/2d0d77e1-3e8e-b81b-c474-6fad4d8d2d90.jpg",
+        "fluid": "https://images.memorix.nl/utr/thumb/mediabank-horizontal/2d0d77e1-3e8e-b81b-c474-6fad4d8d2d90.jpg",
+        "large": "https://images.memorix.nl/utr/thumb/640x480/2d0d77e1-3e8e-b81b-c474-6fad4d8d2d90.jpg",
+        "vertical": "https://images.memorix.nl/utr/thumb/mediabank-vertical/2d0d77e1-3e8e-b81b-c474-6fad4d8d2d90.jpg"
+      },
+      "download": "https://proxy.archieven.nl/download/39/BB9F874FB46D5198B00E4E2935E5BCC1",
+      "downloadList": false
+    }
+  ],
+  "pdf": [],
+  "metadata": [
+    {
+      "field": "catalogusnummer",
+      "label": "Catalogusnummer",
+      "value": "816413"
+    },
+    {
+      "field": "beschrijving",
+      "label": "Beschrijving",
+      "value": "Overzicht van de binnenstad van Utrecht, vanaf de Domtoren, uit het oosten, met links op de voorgrond de Buurkerk (Buurkerkhof), in het midden de Steenweg, rechts de Oudegracht en op de achtergrond de gebouwen van de Jaarbeurs op het Vredenburg, waarvan het 2e Jaarbeursgebouw nog in aanbouw is."
+    },
+    {
+      "field": "vervaardiger",
+      "label": "Vervaardiger",
+      "value": "Werf, F.F. van der, fotograaf"
+    },
+    {
+      "field": "datering_vroegst",
+      "label": "Datering vroegst",
+      "value": "01-01-1929"
+    },
+    {
+      "field": "datering_laatst",
+      "label": "Datering laatst",
+      "value": "31-12-1929"
+    },
+    {
+      "field": "auteursrecht",
+      "label": "Auteursrechtlicentie",
+      "value": "CC BY 4.0"
+    },
+    {
+      "field": "uitleg_auteursrechten",
+      "label": "Uitleg auteursrechten",
+      "value": "U mag: downloaden, delen, kopiëren, publiceren en bewerken, ook met een commercieel doel. Voorwaarde: naamsvermelding van de vervaardiger. Zie ook: <a href=\"https://creativecommons.org/licenses/by/4.0/deed.nl\">CC-BY-4.0 licentie</a>"
+    },
+    {
+      "field": "auteursrechthouder",
+      "label": "Auteursrechthouder",
+      "value": "Het Utrechts Archief"
+    },
+    {
+      "field": "soort_beeldmateriaal",
+      "label": "Soort beeldmateriaal",
+      "value": "Fotografische documenten"
+    },
+    {
+      "field": "materiaalsoort",
+      "label": "Materiaalsoort",
+      "value": "Digitale reproductie"
+    },
+    {
+      "field": "soort_negatief",
+      "label": "Soort negatief",
+      "value": [
+        "Opnamenegatief U 1837",
+        "digitale reproductie X 80109"
+      ]
+    },
+    {
+      "field": "download_original",
+      "label": "Downloadlink",
+      "value": [
+        "https://proxy.archieven.nl/download/39/BB9F874FB46D5198B00E4E2935E5BCC1"
+      ]
+    },
+    {
+      "field": "termen",
+      "label": "Termen",
+      "value": [
+        "<a href=\"https://data.rkd.nl/artists/220714\" target=\"_blank\">Werf, Frans Ferdinand van der</a>"
+      ]
+    },
+    {
+      "field": "is_downloadable",
+      "label": "Downloadbaar",
+      "value": "ja"
+    }
+  ],
+  "geodata": [],
+  "webexpositions": null,
+  "links": {
+    "media": "https://webservices.memorix.nl/mediabank/media/bb9f874f-b46d-5198-b00e-4e2935e5bcc1"
+  },
+  "watermark": false,
+  "iprestricted": false,
+  "handle": "https://hetutrechtsarchief.nl/beeld/BB9F874FB46D5198B00E4E2935E5BCC1"
+}

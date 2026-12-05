@@ -1,0 +1,159 @@
+{
+  "id": "2f23fad6-c247-52ef-975d-701a701b38fd",
+  "entity_uuid": "mediabank",
+  "title": "",
+  "description": "66960, Gezicht op de voorgevel van het warenhuis HEMA, Oudegracht 137 te Utrecht., Gemeentearchief Utrecht, fotograaf",
+  "asset": [
+    {
+      "uuid": "131df0f5-3f68-d67b-d2bf-82ad3eae638d",
+      "name": "{2F23FAD6-C247-52EF-975D-701A701B38FD}_0",
+      "mimetype": "image/jp2",
+      "fullname": "131df0f5-3f68-d67b-d2bf-82ad3eae638d.jpg",
+      "available_mimetypes": [
+        "image/jp2"
+      ],
+      "dc_title": "",
+      "default_thumb": true,
+      "filename": "d4e6b296-a882-43c9-8ec2-551b0f92dcd0.jp2",
+      "width": 3072,
+      "height": 3906,
+      "rank": 1,
+      "mediatype": "image",
+      "topview": "https://images.memorix.nl/utr/topviewjson/memorix/131df0f5-3f68-d67b-d2bf-82ad3eae638d",
+      "deepzoom": "https://images.memorix.nl/utr/deepzoom/131df0f5-3f68-d67b-d2bf-82ad3eae638d.dzi",
+      "thumb": {
+        "small": "https://images.memorix.nl/utr/thumb/350x350crop/131df0f5-3f68-d67b-d2bf-82ad3eae638d.jpg",
+        "medium": "https://images.memorix.nl/utr/thumb/350x350/131df0f5-3f68-d67b-d2bf-82ad3eae638d.jpg",
+        "fluid": "https://images.memorix.nl/utr/thumb/mediabank-horizontal/131df0f5-3f68-d67b-d2bf-82ad3eae638d.jpg",
+        "large": "https://images.memorix.nl/utr/thumb/640x480/131df0f5-3f68-d67b-d2bf-82ad3eae638d.jpg",
+        "vertical": "https://images.memorix.nl/utr/thumb/mediabank-vertical/131df0f5-3f68-d67b-d2bf-82ad3eae638d.jpg"
+      },
+      "download": "https://proxy.archieven.nl/download/39/2F23FAD6C24752EF975D701A701B38FD",
+      "downloadList": false
+    }
+  ],
+  "pdf": [],
+  "metadata": [
+    {
+      "field": "catalogusnummer",
+      "label": "Catalogusnummer",
+      "value": "66960"
+    },
+    {
+      "field": "beschrijving",
+      "label": "Beschrijving",
+      "value": "Gezicht op de voorgevel van het warenhuis HEMA, Oudegracht 137 te Utrecht."
+    },
+    {
+      "field": "vervaardiger",
+      "label": "Vervaardiger",
+      "value": "Gemeentearchief Utrecht, fotograaf"
+    },
+    {
+      "field": "datering_vroegst",
+      "label": "Datering vroegst",
+      "value": "01-01-1974"
+    },
+    {
+      "field": "datering_laatst",
+      "label": "Datering laatst",
+      "value": "31-12-1974"
+    },
+    {
+      "field": "auteursrecht",
+      "label": "Auteursrechtlicentie",
+      "value": "CC BY 4.0"
+    },
+    {
+      "field": "uitleg_auteursrechten",
+      "label": "Uitleg auteursrechten",
+      "value": "U mag: downloaden, delen, kopiÃ«ren, publiceren en bewerken, ook met een commercieel doel. Voorwaarde: naamsvermelding van de vervaardiger. Zie ook: <a href=\"https://creativecommons.org/licenses/by/4.0/deed.nl\">CC-BY-4.0 licentie</a>"
+    },
+    {
+      "field": "auteursrechthouder",
+      "label": "Auteursrechthouder",
+      "value": "Het Utrechts Archief"
+    },
+    {
+      "field": "soort_beeldmateriaal",
+      "label": "Soort beeldmateriaal",
+      "value": "Fotografische documenten"
+    },
+    {
+      "field": "materiaalsoort",
+      "label": "Materiaalsoort",
+      "value": "Foto"
+    },
+    {
+      "field": "trefwoorden",
+      "label": "Trefwoorden",
+      "value": [
+        "Oudegracht tussen de Bakkerbrug en de Bezembrug"
+      ]
+    },
+    {
+      "field": "soort_negatief",
+      "label": "Soort negatief",
+      "value": [
+        "Opnamenegatief C 4617",
+        "Digitale reproductie X 26319"
+      ]
+    },
+    {
+      "field": "afmeting",
+      "label": "Afmeting",
+      "value": [
+        "breedte. 17 cm",
+        "hoogte 22 cm"
+      ]
+    },
+    {
+      "field": "download_original",
+      "label": "Downloadlink",
+      "value": [
+        "https://proxy.archieven.nl/download/39/2F23FAD6C24752EF975D701A701B38FD"
+      ]
+    },
+    {
+      "field": "termen",
+      "label": "Termen",
+      "value": [
+        "<a href=\"http://vocab.getty.edu/aat/300046300\" target=\"_blank\">foto's</a>"
+      ]
+    },
+    {
+      "field": "acs_keyword_help",
+      "label": "",
+      "value": "<a href=\"/over-automatische-trefwoorden\" class=\"icon-info-1\" target=\"_blank\"></a>"
+    },
+    {
+      "field": "acs_keyword_styled",
+      "label": "Automatische trefwoorden",
+      "value": [
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Gebouw&quot;'})\">Gebouw</a>: 96%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Wit&quot;'})\">Wit</a>: 92%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Venster&quot;'})\">Venster</a>: 92%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Hemel&quot;'})\">Hemel</a>: 91%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Zwart&quot;'})\">Zwart</a>: 90%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Boom&quot;'})\">Boom</a>: 83%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Zwart en wit&quot;'})\">Zwart en wit</a>: 82%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Buurt&quot;'})\">Buurt</a>: 81%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Facade&quot;'})\">Facade</a>: 78%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Stad&quot;'})\">Stad</a>: 77%"
+      ]
+    },
+    {
+      "field": "is_downloadable",
+      "label": "Downloadbaar",
+      "value": "ja"
+    }
+  ],
+  "geodata": [],
+  "webexpositions": null,
+  "links": {
+    "media": "https://webservices.memorix.nl/mediabank/media/2f23fad6-c247-52ef-975d-701a701b38fd"
+  },
+  "watermark": false,
+  "iprestricted": false,
+  "handle": "https://hetutrechtsarchief.nl/beeld/2F23FAD6C24752EF975D701A701B38FD"
+}

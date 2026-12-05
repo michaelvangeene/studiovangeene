@@ -1,0 +1,135 @@
+{
+  "id": "d39a4f96-95b0-577b-bcc4-f74824ae5e02",
+  "entity_uuid": "mediabank",
+  "title": "",
+  "description": "402993, Gezicht op de aan de Steenweg gelegen gevel van het warenhuis HEMA (Oudegracht 137) te Utrecht., Foto Smit (Almelo), fotograaf",
+  "asset": [
+    {
+      "thumb": {
+        "small": "//hetutrechtsarchief.nl/templates/cust-utr-website/resources/img/mediabank-restricted.png?v=2",
+        "medium": "//hetutrechtsarchief.nl/templates/cust-utr-website/resources/img/mediabank-restricted.png?v=2",
+        "fluid": "//hetutrechtsarchief.nl/templates/cust-utr-website/resources/img/mediabank-restricted.png?v=2",
+        "large": "//hetutrechtsarchief.nl/templates/cust-utr-website/resources/img/mediabank-restricted.png?v=2",
+        "vertical": "//hetutrechtsarchief.nl/templates/cust-utr-website/resources/img/mediabank-restricted.png?v=2"
+      }
+    }
+  ],
+  "pdf": [],
+  "metadata": [
+    {
+      "field": "catalogusnummer",
+      "label": "Catalogusnummer",
+      "value": "402993"
+    },
+    {
+      "field": "beschrijving",
+      "label": "Beschrijving",
+      "value": "Gezicht op de aan de Steenweg gelegen gevel van het warenhuis HEMA (Oudegracht 137) te Utrecht."
+    },
+    {
+      "field": "vervaardiger",
+      "label": "Vervaardiger",
+      "value": "Foto Smit (Almelo), fotograaf"
+    },
+    {
+      "field": "datering_vroegst",
+      "label": "Datering vroegst",
+      "value": "01-01-1980"
+    },
+    {
+      "field": "datering_laatst",
+      "label": "Datering laatst",
+      "value": "31-12-1985"
+    },
+    {
+      "field": "auteursrecht",
+      "label": "Auteursrechtlicentie",
+      "value": "Licentie onbekend 1.0"
+    },
+    {
+      "field": "uitleg_auteursrechten",
+      "label": "Uitleg auteursrechten",
+      "value": "U mag: bekijken in de <a href=\"https://hetutrechtsarchief.nl/onderzoek/studiezaal\">studiezaal</a> van Het Utrechts Archief. Wat niet mag: downloaden, delen, kopiÃ«ren, bewerken of publiceren zonder schriftelijke toestemming van de mogelijke auteursrechthebbende. Zie ook: <a href=\"http://hetutrechtsarchief.nl/disclaimer-colofon\">Licentie onbekend</a>"
+    },
+    {
+      "field": "soort_beeldmateriaal",
+      "label": "Soort beeldmateriaal",
+      "value": "Fotografische documenten"
+    },
+    {
+      "field": "materiaalsoort",
+      "label": "Materiaalsoort",
+      "value": "Kleurenfoto"
+    },
+    {
+      "field": "trefwoorden",
+      "label": "Trefwoorden",
+      "value": [
+        "Warenhuizen"
+      ]
+    },
+    {
+      "field": "soort_negatief",
+      "label": "Soort negatief",
+      "value": [
+        "digitale reproductie X 42157"
+      ]
+    },
+    {
+      "field": "afmeting",
+      "label": "Afmeting",
+      "value": [
+        "breedte 22 cm",
+        "hoogte 19 cm"
+      ]
+    },
+    {
+      "field": "download_original",
+      "label": "Downloadlink",
+      "value": [
+        "https://proxy.archieven.nl/download/39/D39A4F9695B0577BBCC4F74824AE5E02"
+      ]
+    },
+    {
+      "field": "termen",
+      "label": "Termen",
+      "value": [
+        "<a href=\"https://data.cultureelerfgoed.nl/term/id/cht/9454c8a6-b6c1-4d4a-811a-b606fce453f6\" target=\"_blank\">kleurenfoto's</a>"
+      ]
+    },
+    {
+      "field": "acs_keyword_help",
+      "label": "",
+      "value": "<a href=\"/over-automatische-trefwoorden\" class=\"icon-info-1\" target=\"_blank\"></a>"
+    },
+    {
+      "field": "acs_keyword_styled",
+      "label": "Automatische trefwoorden",
+      "value": [
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Wiel&quot;'})\">Wiel</a>: 97%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Band&quot;'})\">Band</a>: 96%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Gebouw&quot;'})\">Gebouw</a>: 95%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Hemel&quot;'})\">Hemel</a>: 95%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Venster&quot;'})\">Venster</a>: 93%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Voertuig&quot;'})\">Voertuig</a>: 91%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Fiets&quot;'})\">Fiets</a>: 89%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Wolk&quot;'})\">Wolk</a>: 87%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Stedelijk ontwerp&quot;'})\">Stedelijk ontwerp</a>: 85%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Auto&quot;'})\">Auto</a>: 83%"
+      ]
+    },
+    {
+      "field": "is_downloadable",
+      "label": "Downloadbaar",
+      "value": "nee"
+    }
+  ],
+  "geodata": [],
+  "webexpositions": null,
+  "links": {
+    "media": "https://webservices.memorix.nl/mediabank/media/d39a4f96-95b0-577b-bcc4-f74824ae5e02"
+  },
+  "watermark": false,
+  "iprestricted": true,
+  "handle": "https://hetutrechtsarchief.nl/beeld/D39A4F9695B0577BBCC4F74824AE5E02"
+}

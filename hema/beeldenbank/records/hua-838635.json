@@ -1,0 +1,123 @@
+{
+  "id": "7db070ce-f70d-5662-e053-4701000ac60b",
+  "entity_uuid": "mediabank",
+  "title": "",
+  "description": "838635, Luchtfoto van het Buurkerkhof met de Buurkerk te Utrecht, uit het zuidwesten. Achter de kerk de Steenweg en rechtsboven de Vismarkt, overgaand in de Stadhuisbrug., Fotodienst GAU, fotograaf",
+  "asset": [
+    {
+      "uuid": "7b2c3c50-369a-acfd-5c3c-eb59405898d0",
+      "name": "{7DB070CE-F70D-5662-E053-4701000AC60B}_0",
+      "mimetype": "image/jp2",
+      "fullname": "7b2c3c50-369a-acfd-5c3c-eb59405898d0.jpg",
+      "available_mimetypes": [
+        "image/jp2"
+      ],
+      "dc_title": "",
+      "default_thumb": true,
+      "filename": "80ec5fd4-c0a8-94f5-d0a8-cb3aab2d608a.jp2",
+      "width": 5323,
+      "height": 4409,
+      "rank": 1,
+      "mediatype": "image",
+      "topview": "https://images.memorix.nl/utr/topviewjson/memorix/7b2c3c50-369a-acfd-5c3c-eb59405898d0",
+      "deepzoom": "https://images.memorix.nl/utr/deepzoom/7b2c3c50-369a-acfd-5c3c-eb59405898d0.dzi",
+      "thumb": {
+        "small": "https://images.memorix.nl/utr/thumb/350x350crop/7b2c3c50-369a-acfd-5c3c-eb59405898d0.jpg",
+        "medium": "https://images.memorix.nl/utr/thumb/350x350/7b2c3c50-369a-acfd-5c3c-eb59405898d0.jpg",
+        "fluid": "https://images.memorix.nl/utr/thumb/mediabank-horizontal/7b2c3c50-369a-acfd-5c3c-eb59405898d0.jpg",
+        "large": "https://images.memorix.nl/utr/thumb/640x480/7b2c3c50-369a-acfd-5c3c-eb59405898d0.jpg",
+        "vertical": "https://images.memorix.nl/utr/thumb/mediabank-vertical/7b2c3c50-369a-acfd-5c3c-eb59405898d0.jpg"
+      },
+      "download": "https://proxy.archieven.nl/download/39/7DB070CEF70D5662E0534701000AC60B",
+      "downloadList": false
+    }
+  ],
+  "pdf": [],
+  "metadata": [
+    {
+      "field": "catalogusnummer",
+      "label": "Catalogusnummer",
+      "value": "838635"
+    },
+    {
+      "field": "beschrijving",
+      "label": "Beschrijving",
+      "value": "Luchtfoto van het Buurkerkhof met de Buurkerk te Utrecht, uit het zuidwesten. Achter de kerk de Steenweg en rechtsboven de Vismarkt, overgaand in de Stadhuisbrug."
+    },
+    {
+      "field": "vervaardiger",
+      "label": "Vervaardiger",
+      "value": "Fotodienst GAU, fotograaf"
+    },
+    {
+      "field": "datering_vroegst",
+      "label": "Datering vroegst",
+      "value": "13-05-1997"
+    },
+    {
+      "field": "datering_laatst",
+      "label": "Datering laatst",
+      "value": "13-05-1997"
+    },
+    {
+      "field": "auteursrecht",
+      "label": "Auteursrechtlicentie",
+      "value": "CC BY 4.0"
+    },
+    {
+      "field": "uitleg_auteursrechten",
+      "label": "Uitleg auteursrechten",
+      "value": "U mag: downloaden, delen, kopiëren, publiceren en bewerken, ook met een commercieel doel. Voorwaarde: naamsvermelding van de vervaardiger. Zie ook: <a href=\"https://creativecommons.org/licenses/by/4.0/deed.nl\">CC-BY-4.0 licentie</a>"
+    },
+    {
+      "field": "auteursrechthouder",
+      "label": "Auteursrechthouder",
+      "value": "Het Utrechts Archief"
+    },
+    {
+      "field": "soort_beeldmateriaal",
+      "label": "Soort beeldmateriaal",
+      "value": "Fotografische documenten"
+    },
+    {
+      "field": "materiaalsoort",
+      "label": "Materiaalsoort",
+      "value": "Digitale reproductie"
+    },
+    {
+      "field": "trefwoorden",
+      "label": "Trefwoorden",
+      "value": [
+        "Kerken"
+      ]
+    },
+    {
+      "field": "soort_negatief",
+      "label": "Soort negatief",
+      "value": [
+        "opnamenegatief L 7115 A",
+        "digitale reproductie X 148770"
+      ]
+    },
+    {
+      "field": "download_original",
+      "label": "Downloadlink",
+      "value": [
+        "https://proxy.archieven.nl/download/39/7DB070CEF70D5662E0534701000AC60B"
+      ]
+    },
+    {
+      "field": "is_downloadable",
+      "label": "Downloadbaar",
+      "value": "ja"
+    }
+  ],
+  "geodata": [],
+  "webexpositions": null,
+  "links": {
+    "media": "https://webservices.memorix.nl/mediabank/media/7db070ce-f70d-5662-e053-4701000ac60b"
+  },
+  "watermark": false,
+  "iprestricted": false,
+  "handle": "https://hetutrechtsarchief.nl/beeld/7DB070CEF70D5662E0534701000AC60B"
+}

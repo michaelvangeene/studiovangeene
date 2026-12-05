@@ -1,0 +1,136 @@
+{
+  "id": "5ab63cf3-da66-5a7a-85be-9f91fa380c09",
+  "entity_uuid": "mediabank",
+  "title": "",
+  "description": "402992, Gezicht op de voorgevel van het warenhuis HEMA (Oudegracht 137) te Utrecht, met rechts het pand Oudegracht 135 (kledingwinkel Claudia StrÃ¤ter) op de hoek van de Bakkerstraat., Foto Smit (Almelo), fotograaf",
+  "asset": [
+    {
+      "thumb": {
+        "small": "//hetutrechtsarchief.nl/templates/cust-utr-website/resources/img/mediabank-restricted.png?v=2",
+        "medium": "//hetutrechtsarchief.nl/templates/cust-utr-website/resources/img/mediabank-restricted.png?v=2",
+        "fluid": "//hetutrechtsarchief.nl/templates/cust-utr-website/resources/img/mediabank-restricted.png?v=2",
+        "large": "//hetutrechtsarchief.nl/templates/cust-utr-website/resources/img/mediabank-restricted.png?v=2",
+        "vertical": "//hetutrechtsarchief.nl/templates/cust-utr-website/resources/img/mediabank-restricted.png?v=2"
+      }
+    }
+  ],
+  "pdf": [],
+  "metadata": [
+    {
+      "field": "catalogusnummer",
+      "label": "Catalogusnummer",
+      "value": "402992"
+    },
+    {
+      "field": "beschrijving",
+      "label": "Beschrijving",
+      "value": "Gezicht op de voorgevel van het warenhuis HEMA (Oudegracht 137) te Utrecht, met rechts het pand Oudegracht 135 (kledingwinkel Claudia StrÃ¤ter) op de hoek van de Bakkerstraat."
+    },
+    {
+      "field": "vervaardiger",
+      "label": "Vervaardiger",
+      "value": "Foto Smit (Almelo), fotograaf"
+    },
+    {
+      "field": "datering_vroegst",
+      "label": "Datering vroegst",
+      "value": "01-01-1980"
+    },
+    {
+      "field": "datering_laatst",
+      "label": "Datering laatst",
+      "value": "31-12-1985"
+    },
+    {
+      "field": "auteursrecht",
+      "label": "Auteursrechtlicentie",
+      "value": "Licentie onbekend 1.0"
+    },
+    {
+      "field": "uitleg_auteursrechten",
+      "label": "Uitleg auteursrechten",
+      "value": "U mag: bekijken in de <a href=\"https://hetutrechtsarchief.nl/onderzoek/studiezaal\">studiezaal</a> van Het Utrechts Archief. Wat niet mag: downloaden, delen, kopiÃ«ren, bewerken of publiceren zonder schriftelijke toestemming van de mogelijke auteursrechthebbende. Zie ook: <a href=\"http://hetutrechtsarchief.nl/disclaimer-colofon\">Licentie onbekend</a>"
+    },
+    {
+      "field": "soort_beeldmateriaal",
+      "label": "Soort beeldmateriaal",
+      "value": "Fotografische documenten"
+    },
+    {
+      "field": "materiaalsoort",
+      "label": "Materiaalsoort",
+      "value": "Kleurenfoto"
+    },
+    {
+      "field": "trefwoorden",
+      "label": "Trefwoorden",
+      "value": [
+        "Oudegracht tussen de Bakkerbrug en de Bezembrug",
+        "Warenhuizen"
+      ]
+    },
+    {
+      "field": "soort_negatief",
+      "label": "Soort negatief",
+      "value": [
+        "digitale reproductie X 42156"
+      ]
+    },
+    {
+      "field": "afmeting",
+      "label": "Afmeting",
+      "value": [
+        "breedte 22 cm",
+        "hoogte 19 cm"
+      ]
+    },
+    {
+      "field": "download_original",
+      "label": "Downloadlink",
+      "value": [
+        "https://proxy.archieven.nl/download/39/5AB63CF3DA665A7A85BE9F91FA380C09"
+      ]
+    },
+    {
+      "field": "termen",
+      "label": "Termen",
+      "value": [
+        "<a href=\"https://data.cultureelerfgoed.nl/term/id/cht/9454c8a6-b6c1-4d4a-811a-b606fce453f6\" target=\"_blank\">kleurenfoto's</a>"
+      ]
+    },
+    {
+      "field": "acs_keyword_help",
+      "label": "",
+      "value": "<a href=\"/over-automatische-trefwoorden\" class=\"icon-info-1\" target=\"_blank\"></a>"
+    },
+    {
+      "field": "acs_keyword_styled",
+      "label": "Automatische trefwoorden",
+      "value": [
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Gebouw&quot;'})\">Gebouw</a>: 94%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Venster&quot;'})\">Venster</a>: 94%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Hemel&quot;'})\">Hemel</a>: 92%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Infrastructuur&quot;'})\">Infrastructuur</a>: 89%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Buurt&quot;'})\">Buurt</a>: 83%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Reizen&quot;'})\">Reizen</a>: 82%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Openbare ruimte&quot;'})\">Openbare ruimte</a>: 81%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Boom&quot;'})\">Boom</a>: 81%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Stedelijk ontwerp&quot;'})\">Stedelijk ontwerp</a>: 77%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Facade&quot;'})\">Facade</a>: 76%"
+      ]
+    },
+    {
+      "field": "is_downloadable",
+      "label": "Downloadbaar",
+      "value": "nee"
+    }
+  ],
+  "geodata": [],
+  "webexpositions": null,
+  "links": {
+    "media": "https://webservices.memorix.nl/mediabank/media/5ab63cf3-da66-5a7a-85be-9f91fa380c09"
+  },
+  "watermark": false,
+  "iprestricted": true,
+  "handle": "https://hetutrechtsarchief.nl/beeld/5AB63CF3DA665A7A85BE9F91FA380C09"
+}

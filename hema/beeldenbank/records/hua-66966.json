@@ -1,0 +1,138 @@
+{
+  "id": "8182e16f-30fd-57e6-aae1-665928c20dda",
+  "entity_uuid": "mediabank",
+  "title": "",
+  "description": "66966, Gezicht op de voorgevel van het pand Oudegracht 137 te Utrecht., Fotodienst GAU, fotograaf",
+  "asset": [
+    {
+      "uuid": "976306ca-8968-a5a1-9f17-00866e6cc6fe",
+      "name": "{8182E16F-30FD-57E6-AAE1-665928C20DDA}_0",
+      "mimetype": "image/jp2",
+      "fullname": "976306ca-8968-a5a1-9f17-00866e6cc6fe.jpg",
+      "available_mimetypes": [
+        "image/jp2"
+      ],
+      "dc_title": "",
+      "default_thumb": true,
+      "filename": "7f54765d-2afd-00bf-dbae-4b53fc93f427.jp2",
+      "width": 3114,
+      "height": 3938,
+      "rank": 1,
+      "mediatype": "image",
+      "topview": "https://images.memorix.nl/utr/topviewjson/memorix/976306ca-8968-a5a1-9f17-00866e6cc6fe",
+      "deepzoom": "https://images.memorix.nl/utr/deepzoom/976306ca-8968-a5a1-9f17-00866e6cc6fe.dzi",
+      "thumb": {
+        "small": "https://images.memorix.nl/utr/thumb/350x350crop/976306ca-8968-a5a1-9f17-00866e6cc6fe.jpg",
+        "medium": "https://images.memorix.nl/utr/thumb/350x350/976306ca-8968-a5a1-9f17-00866e6cc6fe.jpg",
+        "fluid": "https://images.memorix.nl/utr/thumb/mediabank-horizontal/976306ca-8968-a5a1-9f17-00866e6cc6fe.jpg",
+        "large": "https://images.memorix.nl/utr/thumb/640x480/976306ca-8968-a5a1-9f17-00866e6cc6fe.jpg",
+        "vertical": "https://images.memorix.nl/utr/thumb/mediabank-vertical/976306ca-8968-a5a1-9f17-00866e6cc6fe.jpg"
+      },
+      "download": "https://proxy.archieven.nl/download/39/8182E16F30FD57E6AAE1665928C20DDA",
+      "downloadList": false
+    }
+  ],
+  "pdf": [],
+  "metadata": [
+    {
+      "field": "catalogusnummer",
+      "label": "Catalogusnummer",
+      "value": "66966"
+    },
+    {
+      "field": "beschrijving",
+      "label": "Beschrijving",
+      "value": "Gezicht op de voorgevel van het pand Oudegracht 137 te Utrecht."
+    },
+    {
+      "field": "vervaardiger",
+      "label": "Vervaardiger",
+      "value": "Fotodienst GAU, fotograaf"
+    },
+    {
+      "field": "datering_vroegst",
+      "label": "Datering vroegst",
+      "value": "01-01-1988"
+    },
+    {
+      "field": "datering_laatst",
+      "label": "Datering laatst",
+      "value": "31-12-1988"
+    },
+    {
+      "field": "auteursrecht",
+      "label": "Auteursrechtlicentie",
+      "value": "CC BY 4.0"
+    },
+    {
+      "field": "uitleg_auteursrechten",
+      "label": "Uitleg auteursrechten",
+      "value": "U mag: downloaden, delen, kopiÃ«ren, publiceren en bewerken, ook met een commercieel doel. Voorwaarde: naamsvermelding van de vervaardiger. Zie ook: <a href=\"https://creativecommons.org/licenses/by/4.0/deed.nl\">CC-BY-4.0 licentie</a>"
+    },
+    {
+      "field": "auteursrechthouder",
+      "label": "Auteursrechthouder",
+      "value": "Het Utrechts Archief"
+    },
+    {
+      "field": "soort_beeldmateriaal",
+      "label": "Soort beeldmateriaal",
+      "value": "Fotografische documenten"
+    },
+    {
+      "field": "materiaalsoort",
+      "label": "Materiaalsoort",
+      "value": "Foto"
+    },
+    {
+      "field": "trefwoorden",
+      "label": "Trefwoorden",
+      "value": [
+        "Oudegracht tussen de Bakkerbrug en de Bezembrug"
+      ]
+    },
+    {
+      "field": "soort_negatief",
+      "label": "Soort negatief",
+      "value": [
+        "Opnamenegatief C 30039",
+        "digitale reproductie X 63436"
+      ]
+    },
+    {
+      "field": "afmeting",
+      "label": "Afmeting",
+      "value": [
+        "breedte. 20 cm",
+        "hoogte 25 cm"
+      ]
+    },
+    {
+      "field": "download_original",
+      "label": "Downloadlink",
+      "value": [
+        "https://proxy.archieven.nl/download/39/8182E16F30FD57E6AAE1665928C20DDA"
+      ]
+    },
+    {
+      "field": "termen",
+      "label": "Termen",
+      "value": [
+        "<a href=\"http://vocab.getty.edu/aat/300046300\" target=\"_blank\">foto's</a>"
+      ]
+    },
+    {
+      "field": "is_downloadable",
+      "label": "Downloadbaar",
+      "value": "ja"
+    }
+  ],
+  "geodata": [],
+  "webexpositions": null,
+  "links": {
+    "media": "https://webservices.memorix.nl/mediabank/media/8182e16f-30fd-57e6-aae1-665928c20dda"
+  },
+  "watermark": false,
+  "iprestricted": false,
+  "handle": "https://hetutrechtsarchief.nl/beeld/8182E16F30FD57E6AAE1665928C20DDA"
+}

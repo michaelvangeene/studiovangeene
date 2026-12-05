@@ -1,0 +1,117 @@
+{
+  "id": "e1d3edce-4953-494b-e053-8f04000ad299",
+  "entity_uuid": "mediabank",
+  "title": "",
+  "description": "855138, Gezicht over het onlangs ingerichte voetgangersgebied aan de westzijde van de Oudegracht ter hoogte van warenhuis de HEMA (Oudegracht 137) van bij de Bakkerbrug. Rechts de ingang van de Bakkerstraat., Gemeentearchief Utrecht, fotograaf",
+  "asset": [
+    {
+      "uuid": "4d5ed076-fe23-e8b2-f5af-eca7a3cce274",
+      "name": "{E1D3EDCE-4953-494B-E053-8F04000AD299}_0",
+      "mimetype": "image/jp2",
+      "fullname": "4d5ed076-fe23-e8b2-f5af-eca7a3cce274.jpg",
+      "available_mimetypes": [
+        "image/jp2"
+      ],
+      "dc_title": "",
+      "default_thumb": true,
+      "filename": "f07e7d41-d067-c865-d946-d27e440b6290.jp2",
+      "width": 4982,
+      "height": 3974,
+      "rank": 1,
+      "mediatype": "image",
+      "topview": "https://images.memorix.nl/utr/topviewjson/memorix/4d5ed076-fe23-e8b2-f5af-eca7a3cce274",
+      "deepzoom": "https://images.memorix.nl/utr/deepzoom/4d5ed076-fe23-e8b2-f5af-eca7a3cce274.dzi",
+      "thumb": {
+        "small": "https://images.memorix.nl/utr/thumb/350x350crop/4d5ed076-fe23-e8b2-f5af-eca7a3cce274.jpg",
+        "medium": "https://images.memorix.nl/utr/thumb/350x350/4d5ed076-fe23-e8b2-f5af-eca7a3cce274.jpg",
+        "fluid": "https://images.memorix.nl/utr/thumb/mediabank-horizontal/4d5ed076-fe23-e8b2-f5af-eca7a3cce274.jpg",
+        "large": "https://images.memorix.nl/utr/thumb/640x480/4d5ed076-fe23-e8b2-f5af-eca7a3cce274.jpg",
+        "vertical": "https://images.memorix.nl/utr/thumb/mediabank-vertical/4d5ed076-fe23-e8b2-f5af-eca7a3cce274.jpg"
+      },
+      "download": "https://proxy.archieven.nl/download/39/E1D3EDCE4953494BE0538F04000AD299",
+      "downloadList": false
+    }
+  ],
+  "pdf": [],
+  "metadata": [
+    {
+      "field": "catalogusnummer",
+      "label": "Catalogusnummer",
+      "value": "855138"
+    },
+    {
+      "field": "beschrijving",
+      "label": "Beschrijving",
+      "value": "Gezicht over het onlangs ingerichte voetgangersgebied aan de westzijde van de Oudegracht ter hoogte van warenhuis de HEMA (Oudegracht 137) van bij de Bakkerbrug. Rechts de ingang van de Bakkerstraat."
+    },
+    {
+      "field": "vervaardiger",
+      "label": "Vervaardiger",
+      "value": "Gemeentearchief Utrecht, fotograaf"
+    },
+    {
+      "field": "datering_vroegst",
+      "label": "Datering vroegst",
+      "value": "01-01-1972"
+    },
+    {
+      "field": "datering_laatst",
+      "label": "Datering laatst",
+      "value": "31-12-1972"
+    },
+    {
+      "field": "auteursrecht",
+      "label": "Auteursrechtlicentie",
+      "value": "CC BY 4.0"
+    },
+    {
+      "field": "uitleg_auteursrechten",
+      "label": "Uitleg auteursrechten",
+      "value": "U mag: downloaden, delen, kopiÃ«ren, publiceren en bewerken, ook met een commercieel doel. Voorwaarde: naamsvermelding van de vervaardiger. Zie ook: <a href=\"https://creativecommons.org/licenses/by/4.0/deed.nl\">CC-BY-4.0 licentie</a>"
+    },
+    {
+      "field": "auteursrechthouder",
+      "label": "Auteursrechthouder",
+      "value": "Het Utrechts Archief"
+    },
+    {
+      "field": "soort_beeldmateriaal",
+      "label": "Soort beeldmateriaal",
+      "value": "Fotografische documenten"
+    },
+    {
+      "field": "materiaalsoort",
+      "label": "Materiaalsoort",
+      "value": "Digitale reproductie"
+    },
+    {
+      "field": "soort_negatief",
+      "label": "Soort negatief",
+      "value": [
+        "opnamenegatief B 404 J",
+        "digitale reproductie X 179453",
+        "digitale reproductie X 200845"
+      ]
+    },
+    {
+      "field": "download_original",
+      "label": "Downloadlink",
+      "value": [
+        "https://proxy.archieven.nl/download/39/E1D3EDCE4953494BE0538F04000AD299"
+      ]
+    },
+    {
+      "field": "is_downloadable",
+      "label": "Downloadbaar",
+      "value": "ja"
+    }
+  ],
+  "geodata": [],
+  "webexpositions": null,
+  "links": {
+    "media": "https://webservices.memorix.nl/mediabank/media/e1d3edce-4953-494b-e053-8f04000ad299"
+  },
+  "watermark": false,
+  "iprestricted": false,
+  "handle": "https://hetutrechtsarchief.nl/beeld/E1D3EDCE4953494BE0538F04000AD299"
+}

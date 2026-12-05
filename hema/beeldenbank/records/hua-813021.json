@@ -1,0 +1,137 @@
+{
+  "id": "5593d257-f200-5547-85c5-4edcec54e603",
+  "entity_uuid": "mediabank",
+  "title": "",
+  "description": "813021, Gezicht in het Jodenrijtje te Utrecht naar het zuiden., Fotodienst GAU, fotograaf",
+  "asset": [
+    {
+      "uuid": "5563173c-e818-9c91-d9d5-a01deab53ccc",
+      "name": "{5593D257-F200-5547-85C5-4EDCEC54E603}_0",
+      "mimetype": "image/jp2",
+      "fullname": "5563173c-e818-9c91-d9d5-a01deab53ccc.jpg",
+      "available_mimetypes": [
+        "image/jp2"
+      ],
+      "dc_title": "",
+      "default_thumb": true,
+      "filename": "11178a0f-1153-a0d9-41dc-7d92ec307f2a.jp2",
+      "width": 3931,
+      "height": 3135,
+      "rank": 1,
+      "mediatype": "image",
+      "topview": "https://images.memorix.nl/utr/topviewjson/memorix/5563173c-e818-9c91-d9d5-a01deab53ccc",
+      "deepzoom": "https://images.memorix.nl/utr/deepzoom/5563173c-e818-9c91-d9d5-a01deab53ccc.dzi",
+      "thumb": {
+        "small": "https://images.memorix.nl/utr/thumb/350x350crop/5563173c-e818-9c91-d9d5-a01deab53ccc.jpg",
+        "medium": "https://images.memorix.nl/utr/thumb/350x350/5563173c-e818-9c91-d9d5-a01deab53ccc.jpg",
+        "fluid": "https://images.memorix.nl/utr/thumb/mediabank-horizontal/5563173c-e818-9c91-d9d5-a01deab53ccc.jpg",
+        "large": "https://images.memorix.nl/utr/thumb/640x480/5563173c-e818-9c91-d9d5-a01deab53ccc.jpg",
+        "vertical": "https://images.memorix.nl/utr/thumb/mediabank-vertical/5563173c-e818-9c91-d9d5-a01deab53ccc.jpg"
+      },
+      "download": "https://proxy.archieven.nl/download/39/5593D257F200554785C54EDCEC54E603",
+      "downloadList": false
+    }
+  ],
+  "pdf": [],
+  "metadata": [
+    {
+      "field": "catalogusnummer",
+      "label": "Catalogusnummer",
+      "value": "813021"
+    },
+    {
+      "field": "beschrijving",
+      "label": "Beschrijving",
+      "value": "Gezicht in het Jodenrijtje te Utrecht naar het zuiden."
+    },
+    {
+      "field": "vervaardiger",
+      "label": "Vervaardiger",
+      "value": "Fotodienst GAU, fotograaf"
+    },
+    {
+      "field": "datering_vroegst",
+      "label": "Datering vroegst",
+      "value": "01-01-1976"
+    },
+    {
+      "field": "datering_laatst",
+      "label": "Datering laatst",
+      "value": "31-12-1976"
+    },
+    {
+      "field": "auteursrecht",
+      "label": "Auteursrechtlicentie",
+      "value": "CC BY 4.0"
+    },
+    {
+      "field": "uitleg_auteursrechten",
+      "label": "Uitleg auteursrechten",
+      "value": "U mag: downloaden, delen, kopiÃ«ren, publiceren en bewerken, ook met een commercieel doel. Voorwaarde: naamsvermelding van de vervaardiger. Zie ook: <a href=\"https://creativecommons.org/licenses/by/4.0/deed.nl\">CC-BY-4.0 licentie</a>"
+    },
+    {
+      "field": "auteursrechthouder",
+      "label": "Auteursrechthouder",
+      "value": "Het Utrechts Archief"
+    },
+    {
+      "field": "soort_beeldmateriaal",
+      "label": "Soort beeldmateriaal",
+      "value": "Fotografische documenten"
+    },
+    {
+      "field": "materiaalsoort",
+      "label": "Materiaalsoort",
+      "value": "Digitale reproductie"
+    },
+    {
+      "field": "soort_negatief",
+      "label": "Soort negatief",
+      "value": [
+        "Opnamenegatief C 7815",
+        "digitale reproductie X 33716"
+      ]
+    },
+    {
+      "field": "download_original",
+      "label": "Downloadlink",
+      "value": [
+        "https://proxy.archieven.nl/download/39/5593D257F200554785C54EDCEC54E603"
+      ]
+    },
+    {
+      "field": "acs_keyword_help",
+      "label": "",
+      "value": "<a href=\"/over-automatische-trefwoorden\" class=\"icon-info-1\" target=\"_blank\"></a>"
+    },
+    {
+      "field": "acs_keyword_styled",
+      "label": "Automatische trefwoorden",
+      "value": [
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Fiets&quot;'})\">Fiets</a>: 95%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Gebouw&quot;'})\">Gebouw</a>: 95%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Wiel&quot;'})\">Wiel</a>: 90%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Venster&quot;'})\">Venster</a>: 89%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Band&quot;'})\">Band</a>: 89%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Fietswiel velg&quot;'})\">Fietswiel velg</a>: 86%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Fietswiel&quot;'})\">Fietswiel</a>: 86%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Hemel&quot;'})\">Hemel</a>: 86%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Zwart en wit&quot;'})\">Zwart en wit</a>: 85%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Stijl&quot;'})\">Stijl</a>: 84%"
+      ]
+    },
+    {
+      "field": "is_downloadable",
+      "label": "Downloadbaar",
+      "value": "ja"
+    }
+  ],
+  "geodata": [],
+  "webexpositions": null,
+  "links": {
+    "media": "https://webservices.memorix.nl/mediabank/media/5593d257-f200-5547-85c5-4edcec54e603"
+  },
+  "watermark": false,
+  "iprestricted": false,
+  "handle": "https://hetutrechtsarchief.nl/beeld/5593D257F200554785C54EDCEC54E603"
+}

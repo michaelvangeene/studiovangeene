@@ -1,0 +1,152 @@
+{
+  "id": "d03023cd-920b-5f59-bbeb-061fdbdaf417",
+  "entity_uuid": "mediabank",
+  "title": "",
+  "description": "85124, Luchtfoto van een gedeelte van de binnenstad van Utrecht, uit het westen, met in het midden de Buurkerk (Buurkerkhof) en de Steenweg, daarachter de oostelijke gevelwand van de Vismarkt. Geheel rechts de Zadelstraat., Fotodienst GAU, fotograaf",
+  "asset": [
+    {
+      "uuid": "5adfc435-5e57-bea2-9651-f7996acf795a",
+      "name": "{D03023CD-920B-5F59-BBEB-061FDBDAF417}_0",
+      "mimetype": "image/jp2",
+      "fullname": "5adfc435-5e57-bea2-9651-f7996acf795a.jpg",
+      "available_mimetypes": [
+        "image/jp2"
+      ],
+      "dc_title": "",
+      "default_thumb": true,
+      "filename": "eae2c0bd-89c0-ed65-3a4e-69b7686c3c30.jp2",
+      "width": 3580,
+      "height": 2935,
+      "rank": 1,
+      "mediatype": "image",
+      "topview": "https://images.memorix.nl/utr/topviewjson/memorix/5adfc435-5e57-bea2-9651-f7996acf795a",
+      "deepzoom": "https://images.memorix.nl/utr/deepzoom/5adfc435-5e57-bea2-9651-f7996acf795a.dzi",
+      "thumb": {
+        "small": "https://images.memorix.nl/utr/thumb/350x350crop/5adfc435-5e57-bea2-9651-f7996acf795a.jpg",
+        "medium": "https://images.memorix.nl/utr/thumb/350x350/5adfc435-5e57-bea2-9651-f7996acf795a.jpg",
+        "fluid": "https://images.memorix.nl/utr/thumb/mediabank-horizontal/5adfc435-5e57-bea2-9651-f7996acf795a.jpg",
+        "large": "https://images.memorix.nl/utr/thumb/640x480/5adfc435-5e57-bea2-9651-f7996acf795a.jpg",
+        "vertical": "https://images.memorix.nl/utr/thumb/mediabank-vertical/5adfc435-5e57-bea2-9651-f7996acf795a.jpg"
+      },
+      "download": "https://proxy.archieven.nl/download/39/D03023CD920B5F59BBEB061FDBDAF417",
+      "downloadList": false
+    }
+  ],
+  "pdf": [],
+  "metadata": [
+    {
+      "field": "catalogusnummer",
+      "label": "Catalogusnummer",
+      "value": "85124"
+    },
+    {
+      "field": "beschrijving",
+      "label": "Beschrijving",
+      "value": "Luchtfoto van een gedeelte van de binnenstad van Utrecht, uit het westen, met in het midden de Buurkerk (Buurkerkhof) en de Steenweg, daarachter de oostelijke gevelwand van de Vismarkt. Geheel rechts de Zadelstraat."
+    },
+    {
+      "field": "vervaardiger",
+      "label": "Vervaardiger",
+      "value": "Fotodienst GAU, fotograaf"
+    },
+    {
+      "field": "datering_vroegst",
+      "label": "Datering vroegst",
+      "value": "01-01-1985"
+    },
+    {
+      "field": "datering_laatst",
+      "label": "Datering laatst",
+      "value": "31-12-1985"
+    },
+    {
+      "field": "auteursrecht",
+      "label": "Auteursrechtlicentie",
+      "value": "CC BY 4.0"
+    },
+    {
+      "field": "uitleg_auteursrechten",
+      "label": "Uitleg auteursrechten",
+      "value": "U mag: downloaden, delen, kopiëren, publiceren en bewerken, ook met een commercieel doel. Voorwaarde: naamsvermelding van de vervaardiger. Zie ook: <a href=\"https://creativecommons.org/licenses/by/4.0/deed.nl\">CC-BY-4.0 licentie</a>"
+    },
+    {
+      "field": "auteursrechthouder",
+      "label": "Auteursrechthouder",
+      "value": "Het Utrechts Archief"
+    },
+    {
+      "field": "soort_beeldmateriaal",
+      "label": "Soort beeldmateriaal",
+      "value": "Fotografische documenten"
+    },
+    {
+      "field": "materiaalsoort",
+      "label": "Materiaalsoort",
+      "value": "Kleurenfoto"
+    },
+    {
+      "field": "soort_negatief",
+      "label": "Soort negatief",
+      "value": [
+        "Opnamenegatief L 3231 D",
+        "Digitale reproductie X 13700"
+      ]
+    },
+    {
+      "field": "afmeting",
+      "label": "Afmeting",
+      "value": [
+        "breedte 25 cm",
+        "hoogte 20 cm"
+      ]
+    },
+    {
+      "field": "download_original",
+      "label": "Downloadlink",
+      "value": [
+        "https://proxy.archieven.nl/download/39/D03023CD920B5F59BBEB061FDBDAF417"
+      ]
+    },
+    {
+      "field": "termen",
+      "label": "Termen",
+      "value": [
+        "<a href=\"https://data.cultureelerfgoed.nl/term/id/cht/9454c8a6-b6c1-4d4a-811a-b606fce453f6\" target=\"_blank\">kleurenfoto's</a>"
+      ]
+    },
+    {
+      "field": "acs_keyword_help",
+      "label": "",
+      "value": "<a href=\"/over-automatische-trefwoorden\" class=\"icon-info-1\" target=\"_blank\"></a>"
+    },
+    {
+      "field": "acs_keyword_styled",
+      "label": "Automatische trefwoorden",
+      "value": [
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Gebouw&quot;'})\">Gebouw</a>: 96%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Eigendom&quot;'})\">Eigendom</a>: 94%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Huis&quot;'})\">Huis</a>: 86%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Stedelijk ontwerp&quot;'})\">Stedelijk ontwerp</a>: 85%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Wereld&quot;'})\">Wereld</a>: 82%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Buurt&quot;'})\">Buurt</a>: 82%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Cityscape&quot;'})\">Cityscape</a>: 82%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Landschap&quot;'})\">Landschap</a>: 80%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Woongebied&quot;'})\">Woongebied</a>: 80%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Onroerend goed&quot;'})\">Onroerend goed</a>: 79%"
+      ]
+    },
+    {
+      "field": "is_downloadable",
+      "label": "Downloadbaar",
+      "value": "ja"
+    }
+  ],
+  "geodata": [],
+  "webexpositions": null,
+  "links": {
+    "media": "https://webservices.memorix.nl/mediabank/media/d03023cd-920b-5f59-bbeb-061fdbdaf417"
+  },
+  "watermark": false,
+  "iprestricted": false,
+  "handle": "https://hetutrechtsarchief.nl/beeld/D03023CD920B5F59BBEB061FDBDAF417"
+}

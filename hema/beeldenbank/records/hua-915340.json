@@ -1,0 +1,129 @@
+{
+  "id": "3f185a0f-a960-1a92-e063-8f04000a24be",
+  "entity_uuid": "mediabank",
+  "title": "",
+  "description": "915340, Gezicht op de ingang van de Lauwersteeg te Utrecht, met veel graffiti op de muren, vanuit de Steenweg., Goosen, D.C., fotograaf",
+  "asset": [
+    {
+      "uuid": "47c1933b-3799-a0aa-8346-494783aa4bbe",
+      "name": "{3F185A0F-A960-1A92-E063-8F04000A24BE}_0",
+      "mimetype": "image/jp2",
+      "fullname": "47c1933b-3799-a0aa-8346-494783aa4bbe.jpg",
+      "available_mimetypes": [
+        "image/jp2"
+      ],
+      "dc_title": "",
+      "default_thumb": true,
+      "filename": "31730b60-eb55-6b80-9b6b-fb3d57969221.jp2",
+      "width": 2658,
+      "height": 3543,
+      "rank": 1,
+      "mediatype": "image",
+      "topview": "https://images.memorix.nl/utr/topviewjson/memorix/47c1933b-3799-a0aa-8346-494783aa4bbe",
+      "deepzoom": "https://images.memorix.nl/utr/deepzoom/47c1933b-3799-a0aa-8346-494783aa4bbe.dzi",
+      "thumb": {
+        "small": "https://images.memorix.nl/utr/thumb/350x350crop/47c1933b-3799-a0aa-8346-494783aa4bbe.jpg",
+        "medium": "https://images.memorix.nl/utr/thumb/350x350/47c1933b-3799-a0aa-8346-494783aa4bbe.jpg",
+        "fluid": "https://images.memorix.nl/utr/thumb/mediabank-horizontal/47c1933b-3799-a0aa-8346-494783aa4bbe.jpg",
+        "large": "https://images.memorix.nl/utr/thumb/640x480/47c1933b-3799-a0aa-8346-494783aa4bbe.jpg",
+        "vertical": "https://images.memorix.nl/utr/thumb/mediabank-vertical/47c1933b-3799-a0aa-8346-494783aa4bbe.jpg"
+      },
+      "download": "https://proxy.archieven.nl/download/39/3F185A0FA9601A92E0638F04000A24BE",
+      "downloadList": false
+    }
+  ],
+  "pdf": [],
+  "metadata": [
+    {
+      "field": "catalogusnummer",
+      "label": "Catalogusnummer",
+      "value": "915340"
+    },
+    {
+      "field": "beschrijving",
+      "label": "Beschrijving",
+      "value": "Gezicht op de ingang van de Lauwersteeg te Utrecht, met veel graffiti op de muren, vanuit de Steenweg."
+    },
+    {
+      "field": "vervaardiger",
+      "label": "Vervaardiger",
+      "value": "Goosen, D.C., fotograaf"
+    },
+    {
+      "field": "datering_vroegst",
+      "label": "Datering vroegst",
+      "value": "07-09-2025"
+    },
+    {
+      "field": "datering_laatst",
+      "label": "Datering laatst",
+      "value": "07-09-2025"
+    },
+    {
+      "field": "auteursrecht",
+      "label": "Auteursrechtlicentie",
+      "value": "CC BY 4.0"
+    },
+    {
+      "field": "uitleg_auteursrechten",
+      "label": "Uitleg auteursrechten",
+      "value": "U mag: downloaden, delen, kopiëren, publiceren en bewerken, ook met een commercieel doel. Voorwaarde: naamsvermelding van de vervaardiger. Zie ook: <a href=\"https://creativecommons.org/licenses/by/4.0/deed.nl\">CC-BY-4.0 licentie</a>"
+    },
+    {
+      "field": "auteursrechthouder",
+      "label": "Auteursrechthouder",
+      "value": "Goosen, D.C."
+    },
+    {
+      "field": "soort_beeldmateriaal",
+      "label": "Soort beeldmateriaal",
+      "value": "Fotografische documenten"
+    },
+    {
+      "field": "materiaalsoort",
+      "label": "Materiaalsoort",
+      "value": "Digitale opname"
+    },
+    {
+      "field": "trefwoorden",
+      "label": "Trefwoorden",
+      "value": [
+        "Graffiti (vandalisme)"
+      ]
+    },
+    {
+      "field": "soort_negatief",
+      "label": "Soort negatief",
+      "value": [
+        "digitale opnames X 243982"
+      ]
+    },
+    {
+      "field": "download_original",
+      "label": "Downloadlink",
+      "value": [
+        "https://proxy.archieven.nl/download/39/3F185A0FA9601A92E0638F04000A24BE"
+      ]
+    },
+    {
+      "field": "termen",
+      "label": "Termen",
+      "value": [
+        "<a href=\"http://vocab.getty.edu/aat/300215302\" target=\"_blank\">digitale afbeeldingen</a>"
+      ]
+    },
+    {
+      "field": "is_downloadable",
+      "label": "Downloadbaar",
+      "value": "ja"
+    }
+  ],
+  "geodata": [],
+  "webexpositions": null,
+  "links": {
+    "media": "https://webservices.memorix.nl/mediabank/media/3f185a0f-a960-1a92-e063-8f04000a24be"
+  },
+  "watermark": false,
+  "iprestricted": false,
+  "handle": "https://hetutrechtsarchief.nl/beeld/3F185A0FA9601A92E0638F04000A24BE"
+}

@@ -1,0 +1,157 @@
+{
+  "id": "6e4f5843-9951-54ab-bf11-3f66bd01b8a6",
+  "entity_uuid": "mediabank",
+  "title": "",
+  "description": "167233, Overzicht vanaf de Domtoren te Utrecht op de bebouwing tussen de Oudegracht (rechts) en de Steenweg, met op de achtergrond de gebouwen van de Jaarbeurs aan het Vredenburg., Hessels, L. (Nederlandse Spoorwegen), fotograaf",
+  "asset": [
+    {
+      "uuid": "60ee40ea-23d3-28bf-9057-4cbff2ee1622",
+      "name": "{6E4F5843-9951-54AB-BF11-3F66BD01B8A6}_0",
+      "mimetype": "image/jp2",
+      "fullname": "60ee40ea-23d3-28bf-9057-4cbff2ee1622.jpg",
+      "available_mimetypes": [
+        "image/jp2"
+      ],
+      "dc_title": "",
+      "default_thumb": true,
+      "filename": "39d98b9e-32e9-dd85-93a6-17c03d242107.jp2",
+      "width": 3891,
+      "height": 5531,
+      "rank": 1,
+      "mediatype": "image",
+      "topview": "https://images.memorix.nl/utr/topviewjson/memorix/60ee40ea-23d3-28bf-9057-4cbff2ee1622",
+      "deepzoom": "https://images.memorix.nl/utr/deepzoom/60ee40ea-23d3-28bf-9057-4cbff2ee1622.dzi",
+      "thumb": {
+        "small": "https://images.memorix.nl/utr/thumb/350x350crop/60ee40ea-23d3-28bf-9057-4cbff2ee1622.jpg",
+        "medium": "https://images.memorix.nl/utr/thumb/350x350/60ee40ea-23d3-28bf-9057-4cbff2ee1622.jpg",
+        "fluid": "https://images.memorix.nl/utr/thumb/mediabank-horizontal/60ee40ea-23d3-28bf-9057-4cbff2ee1622.jpg",
+        "large": "https://images.memorix.nl/utr/thumb/640x480/60ee40ea-23d3-28bf-9057-4cbff2ee1622.jpg",
+        "vertical": "https://images.memorix.nl/utr/thumb/mediabank-vertical/60ee40ea-23d3-28bf-9057-4cbff2ee1622.jpg"
+      },
+      "download": "https://proxy.archieven.nl/download/39/6E4F5843995154ABBF113F66BD01B8A6",
+      "downloadList": false
+    }
+  ],
+  "pdf": [],
+  "metadata": [
+    {
+      "field": "catalogusnummer",
+      "label": "Catalogusnummer",
+      "value": "167233"
+    },
+    {
+      "field": "beschrijving",
+      "label": "Beschrijving",
+      "value": "Overzicht vanaf de Domtoren te Utrecht op de bebouwing tussen de Oudegracht (rechts) en de Steenweg, met op de achtergrond de gebouwen van de Jaarbeurs aan het Vredenburg."
+    },
+    {
+      "field": "vervaardiger",
+      "label": "Vervaardiger",
+      "value": "Hessels, L. (Nederlandse Spoorwegen), fotograaf"
+    },
+    {
+      "field": "datering_vroegst",
+      "label": "Datering vroegst",
+      "value": "01-09-1953"
+    },
+    {
+      "field": "datering_laatst",
+      "label": "Datering laatst",
+      "value": "30-09-1953"
+    },
+    {
+      "field": "auteursrecht",
+      "label": "Auteursrechtlicentie",
+      "value": "CC BY 4.0"
+    },
+    {
+      "field": "uitleg_auteursrechten",
+      "label": "Uitleg auteursrechten",
+      "value": "U mag: downloaden, delen, kopiëren, publiceren en bewerken, ook met een commercieel doel. Voorwaarde: naamsvermelding van de vervaardiger. Zie ook: <a href=\"https://creativecommons.org/licenses/by/4.0/deed.nl\">CC-BY-4.0 licentie</a>"
+    },
+    {
+      "field": "auteursrechthouder",
+      "label": "Auteursrechthouder",
+      "value": "Nederlandse Spoorwegen"
+    },
+    {
+      "field": "soort_beeldmateriaal",
+      "label": "Soort beeldmateriaal",
+      "value": "Fotografische documenten"
+    },
+    {
+      "field": "materiaalsoort",
+      "label": "Materiaalsoort",
+      "value": "Foto"
+    },
+    {
+      "field": "soort_negatief",
+      "label": "Soort negatief",
+      "value": [
+        "Opnamenegatief NS 9868",
+        "digitale reproductie X 129009"
+      ]
+    },
+    {
+      "field": "deelcollectie",
+      "label": "Deelcollectie",
+      "value": "Nederlandse Spoorwegen"
+    },
+    {
+      "field": "afmeting",
+      "label": "Afmeting",
+      "value": [
+        "breedte 18 cm",
+        "hoogte 24 cm"
+      ]
+    },
+    {
+      "field": "download_original",
+      "label": "Downloadlink",
+      "value": [
+        "https://proxy.archieven.nl/download/39/6E4F5843995154ABBF113F66BD01B8A6"
+      ]
+    },
+    {
+      "field": "termen",
+      "label": "Termen",
+      "value": [
+        "<a href=\"http://vocab.getty.edu/aat/300046300\" target=\"_blank\">foto's</a>"
+      ]
+    },
+    {
+      "field": "acs_keyword_help",
+      "label": "",
+      "value": "<a href=\"/over-automatische-trefwoorden\" class=\"icon-info-1\" target=\"_blank\"></a>"
+    },
+    {
+      "field": "acs_keyword_styled",
+      "label": "Automatische trefwoorden",
+      "value": [
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Gebouw&quot;'})\">Gebouw</a>: 95%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Hemel&quot;'})\">Hemel</a>: 93%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Zwart&quot;'})\">Zwart</a>: 90%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Wereld&quot;'})\">Wereld</a>: 89%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Zwart en wit&quot;'})\">Zwart en wit</a>: 87%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Stijl&quot;'})\">Stijl</a>: 84%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Venster&quot;'})\">Venster</a>: 81%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Stad&quot;'})\">Stad</a>: 78%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Monochrome fotografie&quot;'})\">Monochrome fotografie</a>: 77%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Tinten en schakeringen&quot;'})\">Tinten en schakeringen</a>: 77%"
+      ]
+    },
+    {
+      "field": "is_downloadable",
+      "label": "Downloadbaar",
+      "value": "ja"
+    }
+  ],
+  "geodata": [],
+  "webexpositions": null,
+  "links": {
+    "media": "https://webservices.memorix.nl/mediabank/media/6e4f5843-9951-54ab-bf11-3f66bd01b8a6"
+  },
+  "watermark": false,
+  "iprestricted": false,
+  "handle": "https://hetutrechtsarchief.nl/beeld/6E4F5843995154ABBF113F66BD01B8A6"
+}

@@ -1,0 +1,144 @@
+{
+  "id": "81b45713-633c-6350-e053-4701000a175e",
+  "entity_uuid": "mediabank",
+  "title": "",
+  "description": "604471, Gezicht op de Bakkerbrug over de Oudegracht te Utrecht met in het midden het Warenhuis Hema (Oudegracht 137) en rechts de ingang van de Bakkerstraat.",
+  "asset": [
+    {
+      "uuid": "470bfe95-ee27-da94-feb6-4729ee0cd39e",
+      "name": "{81B45713-633C-6350-E053-4701000A175E}_0",
+      "mimetype": "image/jp2",
+      "fullname": "470bfe95-ee27-da94-feb6-4729ee0cd39e.jpg",
+      "available_mimetypes": [
+        "image/jp2"
+      ],
+      "dc_title": "",
+      "default_thumb": true,
+      "filename": "9768e365-50ea-2cf4-a1a0-7d273d5d82e9.jp2",
+      "width": 5914,
+      "height": 3947,
+      "rank": 1,
+      "mediatype": "image",
+      "topview": "https://images.memorix.nl/utr/topviewjson/memorix/470bfe95-ee27-da94-feb6-4729ee0cd39e",
+      "deepzoom": "https://images.memorix.nl/utr/deepzoom/470bfe95-ee27-da94-feb6-4729ee0cd39e.dzi",
+      "thumb": {
+        "small": "https://images.memorix.nl/utr/thumb/350x350crop/470bfe95-ee27-da94-feb6-4729ee0cd39e.jpg",
+        "medium": "https://images.memorix.nl/utr/thumb/350x350/470bfe95-ee27-da94-feb6-4729ee0cd39e.jpg",
+        "fluid": "https://images.memorix.nl/utr/thumb/mediabank-horizontal/470bfe95-ee27-da94-feb6-4729ee0cd39e.jpg",
+        "large": "https://images.memorix.nl/utr/thumb/640x480/470bfe95-ee27-da94-feb6-4729ee0cd39e.jpg",
+        "vertical": "https://images.memorix.nl/utr/thumb/mediabank-vertical/470bfe95-ee27-da94-feb6-4729ee0cd39e.jpg"
+      },
+      "download": "https://proxy.archieven.nl/download/39/81B45713633C6350E0534701000A175E",
+      "downloadList": false
+    }
+  ],
+  "pdf": [],
+  "metadata": [
+    {
+      "field": "catalogusnummer",
+      "label": "Catalogusnummer",
+      "value": "604471"
+    },
+    {
+      "field": "beschrijving",
+      "label": "Beschrijving",
+      "value": "Gezicht op de Bakkerbrug over de Oudegracht te Utrecht met in het midden het Warenhuis Hema (Oudegracht 137) en rechts de ingang van de Bakkerstraat."
+    },
+    {
+      "field": "datering_vroegst",
+      "label": "Datering vroegst",
+      "value": "01-01-1940"
+    },
+    {
+      "field": "datering_laatst",
+      "label": "Datering laatst",
+      "value": "31-12-1950"
+    },
+    {
+      "field": "auteursrecht",
+      "label": "Auteursrechtlicentie",
+      "value": "CC0 1.0"
+    },
+    {
+      "field": "uitleg_auteursrechten",
+      "label": "Uitleg auteursrechten",
+      "value": "U mag: downloaden, delen, kopiÃ«ren, publiceren en bewerken, ook met een commercieel doel. Voorwaarde: geen. Zie ook: <a href=\"https://creativecommons.org/publicdomain/zero/1.0/deed.nl\">CC0 1.0 Publiek Domein Verklaring</a>"
+    },
+    {
+      "field": "soort_beeldmateriaal",
+      "label": "Soort beeldmateriaal",
+      "value": "Fotografische documenten"
+    },
+    {
+      "field": "materiaalsoort",
+      "label": "Materiaalsoort",
+      "value": "Prentbriefkaart naar foto"
+    },
+    {
+      "field": "soort_negatief",
+      "label": "Soort negatief",
+      "value": [
+        "Digitale reproductie X 150344"
+      ]
+    },
+    {
+      "field": "titel",
+      "label": "Titel",
+      "value": "Utrecht - Oudegracht"
+    },
+    {
+      "field": "afmeting",
+      "label": "Afmeting",
+      "value": [
+        "breedte 13 centimeter",
+        "hoogte 9 centimeter"
+      ]
+    },
+    {
+      "field": "uitgever",
+      "label": "Uitgever",
+      "value": "Horst, Van der, uitgever"
+    },
+    {
+      "field": "download_original",
+      "label": "Downloadlink",
+      "value": [
+        "https://proxy.archieven.nl/download/39/81B45713633C6350E0534701000A175E"
+      ]
+    },
+    {
+      "field": "acs_keyword_help",
+      "label": "",
+      "value": "<a href=\"/over-automatische-trefwoorden\" class=\"icon-info-1\" target=\"_blank\"></a>"
+    },
+    {
+      "field": "acs_keyword_styled",
+      "label": "Automatische trefwoorden",
+      "value": [
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Gebouw&quot;'})\">Gebouw</a>: 96%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Hemel&quot;'})\">Hemel</a>: 86%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Architectuur&quot;'})\">Architectuur</a>: 85%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Zwart en wit&quot;'})\">Zwart en wit</a>: 83%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Boom&quot;'})\">Boom</a>: 82%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Venster&quot;'})\">Venster</a>: 81%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Stad&quot;'})\">Stad</a>: 79%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Mijlpaal&quot;'})\">Mijlpaal</a>: 79%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Waterweg&quot;'})\">Waterweg</a>: 78%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Facade&quot;'})\">Facade</a>: 78%"
+      ]
+    },
+    {
+      "field": "is_downloadable",
+      "label": "Downloadbaar",
+      "value": "ja"
+    }
+  ],
+  "geodata": [],
+  "webexpositions": null,
+  "links": {
+    "media": "https://webservices.memorix.nl/mediabank/media/81b45713-633c-6350-e053-4701000a175e"
+  },
+  "watermark": false,
+  "iprestricted": false,
+  "handle": "https://hetutrechtsarchief.nl/beeld/81B45713633C6350E0534701000A175E"
+}
