@@ -1,0 +1,151 @@
+{
+  "id": "4bbda01a-d81b-5bb0-9374-a9b94945120e",
+  "entity_uuid": "mediabank",
+  "title": "",
+  "description": "35744, Gezicht op de Oudegracht te Utrecht tussen de Jansbrug en de Stadhuisbrug vanaf de westzijde van de gracht, uit het noordwesten, met de Bakkerbrug en links de gedeeltelijke gevel van het huis Putruwiel, rechts het huis Groenewoude en de Domtoren en rechtsachter de toren van de Buurkerk.<br/><br/>N.B. De genoemde stadskastelen hebben sinds 1917 de volgende huisnummers: Putruwiel: 134, Groenewoude: 151.",
+  "asset": [
+    {
+      "uuid": "a8058e30-a6c8-702e-abd2-03fb9418943e",
+      "name": "{4BBDA01A-D81B-5BB0-9374-A9B94945120E}_0",
+      "mimetype": "image/jp2",
+      "fullname": "a8058e30-a6c8-702e-abd2-03fb9418943e.jpg",
+      "available_mimetypes": [
+        "image/jp2"
+      ],
+      "dc_title": "",
+      "default_thumb": true,
+      "filename": "7e11c5da-aaf6-07ae-0029-c7608230ecea.jp2",
+      "width": 1334,
+      "height": 871,
+      "rank": 1,
+      "mediatype": "image",
+      "topview": "https://images.memorix.nl/utr/topviewjson/memorix/a8058e30-a6c8-702e-abd2-03fb9418943e",
+      "deepzoom": "https://images.memorix.nl/utr/deepzoom/a8058e30-a6c8-702e-abd2-03fb9418943e.dzi",
+      "thumb": {
+        "small": "https://images.memorix.nl/utr/thumb/350x350crop/a8058e30-a6c8-702e-abd2-03fb9418943e.jpg",
+        "medium": "https://images.memorix.nl/utr/thumb/350x350/a8058e30-a6c8-702e-abd2-03fb9418943e.jpg",
+        "fluid": "https://images.memorix.nl/utr/thumb/mediabank-horizontal/a8058e30-a6c8-702e-abd2-03fb9418943e.jpg",
+        "large": "https://images.memorix.nl/utr/thumb/640x480/a8058e30-a6c8-702e-abd2-03fb9418943e.jpg",
+        "vertical": "https://images.memorix.nl/utr/thumb/mediabank-vertical/a8058e30-a6c8-702e-abd2-03fb9418943e.jpg"
+      },
+      "download": "https://proxy.archieven.nl/download/39/4BBDA01AD81B5BB09374A9B94945120E",
+      "downloadList": false
+    }
+  ],
+  "pdf": [],
+  "metadata": [
+    {
+      "field": "catalogusnummer",
+      "label": "Catalogusnummer",
+      "value": "35744"
+    },
+    {
+      "field": "beschrijving",
+      "label": "Beschrijving",
+      "value": "Gezicht op de Oudegracht te Utrecht tussen de Jansbrug en de Stadhuisbrug vanaf de westzijde van de gracht, uit het noordwesten, met de Bakkerbrug en links de gedeeltelijke gevel van het huis Putruwiel, rechts het huis Groenewoude en de Domtoren en rechtsachter de toren van de Buurkerk.<br/><br/>N.B. De genoemde stadskastelen hebben sinds 1917 de volgende huisnummers: Putruwiel: 134, Groenewoude: 151."
+    },
+    {
+      "field": "datering_vroegst",
+      "label": "Datering vroegst",
+      "value": "01-01-1730"
+    },
+    {
+      "field": "datering_laatst",
+      "label": "Datering laatst",
+      "value": "31-12-1740"
+    },
+    {
+      "field": "opmerking",
+      "label": "Opmerking",
+      "value": "Fotoreproductie van een grijsgewassen pentekening van Cornelis Pronk uit ca. 1736. Formaat: 127 x 204 mm. <br/>Het opschrift in potlood is van Cornelis Pronk, dat in pen van Abraham de Haen."
+    },
+    {
+      "field": "auteursrecht",
+      "label": "Auteursrechtlicentie",
+      "value": "Publiek Domein 1.0"
+    },
+    {
+      "field": "uitleg_auteursrechten",
+      "label": "Uitleg auteursrechten",
+      "value": "U mag: downloaden, delen, kopiëren, publiceren en bewerken, ook met een commercieel doel. Voorwaarde: geen. Zie ook: <a href=\"https://creativecommons.org/publicdomain/mark/1.0/deed.nl\">Publiek Domein</a>"
+    },
+    {
+      "field": "soort_beeldmateriaal",
+      "label": "Soort beeldmateriaal",
+      "value": "Tekeningen en prenten"
+    },
+    {
+      "field": "materiaalsoort",
+      "label": "Materiaalsoort",
+      "value": "Foto"
+    },
+    {
+      "field": "trefwoorden",
+      "label": "Trefwoorden",
+      "value": [
+        "Oudegracht bij de Bakkerbrug"
+      ]
+    },
+    {
+      "field": "titel",
+      "label": "Titel",
+      "value": "\"Puutruwiel. grote groenewoude / over de bakkersbrug\""
+    },
+    {
+      "field": "afmeting",
+      "label": "Afmeting",
+      "value": [
+        "breedte 237",
+        "hoogte 156"
+      ]
+    },
+    {
+      "field": "download_original",
+      "label": "Downloadlink",
+      "value": [
+        "https://proxy.archieven.nl/download/39/4BBDA01AD81B5BB09374A9B94945120E"
+      ]
+    },
+    {
+      "field": "termen",
+      "label": "Termen",
+      "value": [
+        "<a href=\"http://vocab.getty.edu/aat/300046300\" target=\"_blank\">foto's</a>"
+      ]
+    },
+    {
+      "field": "acs_keyword_help",
+      "label": "",
+      "value": "<a href=\"/over-automatische-trefwoorden\" class=\"icon-info-1\" target=\"_blank\"></a>"
+    },
+    {
+      "field": "acs_keyword_styled",
+      "label": "Automatische trefwoorden",
+      "value": [
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Gebouw&quot;'})\">Gebouw</a>: 93%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Wolkenkrabber&quot;'})\">Wolkenkrabber</a>: 87%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Kunst&quot;'})\">Kunst</a>: 84%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Lijn&quot;'})\">Lijn</a>: 82%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Stedelijk ontwerp&quot;'})\">Stedelijk ontwerp</a>: 81%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Boom&quot;'})\">Boom</a>: 80%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Doopvont&quot;'})\">Doopvont</a>: 80%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Schilderij&quot;'})\">Schilderij</a>: 78%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Toren&quot;'})\">Toren</a>: 76%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Facade&quot;'})\">Facade</a>: 74%"
+      ]
+    },
+    {
+      "field": "is_downloadable",
+      "label": "Downloadbaar",
+      "value": "ja"
+    }
+  ],
+  "geodata": [],
+  "webexpositions": null,
+  "links": {
+    "media": "https://webservices.memorix.nl/mediabank/media/4bbda01a-d81b-5bb0-9374-a9b94945120e"
+  },
+  "watermark": false,
+  "iprestricted": false,
+  "handle": "https://hetutrechtsarchief.nl/beeld/4BBDA01AD81B5BB09374A9B94945120E"
+}

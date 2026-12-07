@@ -1,0 +1,142 @@
+{
+  "id": "714a2ae9-8e3d-51d8-ae05-37bdd8b986bd",
+  "entity_uuid": "mediabank",
+  "title": "",
+  "description": "38120, Afbeelding van de etalage van het winkelpand Oudegracht D 60/61, waarin de manufacturenwinkel van A. Maseland was gevestigd.<br/><br/>N.B. Het adres Oudegracht D 60/61 is in 1890 gewijzigd in Oudegracht Weerdzijde 42 en in 1917 in Oudegracht 137. Op de tekening staat foutief de naam A. Maasland vermeld., Gobius, H.A.F.A., tekenaar",
+  "asset": [
+    {
+      "uuid": "51ee1689-5bd5-3f9c-4b97-985a22d734f4",
+      "name": "{714A2AE9-8E3D-51D8-AE05-37BDD8B986BD}_0",
+      "mimetype": "image/jp2",
+      "fullname": "51ee1689-5bd5-3f9c-4b97-985a22d734f4.jpg",
+      "available_mimetypes": [
+        "image/jp2"
+      ],
+      "dc_title": "",
+      "default_thumb": true,
+      "filename": "25664410-ac1c-ddef-febe-e85825f0e1cb.jp2",
+      "width": 1122,
+      "height": 1267,
+      "rank": 1,
+      "mediatype": "image",
+      "topview": "https://images.memorix.nl/utr/topviewjson/memorix/51ee1689-5bd5-3f9c-4b97-985a22d734f4",
+      "deepzoom": "https://images.memorix.nl/utr/deepzoom/51ee1689-5bd5-3f9c-4b97-985a22d734f4.dzi",
+      "thumb": {
+        "small": "https://images.memorix.nl/utr/thumb/350x350crop/51ee1689-5bd5-3f9c-4b97-985a22d734f4.jpg",
+        "medium": "https://images.memorix.nl/utr/thumb/350x350/51ee1689-5bd5-3f9c-4b97-985a22d734f4.jpg",
+        "fluid": "https://images.memorix.nl/utr/thumb/mediabank-horizontal/51ee1689-5bd5-3f9c-4b97-985a22d734f4.jpg",
+        "large": "https://images.memorix.nl/utr/thumb/640x480/51ee1689-5bd5-3f9c-4b97-985a22d734f4.jpg",
+        "vertical": "https://images.memorix.nl/utr/thumb/mediabank-vertical/51ee1689-5bd5-3f9c-4b97-985a22d734f4.jpg"
+      },
+      "download": "https://proxy.archieven.nl/download/39/714A2AE98E3D51D8AE0537BDD8B986BD",
+      "downloadList": false
+    }
+  ],
+  "pdf": [],
+  "metadata": [
+    {
+      "field": "catalogusnummer",
+      "label": "Catalogusnummer",
+      "value": "38120"
+    },
+    {
+      "field": "beschrijving",
+      "label": "Beschrijving",
+      "value": "Afbeelding van de etalage van het winkelpand Oudegracht D 60/61, waarin de manufacturenwinkel van A. Maseland was gevestigd.<br/><br/>N.B. Het adres Oudegracht D 60/61 is in 1890 gewijzigd in Oudegracht Weerdzijde 42 en in 1917 in Oudegracht 137. Op de tekening staat foutief de naam A. Maasland vermeld."
+    },
+    {
+      "field": "vervaardiger",
+      "label": "Vervaardiger",
+      "value": "Gobius, H.A.F.A., tekenaar"
+    },
+    {
+      "field": "datering_vroegst",
+      "label": "Datering vroegst",
+      "value": "01-01-1830"
+    },
+    {
+      "field": "datering_laatst",
+      "label": "Datering laatst",
+      "value": "31-12-1850"
+    },
+    {
+      "field": "opmerking",
+      "label": "Opmerking",
+      "value": "Op de achterzijde bevinden zich tekeningentjes van een paard en een ruiter te paard."
+    },
+    {
+      "field": "auteursrecht",
+      "label": "Auteursrechtlicentie",
+      "value": "Publiek Domein 1.0"
+    },
+    {
+      "field": "uitleg_auteursrechten",
+      "label": "Uitleg auteursrechten",
+      "value": "U mag: downloaden, delen, kopiëren, publiceren en bewerken, ook met een commercieel doel. Voorwaarde: geen. Zie ook: <a href=\"https://creativecommons.org/publicdomain/mark/1.0/deed.nl\">Publiek Domein</a>"
+    },
+    {
+      "field": "soort_beeldmateriaal",
+      "label": "Soort beeldmateriaal",
+      "value": "Tekeningen en prenten"
+    },
+    {
+      "field": "materiaalsoort",
+      "label": "Materiaalsoort",
+      "value": "Tekening"
+    },
+    {
+      "field": "trefwoorden",
+      "label": "Trefwoorden",
+      "value": [
+        "Kledingwinkels"
+      ]
+    },
+    {
+      "field": "soort_negatief",
+      "label": "Soort negatief",
+      "value": [
+        "reproductienegatief C 38924"
+      ]
+    },
+    {
+      "field": "techniek",
+      "label": "Techniek",
+      "value": [
+        "Potlood"
+      ]
+    },
+    {
+      "field": "titel",
+      "label": "Titel",
+      "value": "\"Manufacture Winkel van de Heer A. Maasland / te Utrecht\""
+    },
+    {
+      "field": "afmeting",
+      "label": "Afmeting",
+      "value": [
+        "hoogte 165 mm",
+        "breedte 145 mm"
+      ]
+    },
+    {
+      "field": "download_original",
+      "label": "Downloadlink",
+      "value": [
+        "https://proxy.archieven.nl/download/39/714A2AE98E3D51D8AE0537BDD8B986BD"
+      ]
+    },
+    {
+      "field": "is_downloadable",
+      "label": "Downloadbaar",
+      "value": "ja"
+    }
+  ],
+  "geodata": [],
+  "webexpositions": null,
+  "links": {
+    "media": "https://webservices.memorix.nl/mediabank/media/714a2ae9-8e3d-51d8-ae05-37bdd8b986bd"
+  },
+  "watermark": false,
+  "iprestricted": false,
+  "handle": "https://hetutrechtsarchief.nl/beeld/714A2AE98E3D51D8AE0537BDD8B986BD"
+}
