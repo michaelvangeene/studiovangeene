@@ -20,7 +20,12 @@
     .source-preview { position: absolute; z-index: 5; inset: 100% 0 auto; width: min(100%, 34rem); box-sizing: border-box; max-height: 55vh; overflow: auto; padding: 1rem; border: 1px solid var(--line); background: var(--paper); box-shadow: 0 .5rem 1.5rem rgb(0 0 0 / .14); }
     .source-preview h4, .source-preview blockquote { margin: 0 0 .65rem; }
     .source-preview blockquote { border-inline-start: 2px solid var(--line); padding-inline-start: .85rem; }
-  </style>
+  
+#monumentregistratie { grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr); gap:clamp(1.5rem,4vw,4rem); align-items:start; scroll-margin-top:6rem; }
+#monumentregistratie-foto { margin:0; }
+#monumentregistratie-foto img { display:block; width:100%; height:auto; }
+@media(max-width:740px) { #monumentregistratie { grid-template-columns:1fr; } }
+</style>
 <style>
 #nieuwe-zakelijkheid .arch-reading { display:grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.15fr); gap:clamp(1rem, 4vw, 4rem); align-items:start; }
 #nieuwe-zakelijkheid .arch-copy { max-width:67ch; }
@@ -154,6 +159,12 @@
       <h4>Waardering</h4>
       <p>Warenhuis van algemeen belang vanwege de architectuurhistorische waarde als voorbeeld van een eclectische bouwstijl en vanwege de bouwhistorische waarde vanwege de nog aanwezige oudere onderdelen. Tevens van stedenbouwkundige waarde als onderdeel van een reeks beeldbepalende panden in de bocht van de Oudegracht.</p>
     </article>
+    <figure id="monumentregistratie-foto" style="--ratio:1256/1600">
+      <a class="media" data-image href="./beeldenbank/media/hua-66959.jpg" aria-label="Vergroot Gevel en werfkelders van Oudegracht 137 in 1975">
+        <img src="./beeldenbank/media/hua-66959.jpg" alt="De eclectische voorgevel van HEMA aan Oudegracht 137, met winkelpui, werftrap en werfkelders in 1975." width="1256" height="1600" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true">⤢</span>
+      </a>
+      <figcaption class="caption"><strong>Gevel en werfkelders</strong><span>1975 · Oudegracht 137, Utrecht</span><span>Gemeentearchief Utrecht / Het Utrechts Archief · 66959</span><span><a href="https://hetutrechtsarchief.nl/beeld/8C281EC8089552F4B8A64A9D704982FC">Origineel archiefrecord ↗</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+    </figure>
   </div>
   <div class="gallery history-detail"><figure class="narrow" id="beeld-rce75" style="--ratio:960/968">
     <a class="media" data-image href="https://upload.wikimedia.org/wikipedia/commons/8/8e/Overzicht_Steenweg_richting_Choorstraat_-_Utrecht_-_20212285_-_RCE.jpg" aria-label="Vergroot Steenweg richting Choorstraat">
