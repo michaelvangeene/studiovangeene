@@ -1,0 +1,139 @@
+{
+  "id": "6271ba07-3c91-5097-8de8-bad77dfd9375",
+  "entity_uuid": "mediabank",
+  "title": "",
+  "description": "35741, Gezicht op de westzijde van de Oudegracht te Utrecht met de Bakkerbrug. Links van het kleine huis met de trapgevel loopt de Bakkerstraat, rechts ervan de Hamsteeg., Onbekend",
+  "asset": [
+    {
+      "uuid": "58aaa98c-7707-1681-f133-f8a46201b714",
+      "name": "{6271BA07-3C91-5097-8DE8-BAD77DFD9375}_0",
+      "mimetype": "image/jp2",
+      "fullname": "58aaa98c-7707-1681-f133-f8a46201b714.jpg",
+      "available_mimetypes": [
+        "image/jp2"
+      ],
+      "dc_title": "",
+      "default_thumb": true,
+      "filename": "a3c11d81-2305-1cb2-c779-3fbcf2de4797.jp2",
+      "width": 3885,
+      "height": 2905,
+      "rank": 1,
+      "mediatype": "image",
+      "topview": "https://images.memorix.nl/utr/topviewjson/memorix/58aaa98c-7707-1681-f133-f8a46201b714",
+      "deepzoom": "https://images.memorix.nl/utr/deepzoom/58aaa98c-7707-1681-f133-f8a46201b714.dzi",
+      "thumb": {
+        "small": "https://images.memorix.nl/utr/thumb/350x350crop/58aaa98c-7707-1681-f133-f8a46201b714.jpg",
+        "medium": "https://images.memorix.nl/utr/thumb/350x350/58aaa98c-7707-1681-f133-f8a46201b714.jpg",
+        "fluid": "https://images.memorix.nl/utr/thumb/mediabank-horizontal/58aaa98c-7707-1681-f133-f8a46201b714.jpg",
+        "large": "https://images.memorix.nl/utr/thumb/640x480/58aaa98c-7707-1681-f133-f8a46201b714.jpg",
+        "vertical": "https://images.memorix.nl/utr/thumb/mediabank-vertical/58aaa98c-7707-1681-f133-f8a46201b714.jpg"
+      },
+      "download": "https://proxy.archieven.nl/download/39/6271BA073C9150978DE8BAD77DFD9375",
+      "downloadList": false
+    }
+  ],
+  "pdf": [],
+  "metadata": [
+    {
+      "field": "catalogusnummer",
+      "label": "Catalogusnummer",
+      "value": "35741"
+    },
+    {
+      "field": "beschrijving",
+      "label": "Beschrijving",
+      "value": "Gezicht op de westzijde van de Oudegracht te Utrecht met de Bakkerbrug. Links van het kleine huis met de trapgevel loopt de Bakkerstraat, rechts ervan de Hamsteeg."
+    },
+    {
+      "field": "vervaardiger",
+      "label": "Vervaardiger",
+      "value": "Onbekend"
+    },
+    {
+      "field": "datering_vroegst",
+      "label": "Datering vroegst",
+      "value": "01-01-1610"
+    },
+    {
+      "field": "datering_laatst",
+      "label": "Datering laatst",
+      "value": "31-12-1620"
+    },
+    {
+      "field": "opmerking",
+      "label": "Opmerking",
+      "value": "Anonieme tekening in de trant van Jan Breughel de Oude uit ca. 1615."
+    },
+    {
+      "field": "auteursrecht",
+      "label": "Auteursrechtlicentie",
+      "value": "Publiek Domein 1.0"
+    },
+    {
+      "field": "uitleg_auteursrechten",
+      "label": "Uitleg auteursrechten",
+      "value": "U mag: downloaden, delen, kopiëren, publiceren en bewerken, ook met een commercieel doel. Voorwaarde: geen. Zie ook: <a href=\"https://creativecommons.org/publicdomain/mark/1.0/deed.nl\">Publiek Domein</a>"
+    },
+    {
+      "field": "soort_beeldmateriaal",
+      "label": "Soort beeldmateriaal",
+      "value": "Tekeningen en prenten"
+    },
+    {
+      "field": "materiaalsoort",
+      "label": "Materiaalsoort",
+      "value": "Tekening"
+    },
+    {
+      "field": "trefwoorden",
+      "label": "Trefwoorden",
+      "value": [
+        "Oudegracht bij de Bakkerbrug"
+      ]
+    },
+    {
+      "field": "soort_negatief",
+      "label": "Soort negatief",
+      "value": [
+        "reproductienegatief C 1171",
+        "reproductienegatief K 323",
+        "digitale opname X 1031"
+      ]
+    },
+    {
+      "field": "techniek",
+      "label": "Techniek",
+      "value": [
+        "Pen in grijs; Penseel in grijsbruin; Penseel in bruin; Penseel in blauw"
+      ]
+    },
+    {
+      "field": "afmeting",
+      "label": "Afmeting",
+      "value": [
+        "breedte 281",
+        "hoogte 188"
+      ]
+    },
+    {
+      "field": "download_original",
+      "label": "Downloadlink",
+      "value": [
+        "https://proxy.archieven.nl/download/39/6271BA073C9150978DE8BAD77DFD9375"
+      ]
+    },
+    {
+      "field": "is_downloadable",
+      "label": "Downloadbaar",
+      "value": "ja"
+    }
+  ],
+  "geodata": [],
+  "webexpositions": null,
+  "links": {
+    "media": "https://webservices.memorix.nl/mediabank/media/6271ba07-3c91-5097-8de8-bad77dfd9375"
+  },
+  "watermark": false,
+  "iprestricted": false,
+  "handle": "https://hetutrechtsarchief.nl/beeld/6271BA073C9150978DE8BAD77DFD9375"
+}

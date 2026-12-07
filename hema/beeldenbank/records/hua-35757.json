@@ -1,0 +1,160 @@
+{
+  "id": "437decab-36e5-58b9-acc6-4a9c56c7797f",
+  "entity_uuid": "mediabank",
+  "title": "",
+  "description": "35757, Gezicht op de Oudegracht te Utrecht, uit het oosten, met de Bakkerbrug.",
+  "asset": [
+    {
+      "uuid": "0c829c6a-491b-4e54-720d-e1447dd6b132",
+      "name": "{437DECAB-36E5-58B9-ACC6-4A9C56C7797F}_0",
+      "mimetype": "image/jp2",
+      "fullname": "0c829c6a-491b-4e54-720d-e1447dd6b132.jpg",
+      "available_mimetypes": [
+        "image/jp2"
+      ],
+      "dc_title": "",
+      "default_thumb": true,
+      "filename": "f27f77f4-0368-6790-f37a-66b517416ae3.jp2",
+      "width": 5203,
+      "height": 3817,
+      "rank": 1,
+      "mediatype": "image",
+      "topview": "https://images.memorix.nl/utr/topviewjson/memorix/0c829c6a-491b-4e54-720d-e1447dd6b132",
+      "deepzoom": "https://images.memorix.nl/utr/deepzoom/0c829c6a-491b-4e54-720d-e1447dd6b132.dzi",
+      "thumb": {
+        "small": "https://images.memorix.nl/utr/thumb/350x350crop/0c829c6a-491b-4e54-720d-e1447dd6b132.jpg",
+        "medium": "https://images.memorix.nl/utr/thumb/350x350/0c829c6a-491b-4e54-720d-e1447dd6b132.jpg",
+        "fluid": "https://images.memorix.nl/utr/thumb/mediabank-horizontal/0c829c6a-491b-4e54-720d-e1447dd6b132.jpg",
+        "large": "https://images.memorix.nl/utr/thumb/640x480/0c829c6a-491b-4e54-720d-e1447dd6b132.jpg",
+        "vertical": "https://images.memorix.nl/utr/thumb/mediabank-vertical/0c829c6a-491b-4e54-720d-e1447dd6b132.jpg"
+      },
+      "download": "https://proxy.archieven.nl/download/39/437DECAB36E558B9ACC64A9C56C7797F",
+      "downloadList": false
+    }
+  ],
+  "pdf": [],
+  "metadata": [
+    {
+      "field": "catalogusnummer",
+      "label": "Catalogusnummer",
+      "value": "35757"
+    },
+    {
+      "field": "beschrijving",
+      "label": "Beschrijving",
+      "value": "Gezicht op de Oudegracht te Utrecht, uit het oosten, met de Bakkerbrug."
+    },
+    {
+      "field": "datering_vroegst",
+      "label": "Datering vroegst",
+      "value": "01-01-1630"
+    },
+    {
+      "field": "datering_laatst",
+      "label": "Datering laatst",
+      "value": "31-12-1670"
+    },
+    {
+      "field": "opmerking",
+      "label": "Opmerking",
+      "value": "In 2018 gemaakte scan van een in de eerste helft van de 20e eeuw door Lietze & Schumaker vervaardigd reproductienegatief van een, in ca. 1650 gemaakte, anonieme gewassen pentekening (135 x 183 mm.).<br/>De originele tekening bevindt zich in de collectie van het Koninklijk Huisarchief, Den Haag, inv.nr. MCS/14."
+    },
+    {
+      "field": "auteursrecht",
+      "label": "Auteursrechtlicentie",
+      "value": "Publiek Domein 1.0"
+    },
+    {
+      "field": "uitleg_auteursrechten",
+      "label": "Uitleg auteursrechten",
+      "value": "U mag: downloaden, delen, kopiëren, publiceren en bewerken, ook met een commercieel doel. Voorwaarde: geen. Zie ook: <a href=\"https://creativecommons.org/publicdomain/mark/1.0/deed.nl\">Publiek Domein</a>"
+    },
+    {
+      "field": "soort_beeldmateriaal",
+      "label": "Soort beeldmateriaal",
+      "value": "Tekeningen en prenten"
+    },
+    {
+      "field": "materiaalsoort",
+      "label": "Materiaalsoort",
+      "value": "Foto"
+    },
+    {
+      "field": "trefwoorden",
+      "label": "Trefwoorden",
+      "value": [
+        "Oudegracht bij de Bakkerbrug"
+      ]
+    },
+    {
+      "field": "soort_negatief",
+      "label": "Soort negatief",
+      "value": [
+        "reproductienegatief C 27529",
+        "Reproductienegatief V 2732",
+        "Digitale reproductie X 137689"
+      ]
+    },
+    {
+      "field": "titel",
+      "label": "Titel",
+      "value": "\"tot Uytrecht\""
+    },
+    {
+      "field": "afmeting",
+      "label": "Afmeting",
+      "value": [
+        "hoogte 181",
+        "breedte 239"
+      ]
+    },
+    {
+      "field": "download_original",
+      "label": "Downloadlink",
+      "value": [
+        "https://proxy.archieven.nl/download/39/437DECAB36E558B9ACC64A9C56C7797F"
+      ]
+    },
+    {
+      "field": "termen",
+      "label": "Termen",
+      "value": [
+        "<a href=\"http://vocab.getty.edu/aat/300046300\" target=\"_blank\">foto's</a>"
+      ]
+    },
+    {
+      "field": "acs_keyword_help",
+      "label": "",
+      "value": "<a href=\"/over-automatische-trefwoorden\" class=\"icon-info-1\" target=\"_blank\"></a>"
+    },
+    {
+      "field": "acs_keyword_styled",
+      "label": "Automatische trefwoorden",
+      "value": [
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Gebouw&quot;'})\">Gebouw</a>: 92%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Lijn&quot;'})\">Lijn</a>: 82%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Kunst&quot;'})\">Kunst</a>: 77%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Tekening&quot;'})\">Tekening</a>: 72%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Schilderij&quot;'})\">Schilderij</a>: 72%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Rechthoek&quot;'})\">Rechthoek</a>: 69%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Boog&quot;'})\">Boog</a>: 65%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Middeleeuwse architectuur&quot;'})\">Middeleeuwse architectuur</a>: 64%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Lijn kunst&quot;'})\">Lijn kunst</a>: 64%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Illustratie&quot;'})\">Illustratie</a>: 64%"
+      ]
+    },
+    {
+      "field": "is_downloadable",
+      "label": "Downloadbaar",
+      "value": "ja"
+    }
+  ],
+  "geodata": [],
+  "webexpositions": null,
+  "links": {
+    "media": "https://webservices.memorix.nl/mediabank/media/437decab-36e5-58b9-acc6-4a9c56c7797f"
+  },
+  "watermark": false,
+  "iprestricted": false,
+  "handle": "https://hetutrechtsarchief.nl/beeld/437DECAB36E558B9ACC64A9C56C7797F"
+}

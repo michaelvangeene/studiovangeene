@@ -1,0 +1,178 @@
+{
+  "id": "d635d9bb-8a35-5839-a775-a512f57458cf",
+  "entity_uuid": "mediabank",
+  "title": "",
+  "description": "35743, Gezicht op de Oudegracht te Utrecht tussen de Jansbrug en de Stadhuisbrug vanaf de westzijde van de gracht, uit het noordwesten, met de Bakkerbrug en links de gedeeltelijke gevel van het huis Putruwiel, rechts het huis Groenewoude en de Domtoren.<br/><br/>N.B. De genoemde stadskastelen hebben sinds 1917 de volgende huisnummers: Putruwiel: 134, Groenewoude: 151., Beijer, J. de, tekenaar",
+  "asset": [
+    {
+      "uuid": "78f002e0-c9d2-9fcc-7ac3-6f4220c1458b",
+      "name": "{D635D9BB-8A35-5839-A775-A512F57458CF}_0",
+      "mimetype": "image/jp2",
+      "fullname": "78f002e0-c9d2-9fcc-7ac3-6f4220c1458b.jpg",
+      "available_mimetypes": [
+        "image/jp2"
+      ],
+      "dc_title": "",
+      "default_thumb": true,
+      "filename": "9e1baca2-6527-e8e7-9a74-53f6d89cc8aa.jp2",
+      "width": 3036,
+      "height": 3543,
+      "rank": 1,
+      "mediatype": "image",
+      "topview": "https://images.memorix.nl/utr/topviewjson/memorix/78f002e0-c9d2-9fcc-7ac3-6f4220c1458b",
+      "deepzoom": "https://images.memorix.nl/utr/deepzoom/78f002e0-c9d2-9fcc-7ac3-6f4220c1458b.dzi",
+      "thumb": {
+        "small": "https://images.memorix.nl/utr/thumb/350x350crop/78f002e0-c9d2-9fcc-7ac3-6f4220c1458b.jpg",
+        "medium": "https://images.memorix.nl/utr/thumb/350x350/78f002e0-c9d2-9fcc-7ac3-6f4220c1458b.jpg",
+        "fluid": "https://images.memorix.nl/utr/thumb/mediabank-horizontal/78f002e0-c9d2-9fcc-7ac3-6f4220c1458b.jpg",
+        "large": "https://images.memorix.nl/utr/thumb/640x480/78f002e0-c9d2-9fcc-7ac3-6f4220c1458b.jpg",
+        "vertical": "https://images.memorix.nl/utr/thumb/mediabank-vertical/78f002e0-c9d2-9fcc-7ac3-6f4220c1458b.jpg"
+      },
+      "download": "https://proxy.archieven.nl/download/39/D635D9BB8A355839A775A512F57458CF",
+      "downloadList": false
+    }
+  ],
+  "pdf": [],
+  "metadata": [
+    {
+      "field": "catalogusnummer",
+      "label": "Catalogusnummer",
+      "value": "35743"
+    },
+    {
+      "field": "beschrijving",
+      "label": "Beschrijving",
+      "value": "Gezicht op de Oudegracht te Utrecht tussen de Jansbrug en de Stadhuisbrug vanaf de westzijde van de gracht, uit het noordwesten, met de Bakkerbrug en links de gedeeltelijke gevel van het huis Putruwiel, rechts het huis Groenewoude en de Domtoren.<br/><br/>N.B. De genoemde stadskastelen hebben sinds 1917 de volgende huisnummers: Putruwiel: 134, Groenewoude: 151."
+    },
+    {
+      "field": "vervaardiger",
+      "label": "Vervaardiger",
+      "value": "Beijer, J. de, tekenaar"
+    },
+    {
+      "field": "datering_vroegst",
+      "label": "Datering vroegst",
+      "value": "01-01-1736"
+    },
+    {
+      "field": "datering_laatst",
+      "label": "Datering laatst",
+      "value": "31-12-1736"
+    },
+    {
+      "field": "opmerking",
+      "label": "Opmerking",
+      "value": "De tekening hoort tot de serie anonieme tekeningen uit de omgeving van Jan de Beijer \"Staand formaat\"."
+    },
+    {
+      "field": "auteursrecht",
+      "label": "Auteursrechtlicentie",
+      "value": "Publiek Domein 1.0"
+    },
+    {
+      "field": "uitleg_auteursrechten",
+      "label": "Uitleg auteursrechten",
+      "value": "U mag: downloaden, delen, kopiëren, publiceren en bewerken, ook met een commercieel doel. Voorwaarde: geen. Zie ook: <a href=\"https://creativecommons.org/publicdomain/mark/1.0/deed.nl\">Publiek Domein</a>"
+    },
+    {
+      "field": "soort_beeldmateriaal",
+      "label": "Soort beeldmateriaal",
+      "value": "Tekeningen en prenten"
+    },
+    {
+      "field": "materiaalsoort",
+      "label": "Materiaalsoort",
+      "value": "Tekening"
+    },
+    {
+      "field": "trefwoorden",
+      "label": "Trefwoorden",
+      "value": [
+        "Oudegracht bij de Jansbrug"
+      ]
+    },
+    {
+      "field": "soort_negatief",
+      "label": "Soort negatief",
+      "value": [
+        "reproductienegatief C 5792",
+        "digitale reproductie X 15762"
+      ]
+    },
+    {
+      "field": "techniek",
+      "label": "Techniek",
+      "value": [
+        "Pen in grijs; Penseel in grijsbruin; Penseel in grijs"
+      ]
+    },
+    {
+      "field": "opschrift",
+      "label": "Opschrift",
+      "value": [
+        "Tekst: \"Afgestaan aan den Topografischen Atlas der stad / Utrecht door Directeuren van Teyler's Stichting. / Haarlem Mei 1879  H.J. Scholten, conservator\"; Methode: pen in zwart; Plaats: verso r.o."
+      ]
+    },
+    {
+      "field": "titel",
+      "label": "Titel",
+      "value": "\"Putruwiel Dom en Groot Groenewoud / in Utrecht\""
+    },
+    {
+      "field": "afmeting",
+      "label": "Afmeting",
+      "value": [
+        "breedte 168",
+        "hoogte 194"
+      ]
+    },
+    {
+      "field": "download_original",
+      "label": "Downloadlink",
+      "value": [
+        "https://proxy.archieven.nl/download/39/D635D9BB8A355839A775A512F57458CF"
+      ]
+    },
+    {
+      "field": "termen",
+      "label": "Termen",
+      "value": [
+        "<a href=\"https://data.rkd.nl/artists/7986\" target=\"_blank\">Beijer, Jan de</a>"
+      ]
+    },
+    {
+      "field": "acs_keyword_help",
+      "label": "",
+      "value": "<a href=\"/over-automatische-trefwoorden\" class=\"icon-info-1\" target=\"_blank\"></a>"
+    },
+    {
+      "field": "acs_keyword_styled",
+      "label": "Automatische trefwoorden",
+      "value": [
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Gebouw&quot;'})\">Gebouw</a>: 86%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Kunst&quot;'})\">Kunst</a>: 82%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Lijn&quot;'})\">Lijn</a>: 82%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Boom&quot;'})\">Boom</a>: 78%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Schilderij&quot;'})\">Schilderij</a>: 75%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Illustratie&quot;'})\">Illustratie</a>: 71%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Toren&quot;'})\">Toren</a>: 70%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Stad&quot;'})\">Stad</a>: 69%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Rechthoek&quot;'})\">Rechthoek</a>: 69%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Papierproduct&quot;'})\">Papierproduct</a>: 68%"
+      ]
+    },
+    {
+      "field": "is_downloadable",
+      "label": "Downloadbaar",
+      "value": "ja"
+    }
+  ],
+  "geodata": [],
+  "webexpositions": null,
+  "links": {
+    "media": "https://webservices.memorix.nl/mediabank/media/d635d9bb-8a35-5839-a775-a512f57458cf"
+  },
+  "watermark": false,
+  "iprestricted": false,
+  "handle": "https://hetutrechtsarchief.nl/beeld/D635D9BB8A355839A775A512F57458CF"
+}

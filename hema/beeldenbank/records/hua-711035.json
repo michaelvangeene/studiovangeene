@@ -1,0 +1,135 @@
+{
+  "id": "d5a50d89-a48a-c63d-e053-8f04000a764a",
+  "entity_uuid": "mediabank",
+  "title": "",
+  "description": "711035, Visitekaart van A. Maseland, [Manufacturen & Confecties], Oude Gracht D. 61-62 te Utrecht, met een litho van het winkelpand.<br/><br/>N.B. Het adres is in 1890 gewijzigd in Oudegracht Wz. 42 en vervolgens in 1917 in Oudegracht 137. Het bedrijf had ook vestigingen in Deventer en Aarlanderveen., Bos, J., tekenaar/graficus",
+  "asset": [
+    {
+      "uuid": "860e2c48-08d5-eb7f-dc40-3c94990a5d66",
+      "name": "{D5A50D89-A48A-C63D-E053-8F04000A764A}_0",
+      "mimetype": "image/jp2",
+      "fullname": "860e2c48-08d5-eb7f-dc40-3c94990a5d66.jpg",
+      "available_mimetypes": [
+        "image/jp2"
+      ],
+      "dc_title": "",
+      "default_thumb": true,
+      "filename": "789efd48-58f8-fb7c-0fe7-f07d36fea374.jp2",
+      "width": 3806,
+      "height": 5542,
+      "rank": 1,
+      "mediatype": "image",
+      "topview": "https://images.memorix.nl/utr/topviewjson/memorix/860e2c48-08d5-eb7f-dc40-3c94990a5d66",
+      "deepzoom": "https://images.memorix.nl/utr/deepzoom/860e2c48-08d5-eb7f-dc40-3c94990a5d66.dzi",
+      "thumb": {
+        "small": "https://images.memorix.nl/utr/thumb/350x350crop/860e2c48-08d5-eb7f-dc40-3c94990a5d66.jpg",
+        "medium": "https://images.memorix.nl/utr/thumb/350x350/860e2c48-08d5-eb7f-dc40-3c94990a5d66.jpg",
+        "fluid": "https://images.memorix.nl/utr/thumb/mediabank-horizontal/860e2c48-08d5-eb7f-dc40-3c94990a5d66.jpg",
+        "large": "https://images.memorix.nl/utr/thumb/640x480/860e2c48-08d5-eb7f-dc40-3c94990a5d66.jpg",
+        "vertical": "https://images.memorix.nl/utr/thumb/mediabank-vertical/860e2c48-08d5-eb7f-dc40-3c94990a5d66.jpg"
+      },
+      "download": "https://proxy.archieven.nl/download/39/D5A50D89A48AC63DE0538F04000A764A",
+      "downloadList": false
+    }
+  ],
+  "pdf": [],
+  "metadata": [
+    {
+      "field": "catalogusnummer",
+      "label": "Catalogusnummer",
+      "value": "711035"
+    },
+    {
+      "field": "beschrijving",
+      "label": "Beschrijving",
+      "value": "Visitekaart van A. Maseland, [Manufacturen & Confecties], Oude Gracht D. 61-62 te Utrecht, met een litho van het winkelpand.<br/><br/>N.B. Het adres is in 1890 gewijzigd in Oudegracht Wz. 42 en vervolgens in 1917 in Oudegracht 137. Het bedrijf had ook vestigingen in Deventer en Aarlanderveen."
+    },
+    {
+      "field": "vervaardiger",
+      "label": "Vervaardiger",
+      "value": "Bos, J., tekenaar/graficus"
+    },
+    {
+      "field": "datering_vroegst",
+      "label": "Datering vroegst",
+      "value": "01-01-1870"
+    },
+    {
+      "field": "datering_laatst",
+      "label": "Datering laatst",
+      "value": "31-12-1890"
+    },
+    {
+      "field": "auteursrecht",
+      "label": "Auteursrechtlicentie",
+      "value": "Publiek Domein 1.0"
+    },
+    {
+      "field": "uitleg_auteursrechten",
+      "label": "Uitleg auteursrechten",
+      "value": "U mag: downloaden, delen, kopiëren, publiceren en bewerken, ook met een commercieel doel. Voorwaarde: geen. Zie ook: <a href=\"https://creativecommons.org/publicdomain/mark/1.0/deed.nl\">Publiek Domein</a>"
+    },
+    {
+      "field": "soort_beeldmateriaal",
+      "label": "Soort beeldmateriaal",
+      "value": "Handels- en reclamedrukwerk"
+    },
+    {
+      "field": "soort_reclamemateriaal",
+      "label": "Soort reclamemateriaal",
+      "value": "Visitekaartjes"
+    },
+    {
+      "field": "materiaalsoort",
+      "label": "Materiaalsoort",
+      "value": "Digitale reproductie"
+    },
+    {
+      "field": "trefwoorden",
+      "label": "Trefwoorden",
+      "value": [
+        "Snackbars"
+      ]
+    },
+    {
+      "field": "deelcollectie",
+      "label": "Deelcollectie",
+      "value": "Handels- en Reclamedrukwerk Martens van Vliet"
+    },
+    {
+      "field": "negatiefnummers",
+      "label": "Negatiefnummers",
+      "value": "X 138758 - 1368"
+    },
+    {
+      "field": "grootte_in_cm",
+      "label": "Grootte in cm",
+      "value": "13,3 x 9,0"
+    },
+    {
+      "field": "toegang",
+      "label": "Link naar archieftoegang",
+      "value": "<a href=\"https://proxy.archieven.nl/39/609C5C7B7BDA4642E0534701000A17FD\">1854</a>"
+    },
+    {
+      "field": "download_original",
+      "label": "Downloadlink",
+      "value": [
+        "https://proxy.archieven.nl/download/39/D5A50D89A48AC63DE0538F04000A764A"
+      ]
+    },
+    {
+      "field": "is_downloadable",
+      "label": "Downloadbaar",
+      "value": "ja"
+    }
+  ],
+  "geodata": [],
+  "webexpositions": null,
+  "links": {
+    "media": "https://webservices.memorix.nl/mediabank/media/d5a50d89-a48a-c63d-e053-8f04000a764a"
+  },
+  "watermark": false,
+  "iprestricted": false,
+  "handle": "https://hetutrechtsarchief.nl/beeld/D5A50D89A48AC63DE0538F04000A764A"
+}

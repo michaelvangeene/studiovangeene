@@ -1,0 +1,123 @@
+{
+  "id": "50d38237-ba14-543a-b47b-b26711a4b1d3",
+  "entity_uuid": "mediabank",
+  "title": "",
+  "description": "62196, Gezicht in de Lauwersteeg te Utrecht., Deetman, J.W., fotograaf",
+  "asset": [
+    {
+      "uuid": "8a3d11a9-6b47-0347-fb6f-54cfc09bac0d",
+      "name": "{50D38237-BA14-543A-B47B-B26711A4B1D3}_0",
+      "mimetype": "image/jp2",
+      "fullname": "8a3d11a9-6b47-0347-fb6f-54cfc09bac0d.jpg",
+      "available_mimetypes": [
+        "image/jp2"
+      ],
+      "dc_title": "",
+      "default_thumb": true,
+      "filename": "f105e581-07a7-6fe7-f351-3c106282ccd0.jp2",
+      "width": 1089,
+      "height": 1469,
+      "rank": 1,
+      "mediatype": "image",
+      "topview": "https://images.memorix.nl/utr/topviewjson/memorix/8a3d11a9-6b47-0347-fb6f-54cfc09bac0d",
+      "deepzoom": "https://images.memorix.nl/utr/deepzoom/8a3d11a9-6b47-0347-fb6f-54cfc09bac0d.dzi",
+      "thumb": {
+        "small": "https://images.memorix.nl/utr/thumb/350x350crop/8a3d11a9-6b47-0347-fb6f-54cfc09bac0d.jpg",
+        "medium": "https://images.memorix.nl/utr/thumb/350x350/8a3d11a9-6b47-0347-fb6f-54cfc09bac0d.jpg",
+        "fluid": "https://images.memorix.nl/utr/thumb/mediabank-horizontal/8a3d11a9-6b47-0347-fb6f-54cfc09bac0d.jpg",
+        "large": "https://images.memorix.nl/utr/thumb/640x480/8a3d11a9-6b47-0347-fb6f-54cfc09bac0d.jpg",
+        "vertical": "https://images.memorix.nl/utr/thumb/mediabank-vertical/8a3d11a9-6b47-0347-fb6f-54cfc09bac0d.jpg"
+      },
+      "download": "https://proxy.archieven.nl/download/39/50D38237BA14543AB47BB26711A4B1D3",
+      "downloadList": false
+    }
+  ],
+  "pdf": [],
+  "metadata": [
+    {
+      "field": "catalogusnummer",
+      "label": "Catalogusnummer",
+      "value": "62196"
+    },
+    {
+      "field": "beschrijving",
+      "label": "Beschrijving",
+      "value": "Gezicht in de Lauwersteeg te Utrecht."
+    },
+    {
+      "field": "vervaardiger",
+      "label": "Vervaardiger",
+      "value": "Deetman, J.W., fotograaf"
+    },
+    {
+      "field": "datering_vroegst",
+      "label": "Datering vroegst",
+      "value": "01-01-1925"
+    },
+    {
+      "field": "datering_laatst",
+      "label": "Datering laatst",
+      "value": "26-02-1926"
+    },
+    {
+      "field": "opmerking",
+      "label": "Opmerking",
+      "value": "De afbeelding is ook gepubliceerd in Utrecht in Woord en Beeld, een geïllustreerd familieweekblad voor stad en provincie, jrg. 1 (1925-1926), nr. 48, op pg. 766. Zie cat.nr. 870416."
+    },
+    {
+      "field": "auteursrecht",
+      "label": "Auteursrechtlicentie",
+      "value": "Publiek Domein 1.0"
+    },
+    {
+      "field": "uitleg_auteursrechten",
+      "label": "Uitleg auteursrechten",
+      "value": "U mag: downloaden, delen, kopiëren, publiceren en bewerken, ook met een commercieel doel. Voorwaarde: geen. Zie ook: <a href=\"https://creativecommons.org/publicdomain/mark/1.0/deed.nl\">Publiek Domein</a>"
+    },
+    {
+      "field": "soort_beeldmateriaal",
+      "label": "Soort beeldmateriaal",
+      "value": "Fotografische documenten"
+    },
+    {
+      "field": "materiaalsoort",
+      "label": "Materiaalsoort",
+      "value": "Foto"
+    },
+    {
+      "field": "afmeting",
+      "label": "Afmeting",
+      "value": [
+        "breedte 8 cm",
+        "hoogte 11 cm"
+      ]
+    },
+    {
+      "field": "download_original",
+      "label": "Downloadlink",
+      "value": [
+        "https://proxy.archieven.nl/download/39/50D38237BA14543AB47BB26711A4B1D3"
+      ]
+    },
+    {
+      "field": "termen",
+      "label": "Termen",
+      "value": [
+        "<a href=\"http://vocab.getty.edu/aat/300046300\" target=\"_blank\">foto's</a>"
+      ]
+    },
+    {
+      "field": "is_downloadable",
+      "label": "Downloadbaar",
+      "value": "ja"
+    }
+  ],
+  "geodata": [],
+  "webexpositions": null,
+  "links": {
+    "media": "https://webservices.memorix.nl/mediabank/media/50d38237-ba14-543a-b47b-b26711a4b1d3"
+  },
+  "watermark": false,
+  "iprestricted": false,
+  "handle": "https://hetutrechtsarchief.nl/beeld/50D38237BA14543AB47BB26711A4B1D3"
+}
