@@ -37,7 +37,7 @@ section=f'''<!-- BEGIN HEMA BEELDENBANK (generated; edit beeldenbank/collection.
     <label>Zoeken<input name="query" type="search" placeholder="Jaartal, straat, maker of archiefnummer"></label>
     <label>Periode<select name="period"><option value="">Alle perioden</option><option value="1/1919">Vóór 1920</option><option value="1920/1939">1920–1939</option><option value="1940/1959">1940–1959</option><option value="1960/1979">1960–1979</option><option value="1980/1999">1980–1999</option><option value="2000/2019">2000–2019</option><option value="2020/2039">2020–heden</option></select></label>
     <label>Locatie<select name="location"><option value="">Alle locaties</option>{''.join(f'<option>{esc(l)}</option>' for l in locations)}</select></label>
-    <label>Type<select name="type"><option value="">Alle typen</option>{''.join(f'<option value="{t}">{label}</option>' for t,label in [('gevel','Gevel'),('luchtfoto','Luchtfoto'),('overzicht','Overzicht vanaf hoog standpunt'),('interieur','Interieur'),('product','Product'),('reclame','Reclame'),('gebruiker','Gebruiker')])}</select></label>
+    <label>Type<select name="type"><option value="">Alle typen</option>{''.join(f'<option value="{t}">{label}</option>' for t,label in [('gevel','Gevel'),('tekening','Kaart of tekening'),('luchtfoto','Luchtfoto'),('overzicht','Overzicht vanaf hoog standpunt'),('interieur','Interieur'),('product','Product'),('reclame','Reclame'),('gebruiker','Gebruiker')])}</select></label>
     <label>Volgorde<select name="sort"><option value="asc">Oud naar nieuw</option><option value="desc">Nieuw naar oud</option></select></label>
     <button type="reset">Wis filters</button>
   </form>

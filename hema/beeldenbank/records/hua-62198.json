@@ -1,0 +1,152 @@
+{
+  "id": "03a0a082-f0ee-5ca7-a056-13c97877802c",
+  "entity_uuid": "mediabank",
+  "title": "",
+  "description": "62198, Gezicht op de voorgevels van de huizen Lauwersteeg 6-12 (rechts) te Utrecht., Gemeentearchief Utrecht, fotograaf",
+  "asset": [
+    {
+      "uuid": "3ee6b3c3-4cae-e90c-5095-4becb2fd9903",
+      "name": "{03A0A082-F0EE-5CA7-A056-13C97877802C}_0",
+      "mimetype": "image/jp2",
+      "fullname": "3ee6b3c3-4cae-e90c-5095-4becb2fd9903.jpg",
+      "available_mimetypes": [
+        "image/jp2"
+      ],
+      "dc_title": "",
+      "default_thumb": true,
+      "filename": "59e5391d-9004-5da5-b32d-a5483b2c8dd2.jp2",
+      "width": 3095,
+      "height": 3930,
+      "rank": 1,
+      "mediatype": "image",
+      "topview": "https://images.memorix.nl/utr/topviewjson/memorix/3ee6b3c3-4cae-e90c-5095-4becb2fd9903",
+      "deepzoom": "https://images.memorix.nl/utr/deepzoom/3ee6b3c3-4cae-e90c-5095-4becb2fd9903.dzi",
+      "thumb": {
+        "small": "https://images.memorix.nl/utr/thumb/350x350crop/3ee6b3c3-4cae-e90c-5095-4becb2fd9903.jpg",
+        "medium": "https://images.memorix.nl/utr/thumb/350x350/3ee6b3c3-4cae-e90c-5095-4becb2fd9903.jpg",
+        "fluid": "https://images.memorix.nl/utr/thumb/mediabank-horizontal/3ee6b3c3-4cae-e90c-5095-4becb2fd9903.jpg",
+        "large": "https://images.memorix.nl/utr/thumb/640x480/3ee6b3c3-4cae-e90c-5095-4becb2fd9903.jpg",
+        "vertical": "https://images.memorix.nl/utr/thumb/mediabank-vertical/3ee6b3c3-4cae-e90c-5095-4becb2fd9903.jpg"
+      },
+      "download": "https://proxy.archieven.nl/download/39/03A0A082F0EE5CA7A05613C97877802C",
+      "downloadList": false
+    }
+  ],
+  "pdf": [],
+  "metadata": [
+    {
+      "field": "catalogusnummer",
+      "label": "Catalogusnummer",
+      "value": "62198"
+    },
+    {
+      "field": "beschrijving",
+      "label": "Beschrijving",
+      "value": "Gezicht op de voorgevels van de huizen Lauwersteeg 6-12 (rechts) te Utrecht."
+    },
+    {
+      "field": "vervaardiger",
+      "label": "Vervaardiger",
+      "value": "Gemeentearchief Utrecht, fotograaf"
+    },
+    {
+      "field": "datering_vroegst",
+      "label": "Datering vroegst",
+      "value": "01-01-1974"
+    },
+    {
+      "field": "datering_laatst",
+      "label": "Datering laatst",
+      "value": "31-12-1974"
+    },
+    {
+      "field": "auteursrecht",
+      "label": "Auteursrechtlicentie",
+      "value": "CC BY 4.0"
+    },
+    {
+      "field": "uitleg_auteursrechten",
+      "label": "Uitleg auteursrechten",
+      "value": "U mag: downloaden, delen, kopiëren, publiceren en bewerken, ook met een commercieel doel. Voorwaarde: naamsvermelding van de vervaardiger. Zie ook: <a href=\"https://creativecommons.org/licenses/by/4.0/deed.nl\">CC-BY-4.0 licentie</a>"
+    },
+    {
+      "field": "auteursrechthouder",
+      "label": "Auteursrechthouder",
+      "value": "Het Utrechts Archief"
+    },
+    {
+      "field": "soort_beeldmateriaal",
+      "label": "Soort beeldmateriaal",
+      "value": "Fotografische documenten"
+    },
+    {
+      "field": "materiaalsoort",
+      "label": "Materiaalsoort",
+      "value": "Foto"
+    },
+    {
+      "field": "soort_negatief",
+      "label": "Soort negatief",
+      "value": [
+        "opnamenegatief C 4624",
+        "Digitale reproductie X 26321"
+      ]
+    },
+    {
+      "field": "afmeting",
+      "label": "Afmeting",
+      "value": [
+        "breedte 20 cm",
+        "hoogte 25 cm"
+      ]
+    },
+    {
+      "field": "download_original",
+      "label": "Downloadlink",
+      "value": [
+        "https://proxy.archieven.nl/download/39/03A0A082F0EE5CA7A05613C97877802C"
+      ]
+    },
+    {
+      "field": "termen",
+      "label": "Termen",
+      "value": [
+        "<a href=\"http://vocab.getty.edu/aat/300046300\" target=\"_blank\">foto's</a>"
+      ]
+    },
+    {
+      "field": "acs_keyword_help",
+      "label": "",
+      "value": "<a href=\"/over-automatische-trefwoorden\" class=\"icon-info-1\" target=\"_blank\"></a>"
+    },
+    {
+      "field": "acs_keyword_styled",
+      "label": "Automatische trefwoorden",
+      "value": [
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Venster&quot;'})\">Venster</a>: 95%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Gebouw&quot;'})\">Gebouw</a>: 95%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Hemel&quot;'})\">Hemel</a>: 93%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Zwart&quot;'})\">Zwart</a>: 90%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Zwart en wit&quot;'})\">Zwart en wit</a>: 87%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Stijl&quot;'})\">Stijl</a>: 84%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Weg oppervlak&quot;'})\">Weg oppervlak</a>: 84%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Buurt&quot;'})\">Buurt</a>: 82%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Huis&quot;'})\">Huis</a>: 81%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Woongebied&quot;'})\">Woongebied</a>: 80%"
+      ]
+    },
+    {
+      "field": "is_downloadable",
+      "label": "Downloadbaar",
+      "value": "ja"
+    }
+  ],
+  "geodata": [],
+  "webexpositions": null,
+  "links": {
+    "media": "https://webservices.memorix.nl/mediabank/media/03a0a082-f0ee-5ca7-a056-13c97877802c"
+  },
+  "watermark": false,
+  "iprestricted": false,
+  "handle": "https://hetutrechtsarchief.nl/beeld/03A0A082F0EE5CA7A05613C97877802C"
+}

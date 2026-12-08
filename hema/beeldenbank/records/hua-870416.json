@@ -1,0 +1,149 @@
+{
+  "id": "ff2d72bf-b7bc-a988-e053-8f04000a2274",
+  "entity_uuid": "mediabank",
+  "title": "",
+  "description": "870416, Collage van 5 foto's betreffende oude buurten in Utrecht: de Buurkerk e.o. Linksboven en middenboven een gezicht op het poortje tussen de huizen Steenweg 37 en 39; rechtsboven een gezicht in het Jodenrijtje; links- en rechtsonder gezichten in de Lauwersteeg., Deetman, J.W., fotograaf",
+  "asset": [
+    {
+      "uuid": "40f4a2e9-6b54-1879-18ac-d91293874fb8",
+      "name": "{FF2D72BF-B7BC-A988-E053-8F04000A2274}_0",
+      "mimetype": "image/jp2",
+      "fullname": "40f4a2e9-6b54-1879-18ac-d91293874fb8.jpg",
+      "available_mimetypes": [
+        "image/jp2"
+      ],
+      "dc_title": "",
+      "default_thumb": true,
+      "filename": "aeaafcb9-ccaf-9ece-6266-5f8801ef71b7.jp2",
+      "width": 2953,
+      "height": 2589,
+      "rank": 1,
+      "mediatype": "image",
+      "topview": "https://images.memorix.nl/utr/topviewjson/memorix/40f4a2e9-6b54-1879-18ac-d91293874fb8",
+      "deepzoom": "https://images.memorix.nl/utr/deepzoom/40f4a2e9-6b54-1879-18ac-d91293874fb8.dzi",
+      "thumb": {
+        "small": "https://images.memorix.nl/utr/thumb/350x350crop/40f4a2e9-6b54-1879-18ac-d91293874fb8.jpg",
+        "medium": "https://images.memorix.nl/utr/thumb/350x350/40f4a2e9-6b54-1879-18ac-d91293874fb8.jpg",
+        "fluid": "https://images.memorix.nl/utr/thumb/mediabank-horizontal/40f4a2e9-6b54-1879-18ac-d91293874fb8.jpg",
+        "large": "https://images.memorix.nl/utr/thumb/640x480/40f4a2e9-6b54-1879-18ac-d91293874fb8.jpg",
+        "vertical": "https://images.memorix.nl/utr/thumb/mediabank-vertical/40f4a2e9-6b54-1879-18ac-d91293874fb8.jpg"
+      },
+      "download": "https://proxy.archieven.nl/download/39/FF2D72BFB7BCA988E0538F04000A2274",
+      "downloadList": false
+    }
+  ],
+  "pdf": [],
+  "metadata": [
+    {
+      "field": "catalogusnummer",
+      "label": "Catalogusnummer",
+      "value": "870416"
+    },
+    {
+      "field": "beschrijving",
+      "label": "Beschrijving",
+      "value": "Collage van 5 foto's betreffende oude buurten in Utrecht: de Buurkerk e.o. Linksboven en middenboven een gezicht op het poortje tussen de huizen Steenweg 37 en 39; rechtsboven een gezicht in het Jodenrijtje; links- en rechtsonder gezichten in de Lauwersteeg."
+    },
+    {
+      "field": "vervaardiger",
+      "label": "Vervaardiger",
+      "value": "Deetman, J.W., fotograaf"
+    },
+    {
+      "field": "datering_vroegst",
+      "label": "Datering vroegst",
+      "value": "01-01-1926"
+    },
+    {
+      "field": "datering_laatst",
+      "label": "Datering laatst",
+      "value": "26-02-1926"
+    },
+    {
+      "field": "opmerking",
+      "label": "Opmerking",
+      "value": "De afbeeldingen zijn gepubliceerd in Utrecht in Woord en Beeld, een geïllustreerd familieweekblad voor stad en provincie, jrg. 1 (1925-1926), nr. 48, op pg. 766. De digitale reproductie bevindt zich in de beeldcollectie van het Nederlands Volksbuurtmuseum, toegang 1986, cat.nr. 221. De afbeeldingen maken deel uit van een serie van 7 foto's over het onderwerp."
+    },
+    {
+      "field": "auteursrecht",
+      "label": "Auteursrechtlicentie",
+      "value": "Publiek Domein 1.0"
+    },
+    {
+      "field": "uitleg_auteursrechten",
+      "label": "Uitleg auteursrechten",
+      "value": "U mag: downloaden, delen, kopiëren, publiceren en bewerken, ook met een commercieel doel. Voorwaarde: geen. Zie ook: <a href=\"https://creativecommons.org/publicdomain/mark/1.0/deed.nl\">Publiek Domein</a>"
+    },
+    {
+      "field": "soort_beeldmateriaal",
+      "label": "Soort beeldmateriaal",
+      "value": "Fotografische documenten"
+    },
+    {
+      "field": "materiaalsoort",
+      "label": "Materiaalsoort",
+      "value": "Digitale reproductie"
+    },
+    {
+      "field": "soort_negatief",
+      "label": "Soort negatief",
+      "value": [
+        "Digitale reproductie X 205650"
+      ]
+    },
+    {
+      "field": "deelcollectie",
+      "label": "Deelcollectie",
+      "value": "Volksbuurtmuseum"
+    },
+    {
+      "field": "techniek",
+      "label": "Techniek",
+      "value": [
+        "Koperdiepdruk"
+      ]
+    },
+    {
+      "field": "opschrift",
+      "label": "Opschrift",
+      "value": [
+        "Tekst: LB: Op den Steenweg (<het> Steenweg zeggen hardnekkig de geboren Stichtenaren[)] vindt men dit aardige, oude poortje. Niet bepaald gloednieuw, maar daarom wellicht zooveel te opmerkelijker.<br/>MB: En hier het poortje geopend. Een pittoreske inkijk, die den voorbijganger vaak verrassingen baart.<br/>RB: Het welbekende <Jodenrijd[=t]je>, dat achter de Bakkerstraathuizen van den Oostkant heen loopt. Op gezette tijden wordt het afgesloten, om ongerechtigheden te voorkomen.<br/>LO: De Lauwersteeg loopt van de Oudegracht w.z. naar den Steenweg. Hier zijn vele pakhuizen van winkeliers uit den omtrek.\"<br/>RO: In de Lauwersteeg is nog een zeer oud \"sinister slop\". 't Lijkt wel een der donkerste hoeken van Londen of Parijs. Men schijnt het soms te beschouwen als een goede gelegenheid voor publieke mestvaalt.; Soort: onderschriften"
+      ]
+    },
+    {
+      "field": "titel",
+      "label": "Titel",
+      "value": "\"IN UTRECHT'S OUDE BUURTEN\""
+    },
+    {
+      "field": "uitgever",
+      "label": "Uitgever",
+      "value": "Noord-Nederlandsche Uitgeversmaatschappij"
+    },
+    {
+      "field": "toegang",
+      "label": "Link naar archieftoegang",
+      "value": "<a href=\"https://proxy.archieven.nl/39/CFCE4E02B2D6B33EE0538F04000A52E0\">1986</a>"
+    },
+    {
+      "field": "download_original",
+      "label": "Downloadlink",
+      "value": [
+        "https://proxy.archieven.nl/download/39/FF2D72BFB7BCA988E0538F04000A2274"
+      ]
+    },
+    {
+      "field": "is_downloadable",
+      "label": "Downloadbaar",
+      "value": "ja"
+    }
+  ],
+  "geodata": [],
+  "webexpositions": null,
+  "links": {
+    "media": "https://webservices.memorix.nl/mediabank/media/ff2d72bf-b7bc-a988-e053-8f04000a2274"
+  },
+  "watermark": false,
+  "iprestricted": false,
+  "handle": "https://hetutrechtsarchief.nl/beeld/FF2D72BFB7BCA988E0538F04000A2274"
+}

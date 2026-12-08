@@ -1,0 +1,148 @@
+{
+  "id": "220de531-6c27-5cb2-b231-09f6eeee6b3d",
+  "entity_uuid": "mediabank",
+  "title": "",
+  "description": "819410, Gezicht op de metalen toegangspoort tot een achterom tussen de panden Lauwersteeg 6 (links) - 8 te Utrecht; de toegang leidt naar het achterhuis van het pand Steenweg 49., Goosen, D.C., fotograaf",
+  "asset": [
+    {
+      "uuid": "8701a115-22f2-af7c-fcec-37d974c93772",
+      "name": "{220DE531-6C27-5CB2-B231-09F6EEEE6B3D}_0",
+      "mimetype": "image/jp2",
+      "fullname": "8701a115-22f2-af7c-fcec-37d974c93772.jpg",
+      "available_mimetypes": [
+        "image/jp2"
+      ],
+      "dc_title": "",
+      "default_thumb": true,
+      "filename": "f5b2401c-fb77-d3b5-5e23-058658858064.jp2",
+      "width": 1329,
+      "height": 1772,
+      "rank": 1,
+      "mediatype": "image",
+      "topview": "https://images.memorix.nl/utr/topviewjson/memorix/8701a115-22f2-af7c-fcec-37d974c93772",
+      "deepzoom": "https://images.memorix.nl/utr/deepzoom/8701a115-22f2-af7c-fcec-37d974c93772.dzi",
+      "thumb": {
+        "small": "https://images.memorix.nl/utr/thumb/350x350crop/8701a115-22f2-af7c-fcec-37d974c93772.jpg",
+        "medium": "https://images.memorix.nl/utr/thumb/350x350/8701a115-22f2-af7c-fcec-37d974c93772.jpg",
+        "fluid": "https://images.memorix.nl/utr/thumb/mediabank-horizontal/8701a115-22f2-af7c-fcec-37d974c93772.jpg",
+        "large": "https://images.memorix.nl/utr/thumb/640x480/8701a115-22f2-af7c-fcec-37d974c93772.jpg",
+        "vertical": "https://images.memorix.nl/utr/thumb/mediabank-vertical/8701a115-22f2-af7c-fcec-37d974c93772.jpg"
+      },
+      "download": "https://proxy.archieven.nl/download/39/220DE5316C275CB2B23109F6EEEE6B3D",
+      "downloadList": false
+    }
+  ],
+  "pdf": [],
+  "metadata": [
+    {
+      "field": "catalogusnummer",
+      "label": "Catalogusnummer",
+      "value": "819410"
+    },
+    {
+      "field": "beschrijving",
+      "label": "Beschrijving",
+      "value": "Gezicht op de metalen toegangspoort tot een achterom tussen de panden Lauwersteeg 6 (links) - 8 te Utrecht; de toegang leidt naar het achterhuis van het pand Steenweg 49."
+    },
+    {
+      "field": "vervaardiger",
+      "label": "Vervaardiger",
+      "value": "Goosen, D.C., fotograaf"
+    },
+    {
+      "field": "datering_vroegst",
+      "label": "Datering vroegst",
+      "value": "15-05-2011"
+    },
+    {
+      "field": "datering_laatst",
+      "label": "Datering laatst",
+      "value": "15-05-2011"
+    },
+    {
+      "field": "opmerking",
+      "label": "Opmerking",
+      "value": "De foto maakt deel uit van een door de fotograaf uitgevoerde inventarisatie van Utrechtse stegen, sloppen en hofjes."
+    },
+    {
+      "field": "auteursrecht",
+      "label": "Auteursrechtlicentie",
+      "value": "CC BY 4.0"
+    },
+    {
+      "field": "uitleg_auteursrechten",
+      "label": "Uitleg auteursrechten",
+      "value": "U mag: downloaden, delen, kopiëren, publiceren en bewerken, ook met een commercieel doel. Voorwaarde: naamsvermelding van de vervaardiger. Zie ook: <a href=\"https://creativecommons.org/licenses/by/4.0/deed.nl\">CC-BY-4.0 licentie</a>"
+    },
+    {
+      "field": "auteursrechthouder",
+      "label": "Auteursrechthouder",
+      "value": "Goosen, D.C."
+    },
+    {
+      "field": "soort_beeldmateriaal",
+      "label": "Soort beeldmateriaal",
+      "value": "Fotografische documenten"
+    },
+    {
+      "field": "materiaalsoort",
+      "label": "Materiaalsoort",
+      "value": "Digitale opname"
+    },
+    {
+      "field": "soort_negatief",
+      "label": "Soort negatief",
+      "value": [
+        "Digitale opname X 76913"
+      ]
+    },
+    {
+      "field": "download_original",
+      "label": "Downloadlink",
+      "value": [
+        "https://proxy.archieven.nl/download/39/220DE5316C275CB2B23109F6EEEE6B3D"
+      ]
+    },
+    {
+      "field": "termen",
+      "label": "Termen",
+      "value": [
+        "<a href=\"http://vocab.getty.edu/aat/300215302\" target=\"_blank\">digitale afbeeldingen</a>"
+      ]
+    },
+    {
+      "field": "acs_keyword_help",
+      "label": "",
+      "value": "<a href=\"/over-automatische-trefwoorden\" class=\"icon-info-1\" target=\"_blank\"></a>"
+    },
+    {
+      "field": "acs_keyword_styled",
+      "label": "Automatische trefwoorden",
+      "value": [
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Spaninrichting&quot;'})\">Spaninrichting</a>: 88%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Steen&quot;'})\">Steen</a>: 85%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Deur&quot;'})\">Deur</a>: 84%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Metselwerk&quot;'})\">Metselwerk</a>: 84%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Bouwmateriaal&quot;'})\">Bouwmateriaal</a>: 82%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Gebouw&quot;'})\">Gebouw</a>: 81%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Hout&quot;'})\">Hout</a>: 81%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Samengesteld materiaal&quot;'})\">Samengesteld materiaal</a>: 80%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Gas&quot;'})\">Gas</a>: 78%",
+        "<a href=\"javascript:void(0)\" data-ng-click=\"goToState('root', {'q': '', 'fq[]': 'search_s_acs_keyword_keyword:&quot;Facade&quot;'})\">Facade</a>: 75%"
+      ]
+    },
+    {
+      "field": "is_downloadable",
+      "label": "Downloadbaar",
+      "value": "ja"
+    }
+  ],
+  "geodata": [],
+  "webexpositions": null,
+  "links": {
+    "media": "https://webservices.memorix.nl/mediabank/media/220de531-6c27-5cb2-b231-09f6eeee6b3d"
+  },
+  "watermark": false,
+  "iprestricted": false,
+  "handle": "https://hetutrechtsarchief.nl/beeld/220DE5316C275CB2B23109F6EEEE6B3D"
+}
