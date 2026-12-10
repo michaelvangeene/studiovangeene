@@ -14,7 +14,21 @@
     const box = document.createElement('div');
     const list = document.createElement('div');
     list.className = 'selection';
-    items.forEach(row => list.append(row.querySelector('a').cloneNode(true)));
+    items.forEach(row => {
+      const link = row.querySelector('a').cloneNode(true);
+      const image = document.createElement('img');
+      image.className = 'project-preview';
+      image.alt = '';
+      image.width = 184;
+      image.height = 96;
+      image.loading = 'lazy';
+      image.decoding = 'async';
+      image.referrerPolicy = 'no-referrer';
+      image.onerror = () => image.remove();
+      image.src = row.dataset.preview;
+      link.append(image);
+      list.append(link);
+    });
     box.append(list);
     if (items.length > 1 && items.some(row => map.distance(position,coordinates(row)) > 10)) {
       const zoom = document.createElement('button');

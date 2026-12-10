@@ -17,3 +17,17 @@ dialog{inset:max(14px,env(safe-area-inset-top)) max(14px,env(safe-area-inset-rig
 .ramp{height:9px;border-radius:6px;margin-bottom:10px}
 .years{grid-template-rows:repeat(6,auto);grid-auto-flow:column;font-size:12px;gap:4px 12px}
 .years li{display:flex;gap:7px;align-items:center}.years i{width:12px;height:9px;border-radius:2px}
+
+.selection a {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 7px;
+}
+.project-preview {
+  grid-column: 1 / -1;
+  width: min(184px, 100%);
+  height: 96px;
+  object-fit: contain;
+  background: #101010;
+  border-radius: 5px;
+}
