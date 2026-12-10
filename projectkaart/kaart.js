@@ -49,7 +49,18 @@
       marker.on('click',() => select(items,marker.getLatLng()));
     }
   }
-  document.querySelector('#index').onclick = () => dialog.showModal();
+  const menuButton = document.querySelector('#index');
+  const zoomIn = document.querySelector('#zoom-in');
+  const zoomOut = document.querySelector('#zoom-out');
+  menuButton.onclick = () => {
+    zoomIn.disabled = !map || map.getZoom() >= map.getMaxZoom();
+    zoomOut.disabled = !map || map.getZoom() <= map.getMinZoom();
+    menuButton.setAttribute('aria-expanded','true');
+    dialog.showModal();
+  };
+  dialog.addEventListener('close', () => menuButton.setAttribute('aria-expanded','false'));
+  zoomIn.onclick = () => { dialog.close(); map.zoomIn(); };
+  zoomOut.onclick = () => { dialog.close(); map.zoomOut(); };
   dialog.onclick = event => { if (event.target === dialog) dialog.close(); };
   function update(type) {
     category = type;
@@ -62,14 +73,13 @@
     if (map) { map.closePopup(); render(); fit(visible()); }
   });
   update('all');
-  if (!window.L) { dialog.showModal(); return; }
+  if (!window.L) { document.querySelector('#overview').disabled = true; menuButton.click(); return; }
   map = L.map('map',{minZoom:7,maxZoom:19,zoomControl:false,attributionControl:false}).setView([52.368,4.925],11);
-  L.control.zoom({zoomInTitle:'Inzoomen',zoomOutTitle:'Uitzoomen'}).addTo(map);
   L.tileLayer('https://rtiles.waag.org/services/buildings/tiles/{z}/{x}/{y}.png',{
     maxNativeZoom:15,maxZoom:19,bounds:[[50.70,3.20],[53.60,7.30]],noWrap:true
   }).addTo(map);
   markers = L.layerGroup().addTo(map);
   render();
   map.on('zoomend',render);
-  document.querySelector('#overview').onclick = () => { map.closePopup(); fit(visible()); };
+  document.querySelector('#overview').onclick = () => { dialog.close(); map.closePopup(); fit(visible()); };
 })();
