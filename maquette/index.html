@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="nl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maquette HEMA Utrecht | Studio van Geene</title>
+<meta name="description" content="Verken de uitneembare HEMA tussen de Steenweg en de Oudegracht in een digitale maquette van de Utrechtse binnenstad op schaal 1:300.">
+<link rel="canonical" href="https://studiovangeene.nl/maquette/">
+<meta property="og:image" content="https://studiovangeene.nl/maquette/maquette.webp">
+<link rel="stylesheet" href="/hema/dossier.css">
+<style>
+.wrap{max-width:1280px} .heading,.tools,.cap,.spread{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.heading{margin:clamp(24px,4vw,55px) 0 24px;align-items:end}
+small,.cap,.eyebrow{font:500 12px/1.5 var(--mono);letter-spacing:.02em}
+.eyebrow{color:var(--red);margin:0 0 10px;text-transform:uppercase}
+figure{margin:0}.stage{position:relative;background:#aeaaa5;overflow:hidden}
+.stage img{height:clamp(360px,64vh,760px);object-fit:contain;background:#a5a29f}
+canvas{display:block;width:100%;height:100%;position:absolute;inset:0;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+button{border:1px solid #d6d1cc;background:white;padding:10px 15px;font-size:14px;border-radius:30px}
+button:hover,button[aria-pressed=true],#start{background:var(--red);color:white;border-color:var(--red)}
+#start{padding:13px 22px;font-weight:600}#start:hover{background:#971021}
+.tools{justify-content:start;gap:6px;padding-top:14px}.cap{color:var(--muted);margin:12px 0}
+#credit{position:absolute;z-index:1;bottom:6px;right:8px;font-size:10px;padding:3px 6px;background:#ffffffdf}
+.spread{align-items:start;display:grid;grid-template-columns:1fr 1.15fr;gap:7%}
+p{max-width:53ch}h2{margin-bottom:20px}table{width:100%;border-collapse:collapse;font-size:14px}td,th{text-align:right;border-bottom:1px solid var(--line);padding:9px 0}td:first-child,th:first-child{text-align:left}th{font-weight:500}tfoot{font-weight:700}
+.diagram{background:#f5f3ee;padding:22px}svg{display:block;width:100%}.end{margin:65px 0 24px;border-top:1px solid var(--line);padding-top:16px}
+@media(max-width:740px){.spread{grid-template-columns:1fr;gap:24px}.stage img{height:auto}.stage.active{height:52svh}.stage.active img{visibility:hidden}.heading{gap:16px}.cap{gap:5px}button{padding:9px 12px}.diagram{padding:12px}h1{font-size:clamp(35px,8vw,48px)}}
+</style></head>
+<body><a class="skip" href="#model">Naar het model</a>
+<main class="wrap">
+<div class="topbar"><a class="brand" href="/">Studio van Geene</a><a href="/hema/">← HEMA Utrecht</a></div>
+<header class="heading"><div><p class="eyebrow">Alley Up! &nbsp; / &nbsp; Utrecht &nbsp; / &nbsp; 1:300</p><h1>Maquette HEMA</h1></div>
+<button id="start" hidden>Verken in 3D ↗</button></header>
+<figure id="model">
+<div class="stage"><img src="maquette.webp" alt="Maquette van de binnenstad met in rood het warenhuis tussen de Steenweg en de Oudegracht.">
+<a hidden id="credit" href="https://docs.3dbag.nl/nl/copyright/">© 3DBAG door tudelft3d en 3DGI</a></div>
+<div class="tools" hidden><button id="take" aria-pressed="false">HEMA uitnemen</button><button id="split" aria-pressed="false">Platen uit elkaar</button><button id="topview">Bovenaanzicht</button><button id="minus" aria-label="Uitzoomen">−</button><button id="plus" aria-label="Inzoomen">+</button><button id="reset">Herstel</button></div>
+<figcaption class="cap"><span id="status" role="status">01 &nbsp; Steenweg — Oudegracht</span><span>480 × 720 mm &nbsp; / &nbsp; 144 × 216 m</span></figcaption></figure>
+<section class="spread"><div><p class="eyebrow">01 &nbsp; / &nbsp; Het bouwblok</p><h2>Wat blijft er over als de HEMA verdwijnt?</h2>
+<p>Aan de Steenweg en de Oudegracht heeft de HEMA een voordeur. Langs de zijkanten van het warenhuis liggen het Jodenrijtje en de Lauwersteeg. Hoeveel ruimte krijgen die stegen als de zijgevels veranderen?</p>
+<p>De twee rode delen zijn uitneembaar. Zo kunnen verschillende ontwerpen voor het warenhuis in hetzelfde stuk binnenstad worden vergeleken. Rond elke gevel blijft minstens 50 meter stad zichtbaar.</p>
+<a href="/hema/ontwerpvoorstel/">Bekijk het ontwerpvoorstel ↗</a></div>
+<div><p class="eyebrow">Printplan &nbsp; / &nbsp; Bambu Lab A1</p>
+<table><thead><tr><th>Plaat</th><th>Printtijd</th><th>PLA</th></tr></thead>
+<tbody><tr><td>A1 · noordwest</td><td>14 u 55</td><td>440 g</td></tr><tr><td>B1 · noordoost</td><td>12 u 48</td><td>390 g</td></tr><tr><td>A2 · west</td><td>16 u 47</td><td>452 g</td></tr><tr><td>B2 · oost</td><td>15 u 15</td><td>498 g</td></tr><tr><td>A3 · zuidwest</td><td>14 u 23</td><td>401 g</td></tr><tr><td>B3 · zuidoost</td><td>15 u 16</td><td>441 g</td></tr><tr><td>HEMA · twee delen</td><td>5 u 51</td><td>214 g</td></tr></tbody>
+<tfoot><tr><td>Totaal</td><td>ca. 95 u 19</td><td>2,84 kg</td></tr></tfoot></table>
+<p class="cap">Raming voor zes platen van 240 × 240 mm met vlakke bodem en één print met beide delen van de HEMA.</p></div></section>
+<section class="spread"><div><p class="eyebrow">02 &nbsp; / &nbsp; Materiaalstudie</p><h2>Onder de straat</h2><p>In het digitale model is het maaiveld vlak. Een volgende variant krijgt een houten onderplaat met ruimte voor de werfkelders. De straat rust op ribben, zodat de ruimte eronder hol kan blijven.</p><p>Een uitneembare strook straat kan de gewelven zichtbaar maken. De getekende peilen en keldervorm zijn voorlopig. De precieze situatie bij het warenhuis moet nog worden ingemeten.</p></div>
+<figure><div class="diagram"><svg viewBox="0 0 480 252" role="img" aria-label="Schematische doorsnede met een kelderboog onder de straat en twee afstappen naar werf en water">
+<path fill="#d5b68f" d="M10 212H470V239H10zM10 92H294V115H10zM10 115H28V212H10zM40 195H370V212H40z"/>
+<path fill="#c11e2a" d="M64 115H270V195H248V182C248 112 86 112 86 182V195H64Z"/>
+<path fill="#273f46" d="M370 207H470V212H370z"/>
+<g fill="#222" font-family="Arial,sans-serif" font-size="16"><text x="10" y="80">Straat</text><text x="118" y="179">Werfkelder</text><text x="304" y="183">Werf</text><text x="395" y="192">Gracht</text><text x="335" y="70">ca. 12 mm</text></g>
+<path d="M295 92H444M428 92V207M421 207H441" fill="none" stroke="#777" stroke-dasharray="4 4" opacity=".6"/></svg></div>
+<figcaption class="cap">Principe van de houten onderplaat · niet op schaal</figcaption></figure></section>
+<div class="cap end"><span>Model bewerkt en opgedeeld voor 3D-print · <a href="https://docs.3dbag.nl/nl/copyright/">© 3DBAG door tudelft3d en 3DGI</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span><a href="#model">Naar boven ↑</a></div>
+</main><script type="module" src="viewer.js"></script></body></html>
