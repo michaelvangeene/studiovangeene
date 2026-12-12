@@ -207,22 +207,20 @@
 
     .studio-brand {font-family:'GiphursBlack',Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase}
     .studio-email {margin:0;font:12px/1.8 'GiphursMedium',Arial,sans-serif}
-    .portfolio-intro {
-      width:92%; margin:0 auto 34px; display:grid;
-      grid-template-columns:1fr auto 1fr; align-items:center; gap:8px 16px;
-    }
-    .studio-mark {justify-self:start}
-    .studio-mark img {display:block;width:clamp(44px,5vw,64px);height:auto}
-    .studio-name {font:clamp(32px,4vw,60px)/1.1 'GiphursMedium',Arial,sans-serif;letter-spacing:-.04em}
+    main {padding-top:clamp(20px,4svh,54px)}
+    .portfolio-intro {width:min(850px,94%);margin:0 auto 34px;text-align:center}
+    .studio-name {display:block;font:22px/24px 'GiphursMedium',Arial,sans-serif}
+    /* Transparent margins around the 44 × 39 mark in the 64 × 64 animation. */
+    .studio-mark {display:block;width:140px;height:86px;margin:6px auto 12px;overflow:hidden}
+    .studio-mark img {display:block;width:100%;height:auto;transform:translateY(-21.875%)}
     .portfolio-intro h1 {
-      margin:0; justify-self:end; text-align:left; max-width:22ch; text-wrap:balance;
-      font:13px/1.35 'GiphursMedium',Arial,sans-serif; letter-spacing:0; text-transform:none;
+      margin:0 auto;max-width:392px;text-wrap:balance;
+      font:clamp(12px,3.8vw,16px)/1.4 'GiphursMedium',Arial,sans-serif;
+      letter-spacing:0;text-transform:none;
     }
-    .portfolio-intro .intro-actions {grid-column:1/-1;gap:4px 24px}
-    @media(max-width:650px) {
-      .portfolio-intro {grid-template-columns:1fr auto 1fr;gap:8px;margin-bottom:22px}
-      .portfolio-intro h1 {grid-column:1/-1;justify-self:center;max-width:none;text-align:center;font-size:12px}
-      .portfolio-intro .intro-actions {gap:0 14px}
+    @media(max-width:480px) {
+      .portfolio-intro {margin-bottom:22px}
+      .portfolio-intro .intro-actions {gap:0 12px;font-size:clamp(10px,2.85vw,12px)}
     }
     .portfolio-intro p {margin:0 auto 14px;max-width:65ch;color:#aaa;font:13px/1.7 Arial,sans-serif}
     .portfolio-intro nav {display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;font:12px/1.6 Arial,sans-serif;color:#ccc}
@@ -2183,9 +2181,11 @@
 
   <main>
 <header class="portfolio-intro">
-  <picture class="studio-mark"><source media="(prefers-reduced-motion: reduce)" srcset="/favicon-dark.ico"><img src="/favicon-dark.gif" width="64" height="64" alt="Studio van Geene"></picture>
   <span class="studio-name">vangeene</span>
-  <h1>Bouwkundig ontwerp &amp; tekenwerk vanuit Utrecht</h1><div class="intro-actions"><details class="studio-services"><summary>Diensten &amp; werkwijze</summary><div><p>Van een nieuwe indeling tot tekeningen voor de aannemer. Studio van Geene werkt aan verbouwingen, dakopbouwen en interieurs in Utrecht, Amsterdam en omgeving.</p><nav aria-label="Diensten"><a href="/bouwkundig-tekenaar-utrecht/">Verbouwen &amp; uitbreiden</a><a href="/vergunningtekeningen/">Vergunningtekeningen</a><a href="/dakopbouw/">Dakopbouw</a><a href="/interieurontwerp/">Interieur &amp; horeca</a><a href="/tekenaar/">BIM &amp; technisch tekenwerk</a></nav><p class="service-note">Direct contact met Michael. Werkzaamheden, prijs en planning vooraf afgesproken.</p></div></details><a class="project-start" href="/projectkaart/">Projectkaart ↗</a><a class="project-start" href="/project-bespreken/">Bespreek je project ↗</a></div></header>
+  <picture class="studio-mark"><source media="(prefers-reduced-motion: reduce)" srcset="/favicon-dark.ico"><img src="/favicon-dark.gif" width="64" height="64" alt="Studio van Geene"></picture>
+  <div class="intro-actions"><details class="studio-services"><summary>Diensten &amp; werkwijze</summary><div><p>Van een nieuwe indeling tot tekeningen voor de aannemer. Studio van Geene werkt aan verbouwingen, dakopbouwen en interieurs in Utrecht, Amsterdam en omgeving.</p><nav aria-label="Diensten"><a href="/bouwkundig-tekenaar-utrecht/">Verbouwen &amp; uitbreiden</a><a href="/vergunningtekeningen/">Vergunningtekeningen</a><a href="/dakopbouw/">Dakopbouw</a><a href="/interieurontwerp/">Interieur &amp; horeca</a><a href="/tekenaar/">BIM &amp; technisch tekenwerk</a></nav><p class="service-note">Direct contact met Michael. Werkzaamheden, prijs en planning vooraf afgesproken.</p></div></details><a class="project-start" href="/projectkaart/">Projectkaart ↗</a><a class="project-start" href="/project-bespreken/">Bespreek je project ↗</a></div>
+  <h1>Bouwkundig ontwerp &amp; tekenwerk vanuit Utrecht</h1>
+</header>
     <section class="project-gallery" aria-label="Werk van Studio van Geene en projecten waaraan Michael werkte bij KRFT en INBO">
       <div class="project-track" tabindex="0" aria-label="Projectbeelden, swipe, scroll met het muiswiel of gebruik de pijlen">
         <!-- Gerealiseerde projecten waaraan Michael werkte bij KRFT en INBO. -->
