@@ -313,6 +313,25 @@
     "inventoryId": "007"
   },
   {
+    "slug": "zwanenbloemlaan-202",
+    "title": "Zwanenbloemlaan 202",
+    "kind": "Woninguitbreiding",
+    "image": "images/zwanenbloemlaan-202-avond.webp",
+    "batch": "01",
+    "artwork": "render",
+    "background": "full-image",
+    "description": "Woninguitbreiding aan de Zwanenbloemlaan in Amsterdam, uitgewerkt in bouwkundige tekeningen en een ruimtelijke visualisatie. Ook de werktekeningen voor de aannemer zijn voorbereid.",
+    "tags": [
+      "Woninguitbreiding",
+      "Bouwkundige tekeningen",
+      "Architectuurvisualisatie",
+      "Amsterdam",
+      "Werktekeningen voor aannemer"
+    ],
+    "inventoryId": "012",
+    "alt": "Avondbeeld van Zwanenbloemlaan 202 met verlichte ramen en een voorbijganger in de regen"
+  },
+  {
     "slug": "zwanenbloemlaan-204-206",
     "title": "Zwanenbloemlaan 204–206",
     "kind": "Dakuitbreiding",
@@ -329,6 +348,64 @@
       "Werktekeningen voor aannemer"
     ],
     "inventoryId": "008"
+  },
+  {
+    "slug": "zwanenbloemlaan-208",
+    "title": "Zwanenbloemlaan 208, Amsterdam",
+    "kind": "Woningverbouwing",
+    "batch": "remaining",
+    "description": "Werkzaamheden: BIM, details, Bouwbesluit en render.",
+    "tags": [
+      "Woningverbouwing",
+      "BIM-modellering",
+      "Bouwkundige detaillering",
+      "Architectuurvisualisatie",
+      "Amsterdam"
+    ],
+    "inventoryId": "057",
+    "collaboration": "JVAI",
+    "image": "images/zwanenbloemlaan-208-vrij.webp",
+    "artwork": "render",
+    "background": "transparent"
+  },
+  {
+    "slug": "zwanenbloemlaan-212",
+    "title": "Zwanenbloemlaan 212, Amsterdam",
+    "kind": "Woningverbouwing",
+    "batch": "remaining",
+    "description": "Werkzaamheden: BIM, vergunningtekeningen en render.",
+    "tags": [
+      "Woningverbouwing",
+      "BIM-modellering",
+      "Omgevingsvergunning",
+      "Architectuurvisualisatie",
+      "Amsterdam"
+    ],
+    "inventoryId": "018",
+    "collaboration": "JVAI",
+    "image": "images/zwanenbloemlaan-212.webp",
+    "artwork": "render",
+    "background": "full-image"
+  },
+  {
+    "slug": "zwanenbloemlaan-232",
+    "title": "Zwanenbloemlaan 232, Amsterdam",
+    "kind": "Woningverbouwing",
+    "batch": "remaining",
+    "description": "Werkzaamheden: BIM, details, Bouwbesluit en render.",
+    "tags": [
+      "Woningverbouwing",
+      "BIM-modellering",
+      "Bouwkundige detaillering",
+      "Architectuurvisualisatie",
+      "Amsterdam"
+    ],
+    "inventoryId": "039",
+    "collaboration": "JVAI",
+    "image": "images/zwanenbloemlaan-232-lijnwerk.webp",
+    "artwork": "line",
+    "background": "transparent-filter",
+    "alt": "Voor- en achtergevel van Zwanenbloemlaan 232 in Amsterdam"
   },
   {
     "slug": "rochussenstraat",
@@ -363,25 +440,6 @@
       "Bouwkundige detaillering"
     ],
     "inventoryId": "009"
-  },
-  {
-    "slug": "zwanenbloemlaan-202",
-    "title": "Zwanenbloemlaan 202",
-    "kind": "Woninguitbreiding",
-    "image": "images/zwanenbloemlaan-202-avond.webp",
-    "batch": "01",
-    "artwork": "render",
-    "background": "full-image",
-    "description": "Woninguitbreiding aan de Zwanenbloemlaan in Amsterdam, uitgewerkt in bouwkundige tekeningen en een ruimtelijke visualisatie. Ook de werktekeningen voor de aannemer zijn voorbereid.",
-    "tags": [
-      "Woninguitbreiding",
-      "Bouwkundige tekeningen",
-      "Architectuurvisualisatie",
-      "Amsterdam",
-      "Werktekeningen voor aannemer"
-    ],
-    "inventoryId": "012",
-    "alt": "Avondbeeld van Zwanenbloemlaan 202 met verlichte ramen en een voorbijganger in de regen"
   },
   {
     "slug": "paltzerweg-64",
@@ -665,25 +723,6 @@
     "alt": "Bouwkundige tekening van Lijnbaan 63, Rotterdam"
   },
   {
-    "slug": "zwanenbloemlaan-212",
-    "title": "Zwanenbloemlaan 212, Amsterdam",
-    "kind": "Woningverbouwing",
-    "batch": "remaining",
-    "description": "Werkzaamheden: BIM, vergunningtekeningen en render.",
-    "tags": [
-      "Woningverbouwing",
-      "BIM-modellering",
-      "Omgevingsvergunning",
-      "Architectuurvisualisatie",
-      "Amsterdam"
-    ],
-    "inventoryId": "018",
-    "collaboration": "JVAI",
-    "image": "images/zwanenbloemlaan-212.webp",
-    "artwork": "render",
-    "background": "full-image"
-  },
-  {
     "slug": "vrolikstraat-401d",
     "title": "Vrolikstraat 401D, Amsterdam",
     "kind": "Woningverbouwing",
@@ -795,26 +834,6 @@
     "width": 1600,
     "height": 1000,
     "alt": "Bouwkundige tekening van Swadenburgerdam 18–26"
-  },
-  {
-    "slug": "zwanenbloemlaan-232",
-    "title": "Zwanenbloemlaan 232, Amsterdam",
-    "kind": "Woningverbouwing",
-    "batch": "remaining",
-    "description": "Werkzaamheden: BIM, details, Bouwbesluit en render.",
-    "tags": [
-      "Woningverbouwing",
-      "BIM-modellering",
-      "Bouwkundige detaillering",
-      "Architectuurvisualisatie",
-      "Amsterdam"
-    ],
-    "inventoryId": "039",
-    "collaboration": "JVAI",
-    "image": "images/zwanenbloemlaan-232-lijnwerk.webp",
-    "artwork": "line",
-    "background": "transparent-filter",
-    "alt": "Voor- en achtergevel van Zwanenbloemlaan 232 in Amsterdam"
   },
   {
     "slug": "ruyschstraat-343a",
@@ -1097,25 +1116,6 @@
     "inventoryId": "056",
     "collaboration": "JVAI",
     "image": "images/blauwpijpstraat-33.webp",
-    "artwork": "render",
-    "background": "full-image"
-  },
-  {
-    "slug": "zwanenbloemlaan-208",
-    "title": "Zwanenbloemlaan 208, Amsterdam",
-    "kind": "Woningverbouwing",
-    "batch": "remaining",
-    "description": "Werkzaamheden: BIM, details, Bouwbesluit en render.",
-    "tags": [
-      "Woningverbouwing",
-      "BIM-modellering",
-      "Bouwkundige detaillering",
-      "Architectuurvisualisatie",
-      "Amsterdam"
-    ],
-    "inventoryId": "057",
-    "collaboration": "JVAI",
-    "image": "images/zwanenbloemlaan-208.webp",
     "artwork": "render",
     "background": "full-image"
   },
