@@ -334,17 +334,18 @@
     "slug": "rochussenstraat",
     "title": "Rochussenstraat",
     "kind": "Bouwkundige uitwerking",
-    "image": "images/rochussenstraat.webp",
+    "image": "images/rochussenstraat-3d.svg",
     "batch": "01",
-    "artwork": "line",
-    "background": "transparent-filter",
+    "artwork": "render",
+    "background": "transparent",
     "description": "Bouwkundige uitwerking voor Rochussenstraat, vastgelegd in een set technische tekeningen.",
     "tags": [
       "Bouwkundige uitwerking",
       "Technische tekeningen",
       "Bestaande bouw"
     ],
-    "inventoryId": "011"
+    "inventoryId": "011",
+    "alt": "Isometrie van de kap met dakkapel en twee dakramen aan de Rochussenstraat"
   },
   {
     "slug": "meentweg-43",
@@ -367,10 +368,10 @@
     "slug": "zwanenbloemlaan-202",
     "title": "Zwanenbloemlaan 202",
     "kind": "Woninguitbreiding",
-    "image": "images/zwanenbloemlaan-202-cutout.svg",
+    "image": "images/zwanenbloemlaan-202-avond.webp",
     "batch": "01",
     "artwork": "render",
-    "background": "transparent",
+    "background": "full-image",
     "description": "Woninguitbreiding aan de Zwanenbloemlaan in Amsterdam, uitgewerkt in bouwkundige tekeningen en een ruimtelijke visualisatie. Ook de werktekeningen voor de aannemer zijn voorbereid.",
     "tags": [
       "Woninguitbreiding",
@@ -379,7 +380,8 @@
       "Amsterdam",
       "Werktekeningen voor aannemer"
     ],
-    "inventoryId": "012"
+    "inventoryId": "012",
+    "alt": "Avondbeeld van Zwanenbloemlaan 202 met verlichte ramen en een voorbijganger in de regen"
   },
   {
     "slug": "paltzerweg-64",
@@ -425,7 +427,7 @@
     "slug": "hogeweg-28-3",
     "title": "Hogeweg 28-3, Amsterdam",
     "kind": "Dakuitbreiding",
-    "image": "images/hogeweg-28-3.webp",
+    "image": "images/hogeweg-28-3-omgeving.webp",
     "batch": "02",
     "artwork": "render",
     "background": "full-image",
@@ -438,7 +440,8 @@
       "Amsterdam",
       "Werktekeningen voor aannemer"
     ],
-    "inventoryId": "038"
+    "inventoryId": "038",
+    "alt": "Opengewerkte dakuitbreiding met slaapkamer en dakterrassen aan de Hogeweg 28-3 in Amsterdam"
   },
   {
     "slug": "smedemanplein-15",
@@ -681,23 +684,6 @@
     "background": "full-image"
   },
   {
-    "slug": "delfgaauwstraat-51-a-b-c",
-    "title": "Delfgaauwstraat 51 A/B/C",
-    "kind": "Woning / verkooptekeningen",
-    "batch": "remaining",
-    "description": "Werkzaamheden: Tekeningen, modellen en Funda-plattegronden.",
-    "tags": [
-      "Woning  /  verkooptekeningen"
-    ],
-    "inventoryId": "022",
-    "image": "images/delfgaauwstraat-51-a-b-c.webp",
-    "artwork": "line",
-    "background": "transparent-filter",
-    "width": 1600,
-    "height": 1000,
-    "alt": "Bouwkundige tekening van Delfgaauwstraat 51 A/B/C"
-  },
-  {
     "slug": "vrolikstraat-401d",
     "title": "Vrolikstraat 401D, Amsterdam",
     "kind": "Woningverbouwing",
@@ -715,6 +701,24 @@
     "image": "images/vrolikstraat-401d.webp",
     "artwork": "render",
     "background": "full-image"
+  },
+  {
+    "slug": "delfgaauwstraat-51-a-b-c",
+    "title": "Delfgaauwstraat 51 A/B/C",
+    "kind": "Splitsing / inmeten",
+    "batch": "remaining",
+    "description": "Werkzaamheden: Splitsingstekening met de gebruiksoppervlakte per woning en per bouwlaag.",
+    "tags": [
+      "Splitsing  /  inmeten",
+      "Splitsingstekening"
+    ],
+    "inventoryId": "022",
+    "image": "images/delfgaauwstraat-51-a-b-c.webp",
+    "artwork": "line",
+    "background": "transparent-filter",
+    "width": 1600,
+    "height": 1000,
+    "alt": "Splitsingstekening van Delfgaauwstraat 51 A/B/C"
   },
   {
     "slug": "moerkerkestraat-43-a01-b01-b02",
@@ -767,12 +771,12 @@
       "BIM-modellering"
     ],
     "inventoryId": "031",
-    "image": "images/smederij-schetsontwerp.webp",
-    "artwork": "line",
-    "background": "transparent-filter",
+    "image": "images/smederij-schetsontwerp-3d.svg",
+    "artwork": "render",
+    "background": "transparent",
     "width": 1600,
     "height": 1000,
-    "alt": "Bouwkundige tekening van Smederij – schetsontwerp"
+    "alt": "Ruimtelijke schets van de bestaande smederij en ontwerpoptie 2, met opengewerkte gevels en een gestippelde daklijn"
   },
   {
     "slug": "swadenburgerdam-1826",
@@ -807,9 +811,10 @@
     ],
     "inventoryId": "039",
     "collaboration": "JVAI",
-    "image": "images/zwanenbloemlaan-232.webp",
+    "image": "images/zwanenbloemlaan-232-lijnwerk.webp",
     "artwork": "line",
-    "background": "transparent-filter"
+    "background": "transparent-filter",
+    "alt": "Voor- en achtergevel van Zwanenbloemlaan 232 in Amsterdam"
   },
   {
     "slug": "ruyschstraat-343a",
@@ -824,9 +829,10 @@
       "Werktekeningen voor aannemer"
     ],
     "inventoryId": "042",
-    "image": "images/ruyschstraat-343a.webp",
-    "artwork": "line",
-    "background": "transparent-filter"
+    "image": "images/ruyschstraat-343a-lijnwerk.svg",
+    "artwork": "render",
+    "background": "transparent",
+    "alt": "Houtskelet van de dakopbouw aan de Ruyschstraat 343a, gezien vanaf de voor- en achtergevel"
   },
   {
     "slug": "derde-oosterparkstraat-198d",
@@ -841,9 +847,10 @@
       "Werktekeningen voor aannemer"
     ],
     "inventoryId": "043",
-    "image": "images/derde-oosterparkstraat-198d.webp",
-    "artwork": "line",
-    "background": "transparent-filter"
+    "image": "images/derde-oosterparkstraat-198d-lijnwerk.svg",
+    "artwork": "render",
+    "background": "transparent",
+    "alt": "Houtskelet van de dakopbouw aan de Derde Oosterparkstraat 198D, gezien vanaf de voor- en achtergevel"
   },
   {
     "slug": "koopvaardersplantsoen-87",
@@ -902,9 +909,10 @@
       "Werktekeningen voor aannemer"
     ],
     "inventoryId": "046",
-    "image": "images/nuovaweg-2.webp",
+    "image": "images/nuovaweg-2-lijnwerk.webp",
     "artwork": "line",
-    "background": "transparent-filter"
+    "background": "transparent-filter",
+    "alt": "Houtskelet van de aanbouwen, opbouw en dakkapellen aan de Nuovaweg 2"
   },
   {
     "slug": "fritz-dietrich-kahlenbergstraat-11b",
@@ -941,12 +949,12 @@
       "Werktekeningen voor aannemer"
     ],
     "inventoryId": "048",
-    "image": "images/rijksstraatweg-hsb-cutout.svg",
+    "image": "images/rijksstraatweg-hsb-lijnwerk.svg",
     "artwork": "render",
     "background": "transparent",
     "width": 1600,
-    "height": 661,
-    "alt": "Visualisatie van Rijksstraatweg – HSB-aanbouw en tuinhuis, Duivendrecht"
+    "height": 1000,
+    "alt": "Houten draagconstructie van de aanbouw en het tuinhuis aan de Rijksstraatweg in Duivendrecht"
   },
   {
     "slug": "willem-walravenhove-66",
@@ -1291,10 +1299,11 @@
     ],
     "inventoryId": "067",
     "collaboration": "BMA Ontwerpers",
-    "image": "images/marsjes-18.webp",
+    "image": "images/marsjes-18-lijnwerk.webp",
     "artwork": "line",
     "background": "transparent-filter",
-    "imageCredit": "Ontwerp © Peter Bergboer · BMA Ontwerpers"
+    "imageCredit": "Ontwerp © Peter Bergboer · BMA Ontwerpers",
+    "alt": "Lengte- en dwarsdoorsnede van de bestaande bebouwing aan Marsjes 18 in Hellendoorn"
   },
   {
     "slug": "cuneralaan-34",
@@ -1330,10 +1339,11 @@
     ],
     "inventoryId": "069",
     "collaboration": "BMA Ontwerpers",
-    "image": "images/debussystraat-39.webp",
+    "image": "images/debussystraat-39-lijnwerk.webp",
     "artwork": "line",
     "background": "transparent-filter",
-    "imageCredit": "Ontwerp © Peter Bergboer · BMA Ontwerpers"
+    "imageCredit": "Ontwerp © Peter Bergboer · BMA Ontwerpers",
+    "alt": "Voor-, achter- en zijgevel van de nieuwe situatie aan de Debussystraat 39 in Amersfoort"
   },
   {
     "slug": "hobbemastraat-27",
@@ -1349,10 +1359,11 @@
     ],
     "inventoryId": "070",
     "collaboration": "BMA Ontwerpers",
-    "image": "images/hobbemastraat-27.webp",
+    "image": "images/hobbemastraat-27-lijnwerk.webp",
     "artwork": "line",
     "background": "transparent-filter",
-    "imageCredit": "Ontwerp © Peter Bergboer · BMA Ontwerpers"
+    "imageCredit": "Ontwerp © Peter Bergboer · BMA Ontwerpers",
+    "alt": "Vier gevelaanzichten van de nieuwe situatie aan de Hobbemastraat 27 in Amersfoort"
   },
   {
     "slug": "vd-dordrecht",

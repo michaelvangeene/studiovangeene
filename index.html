@@ -157,14 +157,11 @@
     .gallery-enhanced .project-slide:not(.is-active)[data-artwork="line"] .project-image img {
       filter: url(#line-art) blur(calc(var(--halftone-size) * .12));
     }
-    .project-slide[data-line-style="outline"] .project-image img {
-      filter: url(#line-art-outline);
-      clip-path: inset(4.5% 0);
+    .project-slide[data-project="hobbemastraat-27"] .project-image img {
+      filter: invert(1) contrast(1.04) brightness(1.25);
     }
-    .project-slide[data-project="rijksstraatweg-hsb"] .project-image img { clip-path: none; }
-    .gallery-enhanced .project-slide:not(.is-active)[data-line-style="outline"] .project-image img {
-      filter: url(#line-art-outline) blur(calc(var(--halftone-size) * .12));
-    }
+    .project-slide[data-project="hogeweg-28-3"] .project-image img,
+    .project-slide[data-project="zwanenbloemlaan-202"] .project-image img { object-fit: contain; }
 
 
     .project-slide .project-title { margin: 0 0 5px; color: #fff; font: 14px/1.5 'GiphursMedium', Arial, sans-serif; letter-spacing: .02em; }
@@ -718,7 +715,7 @@
             "@type": "Person",
             "name": "Michael van Geene"
           },
-          "image": "https://studiovangeene.nl/images/rochussenstraat.webp"
+          "image": "https://studiovangeene.nl/images/rochussenstraat-3d.svg"
         }
       },
       {
@@ -765,7 +762,7 @@
             "@type": "Person",
             "name": "Michael van Geene"
           },
-          "image": "https://studiovangeene.nl/images/zwanenbloemlaan-202-cutout.svg"
+          "image": "https://studiovangeene.nl/images/zwanenbloemlaan-202-avond.webp"
         }
       },
       {
@@ -837,7 +834,7 @@
             "@type": "Person",
             "name": "Michael van Geene"
           },
-          "image": "https://studiovangeene.nl/images/hogeweg-28-3.webp"
+          "image": "https://studiovangeene.nl/images/hogeweg-28-3-omgeving.webp"
         }
       },
       {
@@ -1147,26 +1144,6 @@
         "position": 35,
         "item": {
           "@type": "CreativeWork",
-          "@id": "https://studiovangeene.nl/#project-delfgaauwstraat-51-a-b-c",
-          "url": "https://studiovangeene.nl/#project-delfgaauwstraat-51-a-b-c",
-          "name": "Delfgaauwstraat 51 A/B/C",
-          "description": "Werkzaamheden: Tekeningen, modellen en Funda-plattegronden.",
-          "keywords": [
-            "Woning  /  verkooptekeningen"
-          ],
-          "inLanguage": "nl-NL",
-          "contributor": {
-            "@type": "Person",
-            "name": "Michael van Geene"
-          },
-          "image": "https://studiovangeene.nl/images/delfgaauwstraat-51-a-b-c.webp"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 36,
-        "item": {
-          "@type": "CreativeWork",
           "@id": "https://studiovangeene.nl/#project-vrolikstraat-401d",
           "url": "https://studiovangeene.nl/#project-vrolikstraat-401d",
           "name": "Vrolikstraat 401D, Amsterdam",
@@ -1184,6 +1161,27 @@
             "name": "Michael van Geene"
           },
           "image": "https://studiovangeene.nl/images/vrolikstraat-401d.webp"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 36,
+        "item": {
+          "@type": "CreativeWork",
+          "@id": "https://studiovangeene.nl/#project-delfgaauwstraat-51-a-b-c",
+          "url": "https://studiovangeene.nl/#project-delfgaauwstraat-51-a-b-c",
+          "name": "Delfgaauwstraat 51 A/B/C",
+          "description": "Werkzaamheden: Splitsingstekening met de gebruiksoppervlakte per woning en per bouwlaag.",
+          "keywords": [
+            "Splitsing  /  inmeten",
+            "Splitsingstekening"
+          ],
+          "inLanguage": "nl-NL",
+          "contributor": {
+            "@type": "Person",
+            "name": "Michael van Geene"
+          },
+          "image": "https://studiovangeene.nl/images/delfgaauwstraat-51-a-b-c.webp"
         }
       },
       {
@@ -1250,7 +1248,7 @@
             "@type": "Person",
             "name": "Michael van Geene"
           },
-          "image": "https://studiovangeene.nl/images/smederij-schetsontwerp.webp"
+          "image": "https://studiovangeene.nl/images/smederij-schetsontwerp-3d.svg"
         }
       },
       {
@@ -1318,7 +1316,7 @@
             "@type": "Person",
             "name": "Michael van Geene"
           },
-          "image": "https://studiovangeene.nl/images/zwanenbloemlaan-232.webp"
+          "image": "https://studiovangeene.nl/images/zwanenbloemlaan-232-lijnwerk.webp"
         }
       },
       {
@@ -1341,7 +1339,7 @@
             "@type": "Person",
             "name": "Michael van Geene"
           },
-          "image": "https://studiovangeene.nl/images/ruyschstraat-343a.webp"
+          "image": "https://studiovangeene.nl/images/ruyschstraat-343a-lijnwerk.svg"
         }
       },
       {
@@ -1364,7 +1362,7 @@
             "@type": "Person",
             "name": "Michael van Geene"
           },
-          "image": "https://studiovangeene.nl/images/derde-oosterparkstraat-198d.webp"
+          "image": "https://studiovangeene.nl/images/derde-oosterparkstraat-198d-lijnwerk.svg"
         }
       },
       {
@@ -1437,7 +1435,7 @@
             "@type": "Person",
             "name": "Michael van Geene"
           },
-          "image": "https://studiovangeene.nl/images/nuovaweg-2.webp"
+          "image": "https://studiovangeene.nl/images/nuovaweg-2-lijnwerk.webp"
         }
       },
       {
@@ -1484,7 +1482,7 @@
             "@type": "Person",
             "name": "Michael van Geene"
           },
-          "image": "https://studiovangeene.nl/images/rijksstraatweg-hsb-cutout.svg"
+          "image": "https://studiovangeene.nl/images/rijksstraatweg-hsb-lijnwerk.svg"
         }
       },
       {
@@ -1899,7 +1897,7 @@
             "@type": "Person",
             "name": "Michael van Geene"
           },
-          "image": "https://studiovangeene.nl/images/marsjes-18.webp"
+          "image": "https://studiovangeene.nl/images/marsjes-18-lijnwerk.webp"
         }
       },
       {
@@ -1946,7 +1944,7 @@
             "@type": "Person",
             "name": "Michael van Geene"
           },
-          "image": "https://studiovangeene.nl/images/debussystraat-39.webp"
+          "image": "https://studiovangeene.nl/images/debussystraat-39-lijnwerk.webp"
         }
       },
       {
@@ -1969,7 +1967,7 @@
             "@type": "Person",
             "name": "Michael van Geene"
           },
-          "image": "https://studiovangeene.nl/images/hobbemastraat-27.webp"
+          "image": "https://studiovangeene.nl/images/hobbemastraat-27-lijnwerk.webp"
         }
       },
       {
@@ -2227,19 +2225,7 @@
         <feComponentTransfer>
           <feFuncA type="linear" slope="3.8" intercept="-.03"/>
         </feComponentTransfer>
-      </filter>
-      <filter id="line-art-outline" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
-        <feColorMatrix type="matrix" values="
-          0 0 0 0 1
-          0 0 0 0 1
-          0 0 0 0 1
-          -.2126 -.7152 -.0722 0 1"/>
-        <feComponentTransfer result="converted">
-          <feFuncA type="linear" slope="3.8" intercept="-.03"/>
-        </feComponentTransfer>
-        <feComposite in="converted" in2="SourceAlpha" operator="in" result="ink"/>
-        <feMorphology in="ink" operator="erode" radius="2.25" result="interior"/>
-        <feComposite in="ink" in2="interior" operator="out"/>
+        <feComposite in2="SourceAlpha" operator="in"/>
       </filter>
     </defs>
   </svg>
@@ -2375,8 +2361,8 @@
           <div class="project-image"><img src="images/zwanenbloemlaan-204-206.webp" alt="Isometrische tekening van een dakuitbreiding aan de Zwanenbloemlaan 204–206" width="1400" height="875" loading="lazy" decoding="async"></div>
           <figcaption><h2 class="project-title">Zwanenbloemlaan 204–206</h2><span class="project-kind">Zwanenbloemlaan 204–206 · Dakuitbreiding</span><p class="project-description">Bouwkundige uitwerking van dakuitbreidingen voor twee woningen aan de Zwanenbloemlaan in Amsterdam. Ook de werktekeningen voor de aannemer zijn voorbereid.</p><div class="project-tags" aria-label="Projectthema’s"><span class="project-tag">Dakuitbreiding</span><span class="project-tag">Bouwkundige tekeningen</span><span class="project-tag">Bestaande bouw</span><span class="project-tag">Amsterdam</span><span class="project-tag">Werktekeningen voor aannemer</span></div><a class="project-inquiry" href="/project-bespreken/?via=zwanenbloemlaan-204-206">Ook zo’n project? Bespreek je plan ↗</a></figcaption>
         </figure>
-        <figure class="project-slide" id="project-rochussenstraat" data-project="rochussenstraat" data-artwork="line">
-          <div class="project-image"><img src="images/rochussenstraat.webp" alt="Geveltekening van de bouwkundige uitwerking aan de Rochussenstraat" width="1400" height="875" loading="lazy" decoding="async"></div>
+        <figure class="project-slide" id="project-rochussenstraat" data-project="rochussenstraat" data-artwork="render">
+          <div class="project-image"><img src="images/rochussenstraat-3d.svg" alt="Isometrie van de kap met dakkapel en twee dakramen aan de Rochussenstraat" width="1600" height="1000" loading="lazy" decoding="async"></div>
           <figcaption><h2 class="project-title">Rochussenstraat</h2><span class="project-kind">Rochussenstraat · Bouwkundige uitwerking</span><p class="project-description">Bouwkundige uitwerking voor Rochussenstraat, vastgelegd in een set technische tekeningen.</p><div class="project-tags" aria-label="Projectthema’s"><span class="project-tag">Bouwkundige uitwerking</span><span class="project-tag">Technische tekeningen</span><span class="project-tag">Bestaande bouw</span></div><a class="project-inquiry" href="/project-bespreken/?via=rochussenstraat">Ook zo’n project? Bespreek je plan ↗</a></figcaption>
         </figure>
         <figure class="project-slide" id="project-meentweg-43" data-project="meentweg-43" data-artwork="line">
@@ -2384,7 +2370,7 @@
           <figcaption><h2 class="project-title">Meentweg 43</h2><span class="project-kind">Meentweg 43 · Renovatie en verduurzaming</span><p class="project-description">Uitwerking van renovatie en verduurzaming aan Meentweg 43, met spouwisolatie en aangepaste bouwkundige details.</p><div class="project-tags" aria-label="Projectthema’s"><span class="project-tag">Renovatie</span><span class="project-tag">Verduurzaming</span><span class="project-tag">Spouwisolatie</span><span class="project-tag">Bouwkundige detaillering</span></div><a class="project-inquiry" href="/project-bespreken/?via=meentweg-43">Ook zo’n project? Bespreek je plan ↗</a></figcaption>
         </figure>
         <figure class="project-slide" id="project-zwanenbloemlaan-202" data-project="zwanenbloemlaan-202" data-artwork="render">
-          <div class="project-image"><img src="images/zwanenbloemlaan-202-cutout.svg" alt="Gevelvisualisatie van de woninguitbreiding aan de Zwanenbloemlaan 202" width="1400" height="875" loading="lazy" decoding="async"></div>
+          <div class="project-image"><img src="images/zwanenbloemlaan-202-avond.webp" alt="Avondbeeld van Zwanenbloemlaan 202 met verlichte ramen en een voorbijganger in de regen" width="1600" height="1000" loading="lazy" decoding="async"></div>
           <figcaption><h2 class="project-title">Zwanenbloemlaan 202</h2><span class="project-kind">Zwanenbloemlaan 202 · Woninguitbreiding</span><p class="project-description">Woninguitbreiding aan de Zwanenbloemlaan in Amsterdam, uitgewerkt in bouwkundige tekeningen en een ruimtelijke visualisatie. Ook de werktekeningen voor de aannemer zijn voorbereid.</p><div class="project-tags" aria-label="Projectthema’s"><span class="project-tag">Woninguitbreiding</span><span class="project-tag">Bouwkundige tekeningen</span><span class="project-tag">Architectuurvisualisatie</span><span class="project-tag">Amsterdam</span><span class="project-tag">Werktekeningen voor aannemer</span></div><a class="project-inquiry" href="/project-bespreken/?via=zwanenbloemlaan-202">Ook zo’n project? Bespreek je plan ↗</a></figcaption>
         </figure>
         <figure class="project-slide" id="project-paltzerweg-64" data-project="paltzerweg-64" data-artwork="line">
@@ -2396,7 +2382,7 @@
           <figcaption><h2 class="project-title">D.L. Hudigstraat 70, Amsterdam</h2><span class="project-kind">D.L. Hudigstraat 70, Amsterdam · Dakopbouw · In samenwerking met JVAI</span><p class="project-description">Dakopbouw aan D.L. Hudigstraat 70 in Amsterdam, met tekeningen en een visualisatie voor de omgevingsvergunning, in samenwerking met JVAI. Ook de werktekeningen voor de aannemer zijn voorbereid.</p><div class="project-tags" aria-label="Projectthema’s"><span class="project-tag">Dakopbouw</span><span class="project-tag">Omgevingsvergunning</span><span class="project-tag">Architectuurvisualisatie</span><span class="project-tag">Amsterdam</span><span class="project-tag">Werktekeningen voor aannemer</span></div><a class="project-inquiry" href="/project-bespreken/?via=hudigstraat-70">Ook zo’n project? Bespreek je plan ↗</a></figcaption>
         </figure>
         <figure class="project-slide project-slide--added" id="project-hogeweg-28-3" data-project="hogeweg-28-3" data-artwork="render">
-          <div class="project-image"><img src="images/hogeweg-28-3.webp" alt="Dakuitbreiding – Hogeweg 28-3, Amsterdam" width="1600" height="1000" loading="lazy" decoding="async"></div>
+          <div class="project-image"><img src="images/hogeweg-28-3-omgeving.webp" alt="Opengewerkte dakuitbreiding met slaapkamer en dakterrassen aan de Hogeweg 28-3 in Amsterdam" width="1600" height="1000" loading="lazy" decoding="async"></div>
           <figcaption><h2 class="project-title">Hogeweg 28-3, Amsterdam</h2><span class="project-kind">Hogeweg 28-3, Amsterdam · Dakuitbreiding · In samenwerking met JVAI</span><p class="project-description">Dakuitbreiding aan Hogeweg 28-3 in Amsterdam, met plattegronden, doorsneden en principedetails voor de omgevingsvergunning, in samenwerking met JVAI. Ook de werktekeningen voor de aannemer zijn voorbereid.</p><div class="project-tags" aria-label="Projectthema’s"><span class="project-tag">Dakuitbreiding</span><span class="project-tag">Omgevingsvergunning</span><span class="project-tag">Bouwkundige detaillering</span><span class="project-tag">Amsterdam</span><span class="project-tag">Werktekeningen voor aannemer</span></div><a class="project-inquiry" href="/project-bespreken/?via=hogeweg-28-3">Ook zo’n project? Bespreek je plan ↗</a></figcaption>
         </figure>
         <figure class="project-slide project-slide--added" id="project-smedemanplein-15" data-project="smedemanplein-15" data-artwork="render">
@@ -2447,13 +2433,13 @@
           <div class="project-image"><img src="images/zwanenbloemlaan-212.webp" alt="Woningverbouwing – Zwanenbloemlaan 212, Amsterdam" width="1600" height="1000" loading="lazy" decoding="async"></div>
           <figcaption><h2 class="project-title">Zwanenbloemlaan 212, Amsterdam</h2><span class="project-kind">Woningverbouwing</span><span class="project-affiliation">In samenwerking met JVAI</span><p class="project-description">Werkzaamheden: BIM, vergunningtekeningen en render.</p><div class="project-tags" aria-label="Projectthema’s"><span class="project-tag">Woningverbouwing</span><span class="project-tag">BIM-modellering</span><span class="project-tag">Omgevingsvergunning</span><span class="project-tag">Architectuurvisualisatie</span><span class="project-tag">Amsterdam</span></div><a class="project-inquiry" href="/project-bespreken/?via=zwanenbloemlaan-212">Ook zo’n project? Bespreek je plan ↗</a></figcaption>
         </figure>
-        <figure class="project-slide project-slide--added project-slide--batch03" id="project-delfgaauwstraat-51-a-b-c" data-project="delfgaauwstraat-51-a-b-c" data-artwork="line">
-          <div class="project-image"><img src="images/delfgaauwstraat-51-a-b-c.webp?v=20261014-batch03" alt="Bouwkundige tekening van Delfgaauwstraat 51 A/B/C" width="1600" height="1000" loading="lazy" decoding="async"></div>
-          <figcaption><h2 class="project-title">Delfgaauwstraat 51 A/B/C</h2><span class="project-kind">Woning / verkooptekeningen</span><p class="project-description">Werkzaamheden: Tekeningen, modellen en Funda-plattegronden.</p><div class="project-tags" aria-label="Projectthema’s"><span class="project-tag">Woning  /  verkooptekeningen</span></div><a class="project-inquiry" href="/project-bespreken/?via=delfgaauwstraat-51-a-b-c">Ook zo’n project? Bespreek je plan ↗</a></figcaption>
-        </figure>
         <figure class="project-slide project-slide--added" id="project-vrolikstraat-401d" data-project="vrolikstraat-401d" data-artwork="render">
           <div class="project-image"><img src="images/vrolikstraat-401d.webp" alt="Woningverbouwing – Vrolikstraat 401D, Amsterdam" width="1600" height="1000" loading="lazy" decoding="async"></div>
           <figcaption><h2 class="project-title">Vrolikstraat 401D, Amsterdam</h2><span class="project-kind">Woningverbouwing</span><span class="project-affiliation">In samenwerking met JVAI</span><p class="project-description">Werkzaamheden: BIM, vergunningtekeningen, render en aanpassingen zonnepanelen.</p><div class="project-tags" aria-label="Projectthema’s"><span class="project-tag">Woningverbouwing</span><span class="project-tag">BIM-modellering</span><span class="project-tag">Omgevingsvergunning</span><span class="project-tag">Architectuurvisualisatie</span><span class="project-tag">Amsterdam</span></div><a class="project-inquiry" href="/project-bespreken/?via=vrolikstraat-401d">Ook zo’n project? Bespreek je plan ↗</a></figcaption>
+        </figure>
+        <figure class="project-slide project-slide--added project-slide--batch03" id="project-delfgaauwstraat-51-a-b-c" data-project="delfgaauwstraat-51-a-b-c" data-artwork="line">
+          <div class="project-image"><img src="images/delfgaauwstraat-51-a-b-c.webp?v=20261014-batch03" alt="Splitsingstekening van Delfgaauwstraat 51 A/B/C" width="1600" height="1000" loading="lazy" decoding="async"></div>
+          <figcaption><h2 class="project-title">Delfgaauwstraat 51 A/B/C</h2><span class="project-kind">Splitsing / inmeten</span><p class="project-description">Werkzaamheden: Splitsingstekening met de gebruiksoppervlakte per woning en per bouwlaag.</p><div class="project-tags" aria-label="Projectthema’s"><span class="project-tag">Splitsing  /  inmeten</span><span class="project-tag">Splitsingstekening</span></div><a class="project-inquiry" href="/project-bespreken/?via=delfgaauwstraat-51-a-b-c">Ook zo’n project? Bespreek je plan ↗</a></figcaption>
         </figure>
         <figure class="project-slide project-slide--added project-slide--batch03" id="project-moerkerkestraat-43-a01-b01-b02" data-project="moerkerkestraat-43-a01-b01-b02" data-artwork="line">
           <div class="project-image"><img src="images/moerkerkestraat-43-a01-b01-b02.webp?v=20261014-batch03" alt="Bouwkundige tekening van Moerkerkestraat 43 A01/B01/B02" width="1600" height="1000" loading="lazy" decoding="async"></div>
@@ -2463,8 +2449,8 @@
           <div class="project-image"><img src="images/moerkerkestraat-45-a01-b01-b02.webp?v=20261014-batch03" alt="Bouwkundige tekening van Moerkerkestraat 45 A01/B01/B02" width="1600" height="1000" loading="lazy" decoding="async"></div>
           <figcaption><h2 class="project-title">Moerkerkestraat 45 A01/B01/B02</h2><span class="project-kind">Splitsing / inmeten</span><p class="project-description">Werkzaamheden: Inmeten, BIM, splitsingstekening en BVO/GO.</p><div class="project-tags" aria-label="Projectthema’s"><span class="project-tag">Splitsing  /  inmeten</span><span class="project-tag">BIM-modellering</span><span class="project-tag">Splitsingstekening</span><span class="project-tag">Inmeten</span></div><a class="project-inquiry" href="/project-bespreken/?via=moerkerkestraat-45-a01-b01-b02">Ook zo’n project? Bespreek je plan ↗</a></figcaption>
         </figure>
-        <figure class="project-slide project-slide--added project-slide--batch03" id="project-smederij-schetsontwerp" data-project="smederij-schetsontwerp" data-artwork="line">
-          <div class="project-image"><img src="images/smederij-schetsontwerp.webp?v=20261014-batch03" alt="Bouwkundige tekening van Smederij – schetsontwerp" width="1600" height="1000" loading="lazy" decoding="async"></div>
+        <figure class="project-slide project-slide--added project-slide--batch03" id="project-smederij-schetsontwerp" data-project="smederij-schetsontwerp" data-artwork="render">
+          <div class="project-image"><img src="images/smederij-schetsontwerp-3d.svg" alt="Ruimtelijke schets van de bestaande smederij en ontwerpoptie 2, met opengewerkte gevels en een gestippelde daklijn" width="1600" height="1000" loading="lazy" decoding="async"></div>
           <figcaption><h2 class="project-title">Smederij – schetsontwerp</h2><span class="project-kind">Ontwerpstudie</span><p class="project-description">Werkzaamheden: BIM bestaande/nieuwe situatie en drie ontwerpopties.</p><div class="project-tags" aria-label="Projectthema’s"><span class="project-tag">Ontwerpstudie</span><span class="project-tag">BIM-modellering</span></div><a class="project-inquiry" href="/project-bespreken/?via=smederij-schetsontwerp">Ook zo’n project? Bespreek je plan ↗</a></figcaption>
         </figure>
         <figure class="project-slide project-slide--added project-slide--batch03" id="project-swadenburgerdam-1826" data-project="swadenburgerdam-1826" data-artwork="line">
@@ -2472,15 +2458,15 @@
           <figcaption><h2 class="project-title">Swadenburgerdam 18–26</h2><span class="project-kind">Ontwerp / tekenwerk</span><p class="project-description">Werkzaamheden: BIM bestaande/nieuwe situatie, principedetail en materialisatie.</p><div class="project-tags" aria-label="Projectthema’s"><span class="project-tag">Ontwerp  /  tekenwerk</span><span class="project-tag">BIM-modellering</span></div><a class="project-inquiry" href="/project-bespreken/?via=swadenburgerdam-1826">Ook zo’n project? Bespreek je plan ↗</a></figcaption>
         </figure>
         <figure class="project-slide project-slide--added" id="project-zwanenbloemlaan-232" data-project="zwanenbloemlaan-232" data-artwork="line">
-          <div class="project-image"><img src="images/zwanenbloemlaan-232.webp" alt="Woningverbouwing – Zwanenbloemlaan 232, Amsterdam" width="1600" height="1000" loading="lazy" decoding="async"></div>
+          <div class="project-image"><img src="images/zwanenbloemlaan-232-lijnwerk.webp" alt="Voor- en achtergevel van Zwanenbloemlaan 232 in Amsterdam" width="1600" height="1000" loading="lazy" decoding="async"></div>
           <figcaption><h2 class="project-title">Zwanenbloemlaan 232, Amsterdam</h2><span class="project-kind">Woningverbouwing</span><span class="project-affiliation">In samenwerking met JVAI</span><p class="project-description">Werkzaamheden: BIM, details, Bouwbesluit en render.</p><div class="project-tags" aria-label="Projectthema’s"><span class="project-tag">Woningverbouwing</span><span class="project-tag">BIM-modellering</span><span class="project-tag">Bouwkundige detaillering</span><span class="project-tag">Architectuurvisualisatie</span><span class="project-tag">Amsterdam</span></div><a class="project-inquiry" href="/project-bespreken/?via=zwanenbloemlaan-232">Ook zo’n project? Bespreek je plan ↗</a></figcaption>
         </figure>
-        <figure class="project-slide project-slide--added" id="project-ruyschstraat-343a" data-project="ruyschstraat-343a" data-artwork="line" data-line-style="outline">
-          <div class="project-image"><img src="images/ruyschstraat-343a.webp" alt="HSB / dakopbouw – Ruyschstraat 343a, Amsterdam" width="1600" height="1000" loading="lazy" decoding="async"></div>
+        <figure class="project-slide project-slide--added" id="project-ruyschstraat-343a" data-project="ruyschstraat-343a" data-artwork="render">
+          <div class="project-image"><img src="images/ruyschstraat-343a-lijnwerk.svg" alt="Houtskelet van de dakopbouw aan de Ruyschstraat 343a, gezien vanaf de voor- en achtergevel" width="1600" height="1000" loading="lazy" decoding="async"></div>
           <figcaption><h2 class="project-title">Ruyschstraat 343a, Amsterdam</h2><span class="project-kind">HSB / dakopbouw</span><p class="project-description">Werkzaamheden: HSB-elementtekeningen voor uitvoering en prefabricage. Ook de werktekeningen voor de aannemer zijn voorbereid.</p><div class="project-tags" aria-label="Projectthema’s"><span class="project-tag">HSB  /  dakopbouw</span><span class="project-tag">Houtskeletbouw</span><span class="project-tag">Amsterdam</span><span class="project-tag">Werktekeningen voor aannemer</span></div><a class="project-inquiry" href="/project-bespreken/?via=ruyschstraat-343a">Ook zo’n project? Bespreek je plan ↗</a></figcaption>
         </figure>
-        <figure class="project-slide project-slide--added" id="project-derde-oosterparkstraat-198d" data-project="derde-oosterparkstraat-198d" data-artwork="line" data-line-style="outline">
-          <div class="project-image"><img src="images/derde-oosterparkstraat-198d.webp" alt="HSB / dakopbouw – Derde Oosterparkstraat 198 / 198D, Amsterdam" width="1600" height="1000" loading="lazy" decoding="async"></div>
+        <figure class="project-slide project-slide--added" id="project-derde-oosterparkstraat-198d" data-project="derde-oosterparkstraat-198d" data-artwork="render">
+          <div class="project-image"><img src="images/derde-oosterparkstraat-198d-lijnwerk.svg" alt="Houtskelet van de dakopbouw aan de Derde Oosterparkstraat 198D, gezien vanaf de voor- en achtergevel" width="1600" height="1000" loading="lazy" decoding="async"></div>
           <figcaption><h2 class="project-title">Derde Oosterparkstraat 198 / 198D, Amsterdam</h2><span class="project-kind">HSB / dakopbouw</span><p class="project-description">Werkzaamheden: HSB-elementtekeningen voor uitvoering en prefabricage. Ook de werktekeningen voor de aannemer zijn voorbereid.</p><div class="project-tags" aria-label="Projectthema’s"><span class="project-tag">HSB  /  dakopbouw</span><span class="project-tag">Houtskeletbouw</span><span class="project-tag">Amsterdam</span><span class="project-tag">Werktekeningen voor aannemer</span></div><a class="project-inquiry" href="/project-bespreken/?via=derde-oosterparkstraat-198d">Ook zo’n project? Bespreek je plan ↗</a></figcaption>
         </figure>
         <figure class="project-slide project-slide--added" id="project-kanaalstraat-106-3" data-project="kanaalstraat-106-3" data-artwork="line">
@@ -2488,15 +2474,15 @@
           <figcaption><h2 class="project-title">Kanaalstraat 106-3</h2><span class="project-kind">Dakhuis / dakopbouw</span><span class="project-affiliation">In samenwerking met JVAI</span><p class="project-description">Werkzaamheden: BIM, details, Bouwbesluit en render. Ook de werktekeningen voor de aannemer zijn voorbereid.</p><div class="project-tags" aria-label="Projectthema’s"><span class="project-tag">Dakhuis  /  dakopbouw</span><span class="project-tag">BIM-modellering</span><span class="project-tag">Bouwkundige detaillering</span><span class="project-tag">Architectuurvisualisatie</span><span class="project-tag">Werktekeningen voor aannemer</span></div><a class="project-inquiry" href="/project-bespreken/?via=kanaalstraat-106-3">Ook zo’n project? Bespreek je plan ↗</a></figcaption>
         </figure>
         <figure class="project-slide project-slide--added" id="project-nuovaweg-2" data-project="nuovaweg-2" data-artwork="line">
-          <div class="project-image"><img src="images/nuovaweg-2.webp" alt="HSB / woninguitbreiding – Nuovaweg 2, Alphen aan de Rijn" width="1600" height="1000" loading="lazy" decoding="async"></div>
+          <div class="project-image"><img src="images/nuovaweg-2-lijnwerk.webp" alt="Houtskelet van de aanbouwen, opbouw en dakkapellen aan de Nuovaweg 2" width="1600" height="1000" loading="lazy" decoding="async"></div>
           <figcaption><h2 class="project-title">Nuovaweg 2, Alphen aan de Rijn</h2><span class="project-kind">HSB / woninguitbreiding</span><p class="project-description">Werkzaamheden: HSB-elementen voor drie aanbouwen, opbouw en twee dakkapellen. Ook de werktekeningen voor de aannemer zijn voorbereid.</p><div class="project-tags" aria-label="Projectthema’s"><span class="project-tag">HSB  /  woninguitbreiding</span><span class="project-tag">Houtskeletbouw</span><span class="project-tag">Alphen aan de Rijn</span><span class="project-tag">Werktekeningen voor aannemer</span></div><a class="project-inquiry" href="/project-bespreken/?via=nuovaweg-2">Ook zo’n project? Bespreek je plan ↗</a></figcaption>
         </figure>
         <figure class="project-slide project-slide--added project-slide--batch03" id="project-fritz-dietrich-kahlenbergstraat-11b" data-project="fritz-dietrich-kahlenbergstraat-11b" data-artwork="line">
           <div class="project-image"><img src="images/fritz-dietrich-kahlenbergstraat-11b-doorsnede.webp" alt="Doorsnede door de dakopbouw, werkkamer en het dakterras aan Fritz Dietrich Kahlenbergstraat 11b in Amsterdam" width="1080" height="855" loading="lazy" decoding="async"></div>
           <figcaption><h2 class="project-title">Fritz Dietrich Kahlenbergstraat 11b, Amsterdam</h2><span class="project-kind">Woningverbouwing / HSB</span><span class="project-affiliation">In samenwerking met JVAI</span><p class="project-description">Werkzaamheden: BIM, details, Bouwbesluit, render en HSB-elementtekeningen.</p><div class="project-tags" aria-label="Projectthema’s"><span class="project-tag">Woningverbouwing  /  HSB</span><span class="project-tag">BIM-modellering</span><span class="project-tag">Houtskeletbouw</span><span class="project-tag">Bouwkundige detaillering</span><span class="project-tag">Amsterdam</span></div><a class="project-inquiry" href="/project-bespreken/?via=fritz-dietrich-kahlenbergstraat-11b">Ook zo’n project? Bespreek je plan ↗</a></figcaption>
         </figure>
-        <figure class="project-slide project-slide--added project-slide--batch03" id="project-rijksstraatweg-hsb" data-project="rijksstraatweg-hsb" data-artwork="line" data-line-style="outline">
-          <div class="project-image"><img src="images/rijksstraatweg-hsb-cutout.svg?v=20261014-batch03" alt="Visualisatie van Rijksstraatweg – HSB-aanbouw en tuinhuis, Duivendrecht" width="1600" height="661" loading="lazy" decoding="async"></div>
+        <figure class="project-slide project-slide--added project-slide--batch03" id="project-rijksstraatweg-hsb" data-project="rijksstraatweg-hsb" data-artwork="render">
+          <div class="project-image"><img src="images/rijksstraatweg-hsb-lijnwerk.svg" alt="Houten draagconstructie van de aanbouw en het tuinhuis aan de Rijksstraatweg in Duivendrecht" width="1600" height="1000" loading="lazy" decoding="async"></div>
           <figcaption><h2 class="project-title">Rijksstraatweg – HSB-aanbouw en tuinhuis, Duivendrecht</h2><span class="project-kind">HSB / aanbouw en tuinhuis</span><p class="project-description">Werkzaamheden: HSB-elementtekeningen voor uitvoering. Ook de werktekeningen voor de aannemer zijn voorbereid.</p><div class="project-tags" aria-label="Projectthema’s"><span class="project-tag">HSB  /  aanbouw en tuinhuis</span><span class="project-tag">Houtskeletbouw</span><span class="project-tag">Duivendrecht</span><span class="project-tag">Werktekeningen voor aannemer</span></div><a class="project-inquiry" href="/project-bespreken/?via=rijksstraatweg-hsb">Ook zo’n project? Bespreek je plan ↗</a></figcaption>
         </figure>
         <figure class="project-slide project-slide--added" id="project-willem-walravenhove-66" data-project="willem-walravenhove-66" data-artwork="line">
@@ -2568,15 +2554,15 @@
           <figcaption><h2 class="project-title">Pleinesbos 65, Vleuten</h2><span class="project-kind">Woningverbouwing</span><span class="project-affiliation">In samenwerking met BMA Ontwerpers</span><span class="project-photo-credit">Ontwerp © Peter Bergboer · BMA Ontwerpers</span><p class="project-description">Werkzaamheden: BIM bestaande/nieuwe situatie en render.</p><div class="project-tags" aria-label="Projectthema’s"><span class="project-tag">Woningverbouwing</span><span class="project-tag">BIM-modellering</span><span class="project-tag">Architectuurvisualisatie</span><span class="project-tag">Vleuten</span></div><a class="project-inquiry" href="/project-bespreken/?via=pleinesbos-65">Ook zo’n project? Bespreek je plan ↗</a></figcaption>
         </figure>
         <figure class="project-slide project-slide--added" id="project-marsjes-18" data-project="marsjes-18" data-artwork="line">
-          <div class="project-image"><img src="images/marsjes-18.webp" alt="BIM / woningontwerp – Marsjes 18, Hellendoorn" width="1600" height="1000" loading="lazy" decoding="async"></div>
+          <div class="project-image"><img src="images/marsjes-18-lijnwerk.webp" alt="Lengte- en dwarsdoorsnede van de bestaande bebouwing aan Marsjes 18 in Hellendoorn" width="1600" height="1000" loading="lazy" decoding="async"></div>
           <figcaption><h2 class="project-title">Marsjes 18, Hellendoorn</h2><span class="project-kind">BIM / woningontwerp</span><span class="project-affiliation">In samenwerking met BMA Ontwerpers</span><span class="project-photo-credit">Ontwerp © Peter Bergboer · BMA Ontwerpers</span><p class="project-description">Werkzaamheden: BIM bestaande situatie.</p><div class="project-tags" aria-label="Projectthema’s"><span class="project-tag">BIM  /  woningontwerp</span><span class="project-tag">BIM-modellering</span><span class="project-tag">Hellendoorn</span></div><a class="project-inquiry" href="/project-bespreken/?via=marsjes-18">Ook zo’n project? Bespreek je plan ↗</a></figcaption>
         </figure>
         <figure class="project-slide project-slide--added" id="project-debussystraat-39" data-project="debussystraat-39" data-artwork="line">
-          <div class="project-image"><img src="images/debussystraat-39.webp" alt="Woningverbouwing – Debussystraat 39, Amersfoort" width="1600" height="1000" loading="lazy" decoding="async"></div>
+          <div class="project-image"><img src="images/debussystraat-39-lijnwerk.webp" alt="Voor-, achter- en zijgevel van de nieuwe situatie aan de Debussystraat 39 in Amersfoort" width="1600" height="1000" loading="lazy" decoding="async"></div>
           <figcaption><h2 class="project-title">Debussystraat 39, Amersfoort</h2><span class="project-kind">Woningverbouwing</span><span class="project-affiliation">In samenwerking met BMA Ontwerpers</span><span class="project-photo-credit">Ontwerp © Peter Bergboer · BMA Ontwerpers</span><p class="project-description">Werkzaamheden: BIM bestaande situatie, SO en renders.</p><div class="project-tags" aria-label="Projectthema’s"><span class="project-tag">Woningverbouwing</span><span class="project-tag">BIM-modellering</span><span class="project-tag">Architectuurvisualisatie</span><span class="project-tag">Amersfoort</span></div><a class="project-inquiry" href="/project-bespreken/?via=debussystraat-39">Ook zo’n project? Bespreek je plan ↗</a></figcaption>
         </figure>
         <figure class="project-slide project-slide--added" id="project-hobbemastraat-27" data-project="hobbemastraat-27" data-artwork="line">
-          <div class="project-image"><img src="images/hobbemastraat-27.webp" alt="Woningverbouwing – Hobbemastraat 27, Amersfoort" width="1600" height="1000" loading="lazy" decoding="async"></div>
+          <div class="project-image"><img src="images/hobbemastraat-27-lijnwerk.webp" alt="Vier gevelaanzichten van de nieuwe situatie aan de Hobbemastraat 27 in Amersfoort" width="1600" height="1000" loading="lazy" decoding="async"></div>
           <figcaption><h2 class="project-title">Hobbemastraat 27, Amersfoort</h2><span class="project-kind">Woningverbouwing</span><span class="project-affiliation">In samenwerking met BMA Ontwerpers</span><span class="project-photo-credit">Ontwerp © Peter Bergboer · BMA Ontwerpers</span><p class="project-description">Werkzaamheden: BIM, SO/VO, mansardekap en renders.</p><div class="project-tags" aria-label="Projectthema’s"><span class="project-tag">Woningverbouwing</span><span class="project-tag">BIM-modellering</span><span class="project-tag">Architectuurvisualisatie</span><span class="project-tag">Amersfoort</span></div><a class="project-inquiry" href="/project-bespreken/?via=hobbemastraat-27">Ook zo’n project? Bespreek je plan ↗</a></figcaption>
         </figure>
         <figure class="project-slide project-slide--added project-slide--bureau" id="project-vd-dordrecht" data-project="vd-dordrecht" data-artwork="render">
