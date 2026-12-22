@@ -2856,6 +2856,47 @@
       });
       show(active, false);
       update();
+
+      // Move only the images and captions, leaving native scroll snap in place.
+      async function hintNextProject() {
+        if (!mobileGallery.matches || reducedMotion.matches || count < 2 ||
+            requestedProject || segment !== 'all' || location.hash || document.hidden) return;
+
+        const pair = [slides[active], slides[active + 1]];
+        const controller = new AbortController();
+        const { signal } = controller;
+        const animations = [];
+        function stop() {
+          controller.abort();
+          clearTimeout(timeout);
+          animations.forEach(animation => animation.cancel());
+        }
+        const timeout = setTimeout(stop, 4000);
+        for (const event of ['pointerdown', 'keydown', 'wheel', 'scroll', 'pagehide']) {
+          window.addEventListener(event, stop, { passive: true, signal });
+        }
+        document.addEventListener('visibilitychange', stop, { signal });
+        mobileGallery.addEventListener('change', stop, { signal });
+        reducedMotion.addEventListener('change', stop, { signal });
+
+        await Promise.all(pair.map(slide => slide.querySelector('img').decode().catch(() => {})));
+        clearTimeout(timeout);
+        if (signal.aborted || slides[active] !== pair[0] || window.scrollY > 0) return stop();
+
+        const frames = [
+          { transform: 'translateX(0)', easing: 'cubic-bezier(.4,0,.2,1)' },
+          { transform: 'translateX(-38vw)', offset: .41 },
+          { transform: 'translateX(-38vw)', offset: .55, easing: 'cubic-bezier(.4,0,.2,1)' },
+          { transform: 'translateX(0)' }
+        ];
+        for (const slide of pair) {
+          for (const child of slide.children) {
+            animations.push(child.animate(frames, { delay: 800, duration: 1550 }));
+          }
+        }
+        animations[0].onfinish = stop;
+      }
+      hintNextProject();
     })();
   </script>
 
